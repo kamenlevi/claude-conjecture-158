@@ -2,38 +2,28 @@ Structured Feedback on Claude Conjecture #158
 ("The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages")
 Author: Kamen Petrov Levi (Independent Researcher, ORCID: 0009-0003-1626-5919)
 Date: December 20, 2026
-Preprint: https://doi.org/10.5281/zenodo.25461915   Paper, code, tables, number-by-number source file: https://github.com/kamenlevi/claude-conjecture-158 / https://doi.org/10.5281/zenodo.25461481
 
 SUMMARY
+I re-tested the conjecture with public data only, and an independent audit withdrew several results of my first analysis. I do not reproduce the page's Pfam capsid match for Gyromitra, and my Pfam scan does not confirm the portal, capsid or packaging-ATPase labels. Mitochondrial residency and capsid assembly remain untested.
 
-I re-tested the conjecture with public data only; an independent audit withdrew several first-pass results (items 11-13). The head-gene taxa, motif, single-clade AU rejection and Tirmania read agree with the page. I do not reproduce the page's Pfam capsid match for Gyromitra, and my Pfam scan does not confirm the role labels.
+NOT REPRODUCED OR NOT CONFIRMED
+1. Role labels. In a scan of 1,061 Pfam HMMs, none of 9 portal and 14 capsid sequences hits a portal or capsid family, and 12 of 13 "packaging ATPases" best-hit the generic AAA family PF00004. A phi29 capsid control hits its own family, so the scan works.
+2. Gyromitra capsid. The page reports E = 4e-29 against a phi29 capsid family. No ORF of the Gyromitra contig hits that family (PF25622), although it is in my panel. I could not reproduce the match. I did not run the page's hhsearch, jackhmmer or structure evidence, so this is a failure to confirm, not a refutation.
+3. Tirmania reads. The page reports at least 36 PacBio reads joining the capsid gene to nad4, 7 of them spanning the insert. I found two reads with a nad4 match and part of the head-gene contig, one with only a weak match. I identified no spanning read and did not count reads, so I do not reproduce 36 or 7. Two reads cannot exclude chimeras.
+4. Win8. The first analysis's "intact" head genes were on an unplaced 14.4-kb contig, not shown to be orthologous or mitochondrial, so I excluded it. Whether it is the page's 18.0-kb insert is undetermined: its ORFs match Moeniiplasma at 31 to 38%, close to the page's 32% and 39%.
+5. Not tested: the page's Goldman-Yang criterion, its 18-fold capsid divergence, its 7-of-79-species survey and its 124 Win8 reads. I did not reconstruct the 17,218-bp circle. No CDS in the Moeniiplasma head-gene window hits Euphorbia lathyris, which the page says carries head genes. Synonymous sites are saturated in 43 of 45 pairs, so I cannot estimate dN/dS.
 
-AGREES WITH THE PAGE OR RESTATES IT
+WITHDRAWN FROM MY FIRST ANALYSIS
+6. A Capsid AU p-value of 7e-49 (below what 10,000 replicates resolve); an ATPase likelihood gap of 1004.70 (the panel mixes four paralogous families); a Capsid dN/dS median of 0.140 (dN divided by a cap constant); the claim that no non-MRE outgroup exists; two promoter p-values (no script produced them); a Morchella TGA figure of 69.1% (rerun: 67.9%); an RNA coverage of 48.7% (rerun: 49.2%, not evidence of expression); and the "26 MRE genomes", 12 of which were not MRE.
 
-1. The Gyromitra circle and three Tuber shii Logan contigs (not the page's 17,218-bp circle) carry ORFs of the expected head-gene lengths; TGA is 86.1% (87/101) of their Trp codons.
-2. The 12-mer TTCTATAAGTAA occurs once on each circle and 211 times in 23 distinct Pezizales mitogenomes (47- to 69-fold over Markov nulls). I chose it after the fact; the page does not print its motif. In 14 genuine MRE assemblies it occurs 9 times against 4.68 to 7.09 expected, not enrichment.
-3. Tuber shii Nanopore reads (n = 29) do not differ detectably from mtDNA reads (p = 0.898); with n = 29 this is not proof of equivalence, and I do not reproduce the page's percentages.
-4. Orthology-pruned, unrooted AU tests reject a single fungal clade, as the page does (item 8).
-5. The page reports at least 36 Tirmania PacBio reads joining the capsid gene to nad4 (7 spanning the insert). I recovered two: SRR8529727.23354 (326 aa of nad4, E = 1.65e-56; 1,650 bp at 88.4% to the contig) and SRR8529727.2715 (3,590 bp at 90.6% to that contig; a weaker, BLASTX-only nad4 match). I did not count reads or identify a spanning read, so I do not reproduce 36 or 7. Two reads cannot exclude chimeras.
+NEW
+7. A census of 1,414 Moeniiplasma CDS: hits fall on non-core genes and avoid core genes (CP125275.1: 44/592 against 0/125, p = 2.90e-4). The contrast comes from the contigs where the page reports head genes and is not significant on the 28 mitogenome records alone. Orthology-pruned, unrooted AU tests reject a single fungal clade for Portal and Capsid, with no direction of transfer. I tabulated 244 p-values and corrected none; at a Bonferroni threshold of 2.0e-4 only the circular windowed census and the Capsid AU tests pass.
 
-NEW RESULTS
+AGREES WITH THE PAGE
+8. The head-gene taxa, the promoter-like motif (chosen after the fact), the single-clade AU rejection, the Tuber shii read lengths and TGA use under code 4.
 
-6. Census of 1,414 Moeniiplasma CDS against the 10 focal contigs and 28 Pezizales mitogenome records: in CP125275.1, 44/592 non-core CDS have a hit against 0/125 core housekeeping CDS (Fisher p = 2.90e-4); in NZ_LN828718.1, 28/591 against 0/106 (p = 1.41e-2, not significant without the coverage filter). The contrast comes from the focal contigs (205 of 238 alignments); on the 28 mitogenome records alone it is not significant (p = 0.224 and 0.602). No CDS hits Euphorbia lathyris OY755230.1, which the page says carries head genes.
-7. TGA is 67.9% of Trp (36/53) in Moeniiplasma-like non-head ORFs of two Morchella mitogenomes, against 86.1% in head-gene ORFs (p = 0.011): readable under code 4, not donor identity.
-8. Forced fungal monophyly is rejected on orthology-pruned, unrooted panels for Portal (delta lnL = 49.56; p_AU about 1e-3) and Capsid (delta lnL = 124.38; p_AU < 1e-4). This gives no direction of transfer and depends on MRE sampling (an earlier 5 + 3 Capsid panel did not reject, p_AU = 0.0668).
-9. 244 p-values are tabulated (many repeat one hypothesis) and none is corrected. At a Bonferroni threshold of 2.0e-4 only the circular windowed census and the Capsid AU tests pass.
+GAPS
+9. Mitochondrial fractionation with DNase protection, and proteomics or cryo-EM, would settle residency and capsid assembly; sequence analysis cannot.
 
-NOT REPRODUCED, WITHDRAWN OR EXCLUDED
-
-10. Role labels not confirmed. In a scan of 1,061 Pfam HMMs (including the phi29 capsid family PF25622), none of 9 portal and 14 capsid sequences hits a portal or capsid family, and 12 of 13 "packaging ATPases" best-hit the generic AAA family PF00004. No ORF of the Gyromitra contig hits PF25622, whereas the page reports E = 4e-29 for its Gyromitra capsid against a phi29 capsid family; I could not reproduce that. A phi29 capsid control hits its own family. I did not run the page's hhsearch, jackhmmer or structure evidence. This is a failure to confirm, not a refutation.
-11. Win8 contig: the first analysis's "intact" head genes were on an unplaced 14.4-kb contig, not shown to be orthologous or mitochondrial, so I excluded it. Whether it is the page's 18.0-kb insert is undetermined: its ORFs match Moeniiplasma at 31 to 38% (page: 32% and 39%), and its k-mer abundance is 7.3 times that of three other Win8 unitigs (page: 7-10 times).
-12. Purifying selection is not demonstrable: synonymous sites are saturated in 43 of 45 pairs, and the first pass's Capsid median dN/dS of 0.140 was dN divided by a cap constant. I ran no codon model and did not test the page's Goldman-Yang criterion, 18-fold capsid divergence, 7-of-79 survey or 124 Morchella reads.
-13. Withdrawn: ATPase delta lnL = 1004.70 (paralogy), Capsid p_AU = 7e-49 (below RELL resolution), "no non-MRE outgroup exists", promoter p-values 5.11e-4 and 1.33e-4 (no script), Morchella TGA of 69.1% (38/55), RNA coverage of 38 contigs and 48.7% (rerun: 43 and 49.2%, not evidence of expression), and "26 MRE genomes" (14 are genuine; no non-MRE sequence entered a tree).
-
-REMAINING EXPERIMENTAL GAPS
-
-- Mitochondrial fractionation with DNase protection for the Tuber shii and Gyromitra circles (the page notes cells were not fractionated); no sequence analysis can settle where the DNA lies.
-- Proteomics or cryo-EM of isolated mitochondria for capsid assembly.
-- Profile and structure support for the role labels, and an outgroup to root the trees.
-
-AI Assistance Disclosure: The original analysis was done with Google Antigravity (Gemini). The audit, reruns and revision were done with Anthropic Claude, under the direction of the author, who is responsible for the content.
+Preprint: https://doi.org/10.5281/zenodo.25461915  Code and data: https://github.com/kamenlevi/claude-conjecture-158 / https://doi.org/10.5281/zenodo.25461481
+AI disclosure: original analysis with Google Antigravity (Gemini); audit, reruns and revision with Anthropic Claude, under the author's direction and responsibility.
