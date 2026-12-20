@@ -466,6 +466,8 @@ _oth = _pz[_pz[0].str.contains(r"SRR8529727\.412[567]\|") & _pz[1].str.contains(
 add("pb.others_aln_kb_min", f"{_oth[3].min()/1000:.1f}", "shortest alignment to the contig of reads .4125-.4127 (kb)", "tirmania_pb_vs_pezmt.tsv", "r9_numbers.py")
 add("pb.others_aln_kb_max", f"{_oth[3].max()/1000:.1f}", "longest alignment to the contig of reads .4125-.4127 (kb)", "tirmania_pb_vs_pezmt.tsv", "r9_numbers.py")
 add("page.promoter_bact_loci", 181, "bacterial loci with head genes around which the page sought its motif (reports none)", "conjecture page, circle section", "none")
+add("doi.zenodo_prefix", "10.5281", "Zenodo DOI prefix", "Zenodo record of release v1.0.0", "none")
+add("doi.zenodo_concept", "10.5281/zenodo.25461481", "Zenodo concept DOI of the code and data archive (resolves to the newest version)", "Zenodo record of release v1.0.0", "none")
 add("page.promoter_moen_genomes", 5, "Moeniiplasma genomes in which the page sought its motif", "conjecture page, circle section", "none")
 with tempfile.TemporaryDirectory() as td:
     o2 = subprocess.run(["blastn", "-task", "blastn", "-word_size", "11", "-evalue", "1e-10", "-query", str(BASE / "data/contigs/Tirmania_WHUY373_WHUY01000373.1.fna"), "-db", str(FIX / "tmp" / "pezmt23"), "-outfmt", "6 qstart qend length"], capture_output=True, text=True, check=True).stdout.strip()

@@ -37,6 +37,6 @@ REMAINING EXPERIMENTAL GAPS
 - Independent support for the portal and capsid role labels (profile and structure-based search).
 - An outgroup (non-MRE tailed-phage sequences) to root the trees and give a direction of transfer; none was attempted.
 
-Paper, code, tables and a number-by-number source file: https://github.com/kamenlevi/claude-conjecture-158 (Zenodo code DOI: <<code DOI>>; preprint DOI: <<preprint DOI>>)
+Paper, code, tables and a number-by-number source file: https://github.com/kamenlevi/claude-conjecture-158 (Zenodo code DOI: https://doi.org/10.5281/zenodo.25461481; preprint DOI: <<preprint DOI>>)
 
 AI Assistance Disclosure: The original analysis was done with Google Antigravity (Gemini). The audit, reruns and revision were done with Anthropic Claude, under the direction of the author, who is responsible for the content.

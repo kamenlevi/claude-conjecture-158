@@ -480,6 +480,8 @@ pb.n_reads_nad4_hit	2	of those, reads with a BLASTX hit to the 18 mitochondrial 
 pb.others_aln_kb_min	5.2	shortest alignment to the contig of reads .4125-.4127 (kb)	tirmania_pb_vs_pezmt.tsv	r9_numbers.py
 pb.others_aln_kb_max	6.0	longest alignment to the contig of reads .4125-.4127 (kb)	tirmania_pb_vs_pezmt.tsv	r9_numbers.py
 page.promoter_bact_loci	181	bacterial loci with head genes around which the page sought its motif (reports none)	conjecture page, circle section	none
+doi.zenodo_prefix	10.5281	Zenodo DOI prefix	Zenodo record of release v1.0.0	none
+doi.zenodo_concept	10.5281/zenodo.25461481	Zenodo concept DOI of the code and data archive (resolves to the newest version)	Zenodo record of release v1.0.0	none
 page.promoter_moen_genomes	5	Moeniiplasma genomes in which the page sought its motif	conjecture page, circle section	none
 pb.contig_mt_homology_bp	0	blastn hits (word 11, E<=1e-10) of WHUY01000373.1 to the 23 distinct mitogenomes (0 = none)	recomputed here	r9_numbers.py
 rna.n_alignments	45	Logan RNA-library alignments to ML121749.1 (E<=1e-10)	r13_rna_contigs_vs_ML121749.tsv	r13_adhoc_reruns.py
