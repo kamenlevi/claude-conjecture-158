@@ -1,0 +1,100 @@
+
+=== TableS1 vs manuscript (Fisher p) ===
+                                           genome  prophage_hits  prophage_total  core_housekeeping_hits  core_housekeeping_total  all_nonprophage_hits  all_nonprophage_total  fisher_p_vs_core  fisher_p_vs_nonprophage
+                    Moeniiplasma sp. (CP125275.1)             15              23                       0                      125                    29                    694      3.730337e-15             1.827965e-14
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)              8              28                       0                      106                    20                    669      1.491653e-06             4.295180e-06
+manuscript quotes: CP125275 3.73e-15 / 1.83e-14 ; LN828718 1.49e-6 / 1.78e-6
+
+=== 07b cargo table (TableS3) ===
+rows 16 | TGA 38 TGG 17 | TGA% 69.1 | shattered YES 10
+rows with orf_aa_code4 == 0: 1
+species counts: {'Morchella_galilaea': 9, 'Morchella_crassipes': 7}
+max pident/bitscore: 77.6 267.0
+           species     s1     s2                                         product  pident  bitscore  orf_aa_code4
+Morchella_galilaea 562715 563494    Sporulation initiation inhibitor protein Soj    53.6     267.0           300
+Morchella_galilaea 569654 570823 lecithin retinol acyltransferase family protein    35.7     189.0             0
+Morchella_galilaea 313182 313943 lecithin retinol acyltransferase family protein    37.8     169.0           633
+Morchella_galilaea 505373 505873                            hypothetical protein    50.9     164.0           208
+
+=== Head-gene inventory: TGA/TGG over INTACT rows (Fig 1B left bar) ===
+INTACT rows: 21 | species included: ['Gyromitra_circle', 'Morchella_Win8', 'Picoa_sp', 'Terfezia_boudieri', 'Tirmania_nivea', 'Tuber_shii_circle']
+TGA 112 TGG 21 -> 84.2% (manuscript: 112/133 = 84.2%)
+   Gyromitra_circle     TGA  27 TGG   0
+   Morchella_Win8       TGA  25 TGG   7
+   Picoa_sp             TGA  16 TGG   4
+   Terfezia_boudieri    TGA  21 TGG   4
+   Tirmania_nivea       TGA   6 TGG   3
+   Tuber_shii_circle    TGA  17 TGG   3
+INTACT rows excluding Morchella_Win8: TGA 87 TGG 14
+
+=== dN/dS (TableS2b) medians & ranges vs manuscript ===
+Portal Fungal-Fungal  n= 10 median=0.213 min=0.099 max=0.304  dS_med=1.347
+Portal Fungal-Moen    n=  5 median=0.194 min=0.144 max=0.303  dS_med=1.431
+Capsid Fungal-Fungal  n= 10 median=0.308 min=0.201 max=0.373  dS_med=1.442
+Capsid Fungal-Moen    n=  5 median=0.140 min=0.108 max=0.184  dS_med=2.718
+ATPase Fungal-Fungal  n= 10 median=0.729 min=0.128 max=0.909  dS_med=1.139
+ATPase Fungal-Moen    n=  5 median=0.827 min=0.268 max=0.861  dS_med=1.093
+pairs with dS >= 2.5 (JC cap region): 6 of 45
+        tga_at_W         tot_W    
+            mean max      mean max
+role                              
+Capsid  3.466667   5  3.466667   5
+Portal  3.666667   4  3.666667   4
+ATPase Terfezia-Picoa / Gyromitra-Moen rows:
+           seq1                     seq2     dN    dS  dN_dS
+FUNGAL_Picoa_sp FUNGAL_Terfezia_boudieri 0.0721 0.565 0.1277
+                   seq1                                      seq2   dN     dS  dN_dS
+FUNGAL_Gyromitra_circle MOEN_Moeniiplasma_LN828718_DHMRE_RS01765_ 0.41 1.5302 0.2679
+
+=== AU tests: TableS4 vs iqtree files (full panel) ===
+  role  n_fungal  n_mre  logL_unconstrained  logL_monophyly   deltaL  bp_RELL   p_KH   p_SH         p_AU
+Portal         6      4        -4211.619699    -4259.050525   47.431   0.0031 0.0075 0.0075 3.160000e-03
+Capsid         6      8        -8433.059434    -8597.325857  164.270   0.0000 0.0000 0.0000 5.720000e-42
+ATPase         6      8       -15062.975850   -16067.710330 1004.700   0.0000 0.0000 0.0000 5.430000e-54
+Portal mre_au -> 1 -4211.619699 0 0.997 + 0.993 + 1 + 0.997 + 1 + || 2 -4259.050525 47.431 0.0031 - 0.0075 - 0.0075 - 0.00348 - 0.00316 -
+Portal nm_au -> 1 -3389.961416 0 0.999 + 0.999 + 1 + 0.999 + 1 + || 2 -3439.519151 49.558 0.0007 - 0.0014 - 0.0014 - 0.000694 - 0.0018 -
+Capsid mre_au -> 1 -8433.059434 0 1 + 1 + 1 + 1 + 1 + || 2 -8597.325857 164.27 0 - 0 - 0 - 1.14e-35 - 5.72e-42 -
+Capsid nm_au -> 1 -7666.002156 0 1 + 1 + 1 + 1 + 1 + || 2 -7793.170726 127.17 0 - 0 - 0 - 3.58e-23 - 1.5e-06 -
+ATPase mre_au -> 1 -15062.97585 0 1 + 1 + 1 + 1 + 1 + || 2 -16067.71033 1004.7 0 - 0 - 0 - 0 - 5.43e-54 -
+ATPase nm_au -> 1 -13226.09406 0 1 + 1 + 1 + 1 + 1 + || 2 -14130.93336 904.84 0 - 0 - 0 - 2.92e-313 - 1.67e-41 -
+n seqs in panels:
+  Portal: fungal=6 MRE=4 :: ['FUNGAL_Gyromitra_circle', 'FUNGAL_Terfezia_boudieri', 'FUNGAL_Picoa_sp', 'FUNGAL_Tirmania_nivea', 'FUNGAL_Tuber_shii_circle', 'FUNGAL_Morchella_Win8']
+  Capsid: fungal=6 MRE=8 :: ['FUNGAL_Gyromitra_circle', 'FUNGAL_Terfezia_boudieri', 'FUNGAL_Picoa_sp', 'FUNGAL_Tirmania_nivea', 'FUNGAL_Tuber_shii_circle', 'FUNGAL_Morchella_Win8']
+  ATPase: fungal=6 MRE=8 :: ['FUNGAL_Gyromitra_circle', 'FUNGAL_Terfezia_boudieri', 'FUNGAL_Picoa_sp', 'FUNGAL_Tirmania_nivea', 'FUNGAL_Tuber_shii_circle', 'FUNGAL_Morchella_Win8']
+
+=== Counts: Pezizales mtDNAs, MRE genomes, Moeniiplasma genome length, tblastn hits ===
+Pezizales mtDNA records: 28 total bp 7081652 max 583697
+MRE .fna genomes in all_mre_ncbi: 26
+   Moeniiplasma_CP125275_CP125275.1.fna 615212
+   Moeniiplasma_LN828718_NZ_LN828718.1.fna 648879
+  sum of the two complete chromosomes: 1264091 (manuscript says 1.26 Mb)
+07c tblastn hits: 265 (manuscript: 265)
+
+=== Tuber shii references actually used for 'host mtDNA' ===
+CIRCLE 15858 [('CIRCLE_SRR41478672_2035', 6822), ('CIRCLE_SRR41478672_4207', 6939), ('CIRCLE_SRR41478672_8794', 2097)]
+NUCLEAR 23681 [('NUCLEAR_SRR41478672_2367', 14156), ('NUCLEAR_SRR41478672_7968', 9525)]
+MTDNA 589578 [('MTDNA_CM115277.1', 302175), ('MTDNA_NC_053885.1', 287403)]
+nuclear control fasta total bp: 2504971
+   SRR41478672_2035 ka:f:104.055   L:-:69265:-  L:+:54700:+ 6822
+   SRR41478672_2367 ka:f:35.319   L:-:146719:+  L:+:105704:- 14156
+   SRR41478672_4207 ka:f:93.041   L:-:69265:-  L:+:14372:- 6939
+   SRR41478672_7968 ka:f:32.160   L:-:83947:- L:-:88045:+  L:+:87275:- 9525
+   SRR41478672_8794 ka:f:70.588   L:-:69265:+  L:+:144709:+ 2097
+
+=== Euphorbia hits in 02 output ===
+Euphorbia rows: 20 | >=50 bits: 16 | >=45 bits: 16
+      locus_tag                                   product  pident  alen  bitscore
+mread185_000503  DNA-directed RNA polymerase subunit beta  37.861   692     432.0
+  DHMRE_RS00880  DNA-directed RNA polymerase subunit beta  34.009   691     380.0
+mread185_000504 DNA-directed RNA polymerase subunit beta'  36.893   309     194.0
+mread185_000504 DNA-directed RNA polymerase subunit beta'  33.060   366     193.0
+  DHMRE_RS00875 DNA-directed RNA polymerase subunit beta'  34.940   332     192.0
+Euphorbia mt length: 886364
+
+=== RNA-seq Logan contigs vs ML121749.1 (Fig 3C) ===
+rows 38 pident==100: 38 | ML121749 length: 20850
+stranded raw-read RNA mapping (05) total reads on all ML121749 features: 1
+  nreads terfezia_rna_SRR4051876_nreads.txt 205173
+  nreads tirmania_pb_SRR8529727_nreads.txt 24818
+  nreads tuber_shii_ont_SRR41478670_nreads.txt 3097
+  nreads ts_nuc_n.txt 6712

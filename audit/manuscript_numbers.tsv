@@ -1,0 +1,567 @@
+id	text_form	meaning	source_file	script
+S1.CP125275.1.total_cds	717	CDS in chromosome	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.prophage	15/23	hits / CDS in declared windows	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.prophage_pct	65.2	percent	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.core	0/125	core housekeeping, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.core_unfiltered	1/125	core housekeeping, bitscore>=50 only	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.nonprophage	29/694	all CDS outside the windows, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.nonprophage_pct	4.2	percent	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.p_core	3.73e-15	Fisher, windows vs core, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.p_core_unfiltered	5.63e-14	Fisher, windows vs core, unfiltered	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.p_nonprophage	1.83e-14	Fisher, windows vs rest, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.p_nonprophage_unfiltered	2.71e-14	Fisher, windows vs rest, unfiltered	TableS1_revised.tsv	r1_tableS1.py
+S1.CP125275.1.boundary_free.published	44/592	non-core CDS with a hit (published)	TableS1_revised.tsv + TableS1_filter_sensitivity.tsv	r9_numbers.py
+S1.CP125275.1.boundary_free_p.published	2.90e-4	Fisher, all non-core CDS vs core (published); no window boundaries used	recomputed here	r9_numbers.py
+S1.CP125275.1.boundary_free_p3dp.published	0.000	same, 3 decimals (published)	recomputed here	r9_numbers.py
+S1.CP125275.1.boundary_free.unfiltered	44/592	non-core CDS with a hit (unfiltered)	TableS1_revised.tsv + TableS1_filter_sensitivity.tsv	r9_numbers.py
+S1.CP125275.1.boundary_free_p.unfiltered	3.49e-3	Fisher, all non-core CDS vs core (unfiltered); no window boundaries used	recomputed here	r9_numbers.py
+S1.CP125275.1.boundary_free_p3dp.unfiltered	0.003	same, 3 decimals (unfiltered)	recomputed here	r9_numbers.py
+S1.NZ_LN828718.1.total_cds	697	CDS in chromosome	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.prophage	8/28	hits / CDS in declared windows	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.prophage_pct	28.6	percent	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.core	0/106	core housekeeping, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.core_unfiltered	1/106	core housekeeping, bitscore>=50 only	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.nonprophage	20/669	all CDS outside the windows, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.nonprophage_pct	3.0	percent	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.p_core	1.49e-6	Fisher, windows vs core, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.p_core_unfiltered	1.15e-5	Fisher, windows vs core, unfiltered	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.p_nonprophage	4.30e-6	Fisher, windows vs rest, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.p_nonprophage_unfiltered	7.67e-6	Fisher, windows vs rest, unfiltered	TableS1_revised.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.boundary_free.published	28/591	non-core CDS with a hit (published)	TableS1_revised.tsv + TableS1_filter_sensitivity.tsv	r9_numbers.py
+S1.NZ_LN828718.1.boundary_free_p.published	1.41e-2	Fisher, all non-core CDS vs core (published); no window boundaries used	recomputed here	r9_numbers.py
+S1.NZ_LN828718.1.boundary_free_p3dp.published	0.014	same, 3 decimals (published)	recomputed here	r9_numbers.py
+S1.NZ_LN828718.1.boundary_free.unfiltered	29/591	non-core CDS with a hit (unfiltered)	TableS1_revised.tsv + TableS1_filter_sensitivity.tsv	r9_numbers.py
+S1.NZ_LN828718.1.boundary_free_p.unfiltered	6.92e-2	Fisher, all non-core CDS vs core (unfiltered); no window boundaries used	recomputed here	r9_numbers.py
+S1.NZ_LN828718.1.boundary_free_p3dp.unfiltered	0.069	same, 3 decimals (unfiltered)	recomputed here	r9_numbers.py
+S1.core_total	231	core housekeeping CDS, both chromosomes	TableS1_revised.tsv	r1_tableS1.py
+S1.core_hits_published	0/231	core hits, both chromosomes, published filter	TableS1_revised.tsv	r1_tableS1.py
+S1.core_hits_unfiltered	2/231	core hits, both chromosomes, unfiltered	TableS1_revised.tsv	r1_tableS1.py
+S1.total_cds_both	1414	CDS scanned, both chromosomes	TableS1_revised.tsv	r1_tableS1.py
+S1.core_fraction	15.2-17.4	core fraction of chromosome	TableS1_revised.tsv	r9_numbers.py
+S1.unfiltered_core_hit.CP125275.1.locus	mread185_000243	the single core hit passing bitscore>=50 without the coverage filter	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.CP125275.1.product	Isoleucine--tRNA ligase	annotation	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.CP125275.1.bits	62.4	bitscore	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.CP125275.1.qcov	7	query coverage %	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.CP125275.1.subject	Gyromitra circle	hit target	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.NZ_LN828718.1.locus	DHMRE_RS02725	the single core hit passing bitscore>=50 without the coverage filter	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.NZ_LN828718.1.product	class I tRNA ligase family protein	annotation	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.NZ_LN828718.1.bits	62.8	bitscore	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.NZ_LN828718.1.qcov	7	query coverage %	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.unfiltered_core_hit.NZ_LN828718.1.subject	Gyromitra circle	hit target	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+S1.CP125275.1.outside_hits	29	hits outside the windows	TableS1_hit_loci.tsv	r1_tableS1.py
+S1.CP125275.1.outside.recombinase	10	outside-window hits: recombinase	TableS1_hit_loci.tsv	r9_numbers.py
+S1.CP125275.1.outside.hypothetical	9	outside-window hits: hypothetical	TableS1_hit_loci.tsv	r9_numbers.py
+S1.CP125275.1.outside.Lon	5	outside-window hits: Lon	TableS1_hit_loci.tsv	r9_numbers.py
+S1.CP125275.1.outside.toxin-antitoxin	3	outside-window hits: toxin-antitoxin	TableS1_hit_loci.tsv	r9_numbers.py
+S1.CP125275.1.outside.other	1	outside-window hits: other	TableS1_hit_loci.tsv	r9_numbers.py
+S1.CP125275.1.outside.AAA/P-loop	1	outside-window hits: AAA/P-loop	TableS1_hit_loci.tsv	r9_numbers.py
+S1.NZ_LN828718.1.outside_hits	20	hits outside the windows	TableS1_hit_loci.tsv	r1_tableS1.py
+S1.NZ_LN828718.1.outside.hypothetical	7	outside-window hits: hypothetical	TableS1_hit_loci.tsv	r9_numbers.py
+S1.NZ_LN828718.1.outside.AAA/P-loop	4	outside-window hits: AAA/P-loop	TableS1_hit_loci.tsv	r9_numbers.py
+S1.NZ_LN828718.1.outside.recombinase	4	outside-window hits: recombinase	TableS1_hit_loci.tsv	r9_numbers.py
+S1.NZ_LN828718.1.outside.toxin-antitoxin	3	outside-window hits: toxin-antitoxin	TableS1_hit_loci.tsv	r9_numbers.py
+S1.NZ_LN828718.1.outside.other	1	outside-window hits: other	TableS1_hit_loci.tsv	r9_numbers.py
+S1.NZ_LN828718.1.outside.Lon	1	outside-window hits: Lon	TableS1_hit_loci.tsv	r9_numbers.py
+S1.island_cds_with_phage_annotation	0	island CDS whose GenBank product names phage/capsid/portal/terminase/prophage	pfam_island_cds.tsv	r9_numbers.py
+S1.island_cds_total	51	island CDS scanned against Pfam panel	pfam_island_cds.tsv	r6_pfam_roles.py
+S1win.CP125275.1.as_published	15/23	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.as_published.p_core	3.7e-15	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.as_published.p_nonprophage	1.83e-14	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.only_154-166k	11/17	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.only_154-166k.p_core	1.6e-12	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.only_154-166k.p_nonprophage	1.22e-10	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.only_207-211k	4/6	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.only_207-211k.p_core	1.3e-6	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.only_207-211k.p_nonprophage	0.00017	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.widened_150-170k_+_203-215k	17/50	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.widened_150-170k_+_203-215k.p_core	8.7e-11	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.widened_150-170k_+_203-215k.p_nonprophage	2.38e-10	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.narrowed_156-164k_+_208-210k	12/16	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.narrowed_156-164k_+_208-210k.p_core	2.3e-14	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.narrowed_156-164k_+_208-210k.p_nonprophage	9.2e-13	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.shifted_+10kb	2/20	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.shifted_+10kb.p_core	2.0e-2	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.shifted_+10kb.p_nonprophage	0.351	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.shifted_-10kb	3/23	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.shifted_-10kb.p_core	3.4e-3	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.CP125275.1.shifted_-10kb.p_nonprophage	0.162	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.as_published	8/28	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.as_published.p_core	1.5e-6	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.as_published.p_nonprophage	4.3e-06	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.widened_265-291k	8/40	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.widened_265-291k.p_core	1.8e-5	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.widened_265-291k.p_nonprophage	7.71e-05	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.narrowed_272-284k	4/16	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.narrowed_272-284k.p_core	2.1e-4	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.narrowed_272-284k.p_nonprophage	0.00273	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.shifted_+10kb	6/24	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.shifted_+10kb.p_core	2.3e-5	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.shifted_+10kb.p_nonprophage	0.000197	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.shifted_-10kb	3/29	hits in shifted/resized window	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.shifted_-10kb.p_core	9.1e-3	Fisher vs core	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.NZ_LN828718.1.shifted_-10kb.p_nonprophage	0.105	Fisher vs rest	TableS1_window_sensitivity.tsv	r1_tableS1.py
+Euph.length	886,364	Euphorbia lathyris mtDNA length (bp)	data/contigs/Euphorbia_plant_mt_OY755230.1.fna	r9_numbers.py
+Euph.hits_ge50	16	Moeniiplasma tblastn hits >=50 bits	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+Euph.hits_in_island	0	of which to an island-window CDS	results/02... + pfam_island_cds.tsv	r9_numbers.py
+Euph.top_bitscore	432	top Euphorbia hit bitscore	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+Euph.top_product	DNA-directed RNA polymerase subunit beta	top Euphorbia hit annotation	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+pez.records	28	Pezizales mitogenome records	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.distinct	23	distinct genomes after removing exact duplicates	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.duplicate_pairs	5	exact duplicate RefSeq/GenBank pairs	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.bp_records	7.08	Mb, 28 records	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.bp_distinct	6.03	Mb, 23 distinct	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.max_kb	583.7	largest mitogenome, kb	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.genomes_with_motif	18/23	distinct genomes carrying >=1 copy	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.motif_median_per_carrier	12	median copies among carriers	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+pez.motif_max	19	max copies in one genome	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+Morch.galilaea.kb	583.7	mitogenome length kb	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+Morch.crassipes.kb	531.2	mitogenome length kb	promoter_per_mitogenome.tsv	r4b_promoter_counts.py
+mre.files_total	26	assemblies in data/moeniiplasma/all_mre_ncbi	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.mb_total	461.2	Mb in the directory	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.files_kept	14	genuine Mollicutes/MRE assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.records_kept	320	contigs in kept assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.mb_kept	11.14	Mb in kept assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.files_excluded	12	non-MRE assemblies excluded	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.mb_excluded	450.1	Mb excluded	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.excluded.Aspergillus	4	excluded Aspergillus assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.excluded.Melaleuca	1	excluded Melaleuca assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.excluded.Endobacterium	4	excluded Endobacterium assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.excluded.Phytophthora	2	excluded Phytophthora assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.excluded.Listeria	1	excluded Listeria assemblies	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.kept.Mycoplasmataceae_MAG	2	Mycoplasmataceae MAGs (GCA_)	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.kept.Moeniiplasma_MAG	7	Moeniiplasma MAGs	mre_genome_manifest.tsv	r4_filter_mre.py
+mre.kept.complete	5	complete chromosomes (CP125274-277, LN828718)	mre_genome_manifest.tsv	r4_filter_mre.py
+tblastn.hits_total	265	tblastn hits of head-gene seeds in the 26-file directory	07c_seeds_vs_all_mre_tblastn.tsv	scripts/07c
+tblastn.hits_in_MRE	242	hits in the 14 genuine MRE assemblies	07c_seeds_vs_all_mre_tblastn.tsv + manifest	r9_numbers.py
+tblastn.hits_in_nonMRE	23	hits in non-MRE assemblies (none reached a tree)	07c_seeds_vs_all_mre_tblastn.tsv + manifest	r9_numbers.py
+uniprot.n_bacterial	75,545,453	UniProtKB bacterial proteins searched (EBI BLASTP)	results/phylogeny/ebi_bact_*.txt	scripts/07
+uniprot.portal_capsid_no_hit_searches	4/4	Portal/Capsid queries with no hit	results/phylogeny/ebi_bact_*.txt	scripts/07
+uniprot.atpase_top_bits	116	best ATPase hit (bits)	results/phylogeny/ebi_bact_ATPase_*.txt	scripts/07
+uniprot.atpase_top_is_Lon	Lon	annotation class of the best ATPase hit	results/phylogeny/ebi_bact_ATPase_*.txt	scripts/07
+Win8.best_hit_identity_range	22.5-26.4	% identity of the three Win8 ORFs to their best seed	results/head_genes/fungal_orfs_vs_seeds.tsv	scripts/04
+Win8.Portal.bits	73.6	Win8 best-seed bitscore (Portal)	results/head_genes/fungal_orfs_vs_seeds.tsv	scripts/04
+Win8.Capsid.bits	44.3	Win8 best-seed bitscore (Capsid)	results/head_genes/fungal_orfs_vs_seeds.tsv	scripts/04
+Win8.ATPase.bits	181.0	Win8 best-seed bitscore (ATPase)	results/head_genes/fungal_orfs_vs_seeds.tsv	scripts/04
+Win8.TGA_TGG	25/32	TGA / Trp codons contributed by Win8 to the shipped 112/133	results/head_genes/04_fungal_head_gene_inventory.tsv	scripts/04
+Win8.contig_bp	14,436	SRR11908123_149 length	results/head_genes/Morchella_Win8_DNA_SRR11908123_head_contigs.fna	scripts/04
+Win8.contig_gc	32.0	GC %	same	r9_numbers.py
+Win8.assembly_hits	5	head-gene seed hits anywhere in the SRR11908123 assembly	results/head_genes/Morchella_Win8_DNA_SRR11908123_head_hits.tsv	scripts/04
+Win8.assembly_hit_roles	ATPase	roles of those hits	same	scripts/04
+Win8.mt_homology_bp	58	bp of SRR11908123_149 with blastn (word 11, E<=1e-10) homology to the 23 distinct Pezizales mitogenomes	recomputed here	r9_numbers.py
+S2a.intact_rows	18	intact-ORF rows (Win8 excluded)	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.intact_species	5	fungi with >=1 intact head ORF	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.TGA_TGG	87/101	TGA / all Trp codons in intact head ORFs	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.TGA_pct	86.1	percent	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.shipped_TGA_TGG	112/133	shipped value including Win8	results/head_genes/04_fungal_head_gene_inventory.tsv	scripts/04
+S2a.shipped_TGA_pct	84.2	shipped percent	same	scripts/04
+S2a.intact.Portal	5	fungi with an intact Portal ORF	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.intact.Scaffold	4	fungi with an intact Scaffold ORF	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.intact.Capsid	5	fungi with an intact Capsid ORF	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.intact.ATPase	4	fungi with an intact ATPase ORF	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S2a.code1_truncated	14/14	Portal/Capsid/ATPase intact ORFs truncated to <75% under Code 1	tables_revised/head_gene_code1_truncation.tsv	r8_tables_figures.py
+S2a.Tirmania.Scaffold_aa	163	Tirmania scaffold ORF aa	tables_revised/TableS2a_revised.tsv	scripts/04
+S2a.Tirmania.ATPase_aa	329	Tirmania ATPase ORF aa	tables_revised/TableS2a_revised.tsv	scripts/04
+S2a.Pseudorhizina.Capsid_aa	154	Pseudorhizina capsid fragment aa	tables_revised/TableS2a_revised.tsv	scripts/04
+circle.Gyromitra_bp	13,367	Gyromitra circle length	06_clean_tetranucleotide_similarity.tsv	scripts/06
+circle.TuberShii_bp	15,858	T. shii circle length	06_clean_tetranucleotide_similarity.tsv	scripts/06
+circle.TuberShii_gc	31.56	T. shii circle GC	06_clean_tetranucleotide_similarity.tsv	scripts/06
+circle.Gyromitra_gc	31.7	Gyromitra circle GC	06_clean_tetranucleotide_similarity.tsv	scripts/06
+S3.loci	16	cargo loci	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.loci_with_ORF	13	loci with a start-to-stop ORF	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.loci_no_ORF	3	loci without one	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.weak_hits	3	loci with bitscore < 50	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.noORF_and_weak	2	no-ORF loci that are also weak	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.TGA	36	TGA codons	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.TGG	17	TGG codons	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.TGA_total	36/53	TGA / Trp	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.TGA_pct	67.9	percent	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.loci_with_TGA	13/13	ORFs with >=1 TGA	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.truncated	10/13	ORFs truncated to <75% under Code 1	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.strong_TGA_TGG	33/47	TGA/Trp, loci with bitscore >=50	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.strong_TGA_pct	70.2	percent	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.strong_truncated	9/12	truncated, bitscore >=50 loci	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.shipped_TGA_TGG	38/55	shipped (07b)	results/07b_morchella_moeniiplasma_cargo_tga.tsv	scripts/07b
+S3.shipped_TGA_pct	69.1	shipped percent	same	scripts/07b
+S3.shipped_truncated	10/16	shipped (07b)	same	scripts/07b
+S3.identity_range	35.7-77.6	% aa identity range, all 16 loci	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.bits_range	46.2-267	bitscore range	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.Soj.id	53.6	Soj/ParA identity	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.Soj.bits	267	Soj/ParA bitscore	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.Soj.aa	300	Soj/ParA ORF aa (start-to-stop)	TableS3_revised.tsv	r2_cargo_orfs.py
+S3.Soj.coords	QB326773.1:562715-563494	Soj/ParA locus	TableS3_revised.tsv	r2_cargo_orfs.py
+pfam.Portal.n	11	Portal sequences scanned	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Portal.generic	0	Portal: best hit generic P-loop	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Portal.none	11	Portal: no significant hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Portal.phage_specific	0	Portal: any capsid/portal/terminase hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Scaffold.n	7	Scaffold sequences scanned	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Scaffold.generic	2	Scaffold: best hit generic P-loop	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Scaffold.none	5	Scaffold: no significant hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Scaffold.phage_specific	0	Scaffold: any capsid/portal/terminase hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Capsid.n	16	Capsid sequences scanned	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Capsid.generic	0	Capsid: best hit generic P-loop	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Capsid.none	16	Capsid: no significant hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.Capsid.phage_specific	0	Capsid: any capsid/portal/terminase hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.ATPase.n	15	ATPase sequences scanned	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.ATPase.generic	14	ATPase: best hit generic P-loop	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.ATPase.none	1	ATPase: no significant hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.ATPase.phage_specific	0	ATPase: any capsid/portal/terminase hit	pfam_roles_summary.tsv	r6_pfam_roles.py
+pfam.ATPase.bits_range	21.1-54.5	ATPase best-hit bitscores (PF00004 AAA)	pfam_roles.tsv	r6_pfam_roles.py
+pfam.ATPase.E_range	2.1e-14-4.5e-4	ATPase best-hit E-values	pfam_roles.tsv	r6_pfam_roles.py
+pfam.ATPase.pfam	PF00004	PFAM of the ATPase best hits	pfam_roles.tsv	r6_pfam_roles.py
+pfam.n_hmms	1061	HMMs in the panel	pfam/panel_accessions.json	r6_pfam_roles.py
+pfam.n_ploop	939	P-loop clan CL0023 families in the panel	pfam/CL0023.json	r6_pfam_roles.py
+pfam.n_phage	121	phage-head families in the panel	pfam/phage_selected.json	r6_pfam_roles.py
+pfam.control.HK97	191	positive control HK97 gp5: best bits	pfam_roles.tsv	r6_pfam_roles.py
+pfam.control.lambda_gpE	243	positive control lambda gpE: best bits	pfam_roles.tsv	r6_pfam_roles.py
+pfam.control.phi29_gp16	698	positive control phi29 gp16: best bits	pfam_roles.tsv	r6_pfam_roles.py
+pfam.control.phi29_gp10	510	positive control phi29 gp10: best bits	pfam_roles.tsv	r6_pfam_roles.py
+pfam.control.lambda_gpA	244	positive control lambda gpA: best bits	pfam_roles.tsv	r6_pfam_roles.py
+pfam.island_cds_phage_hits	0	island CDS with a phage-head family hit	pfam_island_cds.tsv	r6_pfam_roles.py
+pfam.island_phage_hits	0	island CDS whose best hit is a capsid/portal/terminase family	pfam_island_cds.tsv	r6_pfam_roles.py
+dnds.pairs	45	pairs	TableS2b_revised.tsv	r7_dnds.py
+dnds.saturated	43	pairs with JC dS > 1 (pS >= 0.5523)	TableS2b_revised.tsv	r7_dnds.py
+dnds.pS_threshold	0.552	pS corresponding to JC dS = 1	r7_dnds.py	r7_dnds.py
+dnds.ATPase.pairs	15	pairs	TableS2b_summary.tsv	r7_dnds.py
+dnds.ATPase.saturated	14	saturated	TableS2b_summary.tsv	r7_dnds.py
+dnds.ATPase.med_pNpS	0.868	median pN/pS	TableS2b_summary.tsv	r7_dnds.py
+dnds.ATPase.med_pN	0.523	median pN	TableS2b_summary.tsv	r7_dnds.py
+dnds.ATPase.med_pS	0.583	median pS	TableS2b_summary.tsv	r7_dnds.py
+dnds.ATPase.shipped_med_omega	0.732	median shipped omega (capped dS)	TableS2b_summary.tsv	r7_dnds.py
+dnds.ATPase.shipped_range	0.128-0.909	range of shipped omega	TableS2b_summary.tsv	r7_dnds.py
+dnds.ATPase.at_cap	0	pairs at the pS cap	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.pairs	15	pairs	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.saturated	15	saturated	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.med_pNpS	0.504	median pN/pS	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.med_pN	0.319	median pN	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.med_pS	0.669	median pS	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.shipped_med_omega	0.236	median shipped omega (capped dS)	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.shipped_range	0.108-0.373	range of shipped omega	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid.at_cap	6	pairs at the pS cap	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.pairs	15	pairs	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.saturated	14	saturated	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.med_pNpS	0.349	median pN/pS	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.med_pN	0.233	median pN	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.med_pS	0.628	median pS	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.shipped_med_omega	0.195	median shipped omega (capped dS)	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.shipped_range	0.099-0.304	range of shipped omega	TableS2b_summary.tsv	r7_dnds.py
+dnds.Portal.at_cap	0	pairs at the pS cap	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid_FM.n	5	Capsid fungal-Moeniiplasma pairs	TableS2b_revised.tsv	r7_dnds.py
+dnds.Capsid_FM.pS	0.762-0.781	pS range	TableS2b_revised.tsv	r7_dnds.py
+dnds.Capsid_FM.pN	0.242-0.365	pN range	TableS2b_revised.tsv	r7_dnds.py
+dnds.Capsid_FM.shipped_omega	0.108-0.184	shipped omega range	TableS2b_revised.tsv	r7_dnds.py
+dnds.Capsid_FM.shipped_median	0.140	shipped median omega	TableS2b_revised.tsv	r7_dnds.py
+dnds.Capsid_FM.cap_dS	2.718	dS pinned at the cap (shipped)	TableS2b_revised.tsv	r7_dnds.py
+dnds.Capsid_FF.med_pNpS	0.526	Capsid fungal-fungal median pN/pS	TableS2b_summary.tsv	r7_dnds.py
+dnds.Capsid_FF.shipped_median	0.308	Capsid fungal-fungal shipped median	TableS2b_summary.tsv	r7_dnds.py
+dnds.unsat.Portal.Gyromitra_circle.Tuber_shii_circle.omega	0.110	omega, unsaturated pair	TableS2b_revised.tsv	r7_dnds.py
+dnds.unsat.Portal.Gyromitra_circle.Tuber_shii_circle.dS	0.871	dS	TableS2b_revised.tsv	r7_dnds.py
+dnds.unsat.Portal.Gyromitra_circle.Tuber_shii_circle.pNpS	0.175	pN/pS	TableS2b_revised.tsv	r7_dnds.py
+dnds.unsat.ATPase.Picoa_sp.Terfezia_boudieri.omega	0.128	omega, unsaturated pair	TableS2b_revised.tsv	r7_dnds.py
+dnds.unsat.ATPase.Picoa_sp.Terfezia_boudieri.dS	0.565	dS	TableS2b_revised.tsv	r7_dnds.py
+dnds.unsat.ATPase.Picoa_sp.Terfezia_boudieri.pNpS	0.173	pN/pS	TableS2b_revised.tsv	r7_dnds.py
+dnds.ATPase.same_family_n	2	ATPase pairs inside one family	TableS2b_revised.tsv	r7_dnds.py
+dnds.ATPase.cross_family_n	13	ATPase pairs across families	TableS2b_revised.tsv	r7_dnds.py
+dnds.ATPase.cross_family_median	0.827	median shipped omega, cross-family pairs	TableS2b_revised.tsv	r7_dnds.py
+dnds.ATPase.same_family_median	0.198	median shipped omega, same-family pairs	TableS2b_revised.tsv	r7_dnds.py
+AU.Portal_fam1.taxa	5 + 4	fungal + MRE taxa	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Portal_fam1.columns	320	alignment columns	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Portal_fam1.deltaL	49.56	delta lnL of forced fungal monophyly	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Portal_fam1.p_AU	8.8e-4	p_AU	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Portal_fam1.p_SH	3.1e-3	p_SH	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Portal_fam1.p_KH	3.1e-3	p_KH	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_fam1.taxa	5 + 4	fungal + MRE taxa	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_fam1.columns	425	alignment columns	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_fam1.deltaL	124.38	delta lnL of forced fungal monophyly	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_fam1.p_AU	7.0e-49	p_AU	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_fam1.p_SH	0.0e0	p_SH	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_fam1.p_KH	0.0e0	p_KH	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_frag80_fam1.taxa	4 + 4	fungal + MRE taxa	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_frag80_fam1.columns	425	alignment columns	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_frag80_fam1.deltaL	64.66	delta lnL of forced fungal monophyly	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_frag80_fam1.p_AU	1.3e-4	p_AU	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_frag80_fam1.p_SH	2.0e-4	p_SH	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.Capsid_frag80_fam1.p_KH	2.0e-4	p_KH	tables_revised/TableS4_revised.tsv	r3_pruned_au.py
+AU.superseded.Portal.deltaL	47.43	shipped unpruned panel	results/phylogeny/07c_full_mre_au_tests.tsv	scripts/07c
+AU.superseded.Portal.p_AU	3.16e-3	shipped p_AU	results/phylogeny/07c_full_mre_au_tests.tsv	scripts/07c
+AU.superseded.Capsid.deltaL	164.27	shipped unpruned panel	results/phylogeny/07c_full_mre_au_tests.tsv	scripts/07c
+AU.superseded.Capsid.p_AU	5.72e-42	shipped p_AU	results/phylogeny/07c_full_mre_au_tests.tsv	scripts/07c
+AU.superseded.ATPase.deltaL	1004.70	shipped unpruned panel	results/phylogeny/07c_full_mre_au_tests.tsv	scripts/07c
+AU.superseded.ATPase.p_AU	5.43e-54	shipped p_AU	results/phylogeny/07c_full_mre_au_tests.tsv	scripts/07c
+AU.strict.Capsid.p_AU	0.0668	earlier strict-panel AU (scripts/06)	results/phylogeny/06_iqtree3_au_test_summary.tsv	scripts/06
+AU.strict.Capsid.taxa	5 + 3	taxa	same	scripts/06
+AU.strict.ATPase.p_AU	1.0	earlier strict-panel AU (scripts/06)	results/phylogeny/06_iqtree3_au_test_summary.tsv	scripts/06
+AU.strict.ATPase.taxa	5 + 2	taxa	same	scripts/06
+fam.ATPase.n_families	4	single-linkage families at >=40% identity	r3_families.tsv	r3_pruned_au.py
+fam.ATPase.testable	0	testable families	r3_families.tsv	r3_pruned_au.py
+fam.Capsid.n_families	4	single-linkage families at >=40% identity	r3_families.tsv	r3_pruned_au.py
+fam.Capsid.testable	1	testable families	r3_families.tsv	r3_pruned_au.py
+fam.Portal.n_families	1	single-linkage families at >=40% identity	r3_families.tsv	r3_pruned_au.py
+fam.Portal.testable	1	testable families	r3_families.tsv	r3_pruned_au.py
+fam.identity_cut	40	single-linkage identity threshold (%)	r3_pruned_au.py	r3_pruned_au.py
+fam.fragment_cut_main	70	fragment cutoff (% of panel median length)	r3_pruned_au.py	r3_pruned_au.py
+fam.fragment_cut_frag80	80	stricter cutoff	r3_pruned_au.py	r3_pruned_au.py
+AU.RELL	10000	RELL replicates	r3_pruned_au.py	r3_pruned_au.py
+AU.UFBoot	1000	UFBoot / SH-aLRT replicates	r3_pruned_au.py	r3_pruned_au.py
+AU.seed	20261220	IQ-TREE seed	r3_pruned_au.py	r3_pruned_au.py
+fam.Portal.median_id	64.9	Portal family median pairwise identity	r3_families.tsv	r3_pruned_au.py
+fam.Capsid.median_id	50.9	Capsid family median pairwise identity	r3_families.tsv	r3_pruned_au.py
+fam.Capsid.min_id	41.9	Capsid family min pairwise identity	r3_families.tsv	r3_pruned_au.py
+fam.Portal.min_id	48.2	Portal family min pairwise identity	r3_families.tsv	r3_pruned_au.py
+fam.Capsid.fam2_id	76.6	divergent MRE-only capsid pair identity	r3_families.tsv	r3_pruned_au.py
+tree.Portal.picoa_164055_324239	99.6/100	SH-aLRT/UFBoot	r3/Portal_fam1_unconstrained.treefile	r3_pruned_au.py
+tree.Portal.picoa_164055	59.5/65	SH-aLRT/UFBoot	r3/Portal_fam1_unconstrained.treefile	r3_pruned_au.py
+tree.Capsid.terfezia_picoa	100.0/100	SH-aLRT/UFBoot	r3/Capsid_fam1_unconstrained.treefile	r3_pruned_au.py
+tree.Capsid.tirmania_326008	100.0/100	SH-aLRT/UFBoot	r3/Capsid_fam1_unconstrained.treefile	r3_pruned_au.py
+prom.moen2.obs	0	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.exp	0.75	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.exp_iid	1.35	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.fold	0.00	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.Mb	1.26	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.bp	1,264,091	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.per100kb	0.00	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.gc	31.9	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.p_le	0.47	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.moen2.p_ge	1.000	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.obs	9	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.exp	7.09	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.exp_iid	11.8	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.fold	1.3	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.Mb	11.14	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.bp	11,141,440	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.per100kb	0.08	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.gc	32.0	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.p_le	0.82	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_filtered.p_ge	0.282	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.obs	1	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.exp	1.84	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.exp_iid	3.27	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.fold	0.54	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.Mb	2.48	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.bp	2,479,394	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.per100kb	0.04	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.gc	29.2	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.p_le	0.45	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_complete5.p_ge	0.841	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.obs	8	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.exp	5.26	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.exp_iid	8.56	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.fold	1.5	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.Mb	8.66	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.bp	8,662,046	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.per100kb	0.09	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.gc	32.8	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.p_le	0.91	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.mre_mag9.p_ge	0.162	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.obs	182	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.exp	70.5	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.exp_iid	126	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.fold	2.6	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.Mb	450.08	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.bp	450,080,842	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.per100kb	0.04	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.gc	43.9	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.p_le	1.00	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.excluded.p_ge	0.000	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.obs	0	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.exp	0.342	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.exp_iid	0.438	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.fold	0.00	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.Mb	2.50	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.bp	2,504,971	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.per100kb	0.00	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.gc	47.5	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.p_le	0.71	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.p_ge	1.000	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.obs	238	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.exp	4.29	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.exp_iid	3.99	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.fold	55.5	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.Mb	7.08	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.bp	7,081,652	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.per100kb	3.36	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.gc	38.4	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.p_le	1.00	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez28.p_ge	0.000	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.obs	211	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.exp	3.55	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.exp_iid	3.33	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.fold	59.4	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.Mb	6.03	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.bp	6,029,565	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.per100kb	3.50	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.gc	38.6	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.p_le	1.00	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.pez23.p_ge	0.000	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.obs	24	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.exp	0.784	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.exp_iid	0.719	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.fold	30.6	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.Mb	0.59	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.bp	589,578	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.per100kb	4.07	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.gc	30.1	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.p_le	1.00	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.p_ge	0.000	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.obs	1	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.exp	0.0181	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.exp_iid	0.0132	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.fold	55.2	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.Mb	0.01	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.bp	13,367	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.per100kb	7.48	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.gc	31.7	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.p_le	1.00	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.gyro.p_ge	0.018	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.obs	1	observed copies of TTCTATAAGTAA (both strands)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.exp	0.0188	expected, 1st-order Markov	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.exp_iid	0.016	expected, i.i.d.	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.fold	53.2	observed/expected	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.Mb	0.02	length Mb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.bp	15,858	length bp	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.per100kb	6.31	per 100 kb	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.gc	31.6	GC %	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.p_le	1.00	Poisson P(X<=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_circle.p_ge	0.019	Poisson P(X>=obs)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.core8.filtered.obs	632	TATAAGTA copies	promoter_motif_family.tsv	r4b_promoter_counts.py
+prom.core8.filtered.exp	607	TATAAGTA expected	promoter_motif_family.tsv	r4b_promoter_counts.py
+prom.core8.filtered.fold	1.04	fold	promoter_motif_family.tsv	r4b_promoter_counts.py
+prom.core8.23_disti.obs	813	TATAAGTA copies	promoter_motif_family.tsv	r4b_promoter_counts.py
+prom.core8.23_disti.exp	512	TATAAGTA expected	promoter_motif_family.tsv	r4b_promoter_counts.py
+prom.core8.23_disti.fold	1.59	fold	promoter_motif_family.tsv	r4b_promoter_counts.py
+ont.circle.n	29	Nanopore reads	BAMs in results/raw_verification	r9_numbers.py
+ont.circle.median	750	median length bp	BAMs	r9_numbers.py
+ont.circle.mean	1,062	mean length bp	BAMs	r9_numbers.py
+ont.circle.ge10kb	0.0	% >= 10 kb	BAMs	r9_numbers.py
+ont.mt.n	453	Nanopore reads	BAMs in results/raw_verification	r9_numbers.py
+ont.mt.median	701	median length bp	BAMs	r9_numbers.py
+ont.mt.mean	1,086	mean length bp	BAMs	r9_numbers.py
+ont.mt.ge10kb	0.0	% >= 10 kb	BAMs	r9_numbers.py
+ont.nuc.n	214	Nanopore reads	BAMs in results/raw_verification	r9_numbers.py
+ont.nuc.median	1,936.5	median length bp	BAMs	r9_numbers.py
+ont.nuc.mean	3,737	mean length bp	BAMs	r9_numbers.py
+ont.nuc.ge10kb	7.5	% >= 10 kb	BAMs	r9_numbers.py
+ont.p_circle_mt	0.898	MWU circle vs mtDNA	BAMs	r9_numbers.py
+ont.p_circle_nuc	7.25e-7	MWU circle vs nuclear	BAMs	r9_numbers.py
+ont.p_mt_nuc	1.45e-31	MWU mtDNA vs nuclear	BAMs	r9_numbers.py
+ont.nuc_bp	2.50	nuclear control Mb	results/raw_verification/tuber_shii_nuclear_2mb.fna	scripts/07
+ont.mt_ref_bp	589.6	kb of the Tuber mtDNA reference panel	results/raw_verification/tuber_shii_panel_ref.fna	scripts/05
+tnf.hostmt.range	0.951-0.972	cosine to Tuber host mtDNAs, 4 fungal elements	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.prophage.range	0.971-0.979	cosine to the Moeniiplasma prophage island	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.n_elements	4	fungal elements compared	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.nuc.gc	46.6	nuclear control GC	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.nuc.range	0.806-0.828	nuclear control cosine to the same references	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.Gyromitra.gc	31.7	Gyromitra GC	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.Terfezia.gc	31.4	Terfezia GC	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.Picoa.gc	33.3	Picoa GC	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+pb.read_len	7,900	PacBio read length (bp)	results/raw_verification/tirmania_spanning_pacbio.fna	r9_numbers.py
+pb.nad4.id	50.3	% aa identity to T. calosporum NAD4	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
+pb.nad4.aa	326	aligned aa	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
+pb.nad4.bits	196	bitscore	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
+pb.nad4.E	1.65e-56	E-value	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
+pb.read_len_check	7,900	length of read SRR8529727.23354 (bp)	tirmania_spanning_pacbio.fna	r9_numbers.py
+pb.contig_len	6,156	WHUY01000373.1 length (bp)	data/contigs/Tirmania_WHUY373_WHUY01000373.1.fna	r9_numbers.py
+pb.nad4_read_coords	663-1630	read positions of the nad4 blastx alignment	results/raw_verification/tirmania_pb_vs_mtprots.tsv	none (ad hoc blastx, archived)
+withdrawn.conserved_Trp	14/15, 15/18	typed conserved-Trp-column TGA fractions (Portal, Capsid) in the original text; no script	manuscript/manuscript.tex (original)	none
+pb.contig_aln_read_coords	6278-7879	read coordinates of the contig alignment	recomputed here	r9_numbers.py
+pb.contig_aln_contig_coords	1-1549	contig coordinates of the alignment	recomputed here	r9_numbers.py
+pb.contig_aln_bp	1650	best blastn alignment of the read to WHUY01000373.1 (bp)	recomputed here	r9_numbers.py
+pb.contig_aln_id	88.4	% identity of that alignment	recomputed here	r9_numbers.py
+pb.contig_mt_homology_bp	0	blastn hits (word 11, E<=1e-10) of WHUY01000373.1 to the 23 distinct mitogenomes (0 = none)	recomputed here	r9_numbers.py
+rna.n_contigs	38	Logan RNA contigs aligned to ML121749.1	terfezia_logan_rna_vs_ML121749.tsv	ad hoc blastn (archived output)
+rna.n_100pct	38	at 100.000% identity	terfezia_logan_rna_vs_ML121749.tsv	ad hoc blastn (archived output)
+rna.whole_cov	48.7	% of the 20,850-bp contig covered by the 38 contigs	recomputed here	r9_numbers.py
+rna.contig_len	20,850	ML121749.1 length (bp)	data/contigs/Terfezia_ML121749_ML121749.1.fna	r9_numbers.py
+rna.cov.ATPase	38.7	% of feature covered	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.ATPase.start_bp	1875	start bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.ATPase.end_bp	3828	end bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.ATPase.start	1.88	start kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.ATPase.end	3.83	end kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.ATPase.aa	651	aa	fig3_panelC_coordinates.tsv	r5_fig3.py
+rna.cov.Capsid	19.6	% of feature covered	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Capsid.start_bp	4281	start bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Capsid.end_bp	5283	end bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Capsid.start	4.28	start kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Capsid.end	5.28	end kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Capsid.aa	334	aa	fig3_panelC_coordinates.tsv	r5_fig3.py
+rna.cov.Scaffold	53.8	% of feature covered	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Scaffold.start_bp	6033	start bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Scaffold.end_bp	7125	end bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Scaffold.start	6.03	start kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Scaffold.end	7.12	end kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Scaffold.aa	364	aa	fig3_panelC_coordinates.tsv	r5_fig3.py
+rna.cov.Portal	44.6	% of feature covered	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Portal.start_bp	7142	start bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Portal.end_bp	8066	end bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Portal.start	7.14	start kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Portal.end	8.07	end kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Portal.aa	308	aa	fig3_panelC_coordinates.tsv	r5_fig3.py
+rna.cov.Recombinase	52.0	% of feature covered	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Recombinase.start_bp	8525	start bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Recombinase.end_bp	9319	end bp	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Recombinase.start	8.53	start kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+fig3.Recombinase.end	9.32	end kb	fig3_panelC_coordinates.tsv	r5_fig3.py
+rna.stranded_reads_total	205,173	stranded reads mapped to ML121749.1 (slice)	terfezia_rna_SRR4051876_nreads.txt	scripts/05
+rna.stranded_reads_on_features	1	reads on all features	05_terfezia_stranded_rna_expression.tsv	scripts/05
+fig3.mt_homology_bp	1,786	bp of ML121749.1 with mitochondrial homology (merged)	r5_ml121749_mt_homology.tsv	r5_fig3.py
+fig3.mt_homology_kb_end	18.3-20.85	mt homology at the 3' end of ML121749.1 (kb)	r5_fig3.out	r5_fig3.py
+tga.cargo_vs_head_p	0.011	Fisher, TGA:TGG in the 13 cargo ORFs vs the intact head-gene ORFs of five fungi	TableS3_revised.tsv + TableS2a_revised.tsv	r9_numbers.py
+pfam.distinct.ATPase	13	distinct ATPase sequences scanned (entries minus the 2 seed copies of fungal ORFs)	pfam_roles.tsv	r6_pfam_roles.py
+pfam.entries.ATPase	15	ATPase entries including the 2 seed copies	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.ATPase.ploop	12	distinct sequences whose best hit is a generic P-loop family	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.ATPase.nohit	1	distinct sequences with no significant hit	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Capsid	14	distinct Capsid sequences scanned (entries minus the 2 seed copies of fungal ORFs)	pfam_roles.tsv	r6_pfam_roles.py
+pfam.entries.Capsid	16	Capsid entries including the 2 seed copies	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Capsid.ploop	0	distinct sequences whose best hit is a generic P-loop family	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Capsid.nohit	14	distinct sequences with no significant hit	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Portal	9	distinct Portal sequences scanned (entries minus the 2 seed copies of fungal ORFs)	pfam_roles.tsv	r6_pfam_roles.py
+pfam.entries.Portal	11	Portal entries including the 2 seed copies	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Portal.ploop	0	distinct sequences whose best hit is a generic P-loop family	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Portal.nohit	9	distinct sequences with no significant hit	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Scaffold	5	distinct Scaffold sequences scanned (entries minus the 2 seed copies of fungal ORFs)	pfam_roles.tsv	r6_pfam_roles.py
+pfam.entries.Scaffold	7	Scaffold entries including the 2 seed copies	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Scaffold.ploop	1	distinct sequences whose best hit is a generic P-loop family	pfam_roles.tsv	r6_pfam_roles.py
+pfam.distinct.Scaffold.nohit	4	distinct sequences with no significant hit	pfam_roles.tsv	r6_pfam_roles.py
+pfam.panel_composition	939 + 121 + 1	P-loop clan CL0023 + phage-head families + one Lon_C anchor (PF05362) = 1,061 HMMs	pfam/panel_accessions.json	r6_pfam_roles.py
+euph.distinct_cds	10	distinct Moeniiplasma CDS behind the Euphorbia alignments >=50 bits	results/02_moeniiplasma_vs_all_mtdna_hits.tsv	scripts/02
+tnf.Gyromitra.gc2	31.70	Gyromitra element GC, 2 decimals	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.Tuber_shii_16kb.gc2	31.56	Tuber_shii_16kb element GC, 2 decimals	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.Terfezia.gc2	31.45	Terfezia element GC, 2 decimals	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+tnf.Picoa.gc2	33.31	Picoa element GC, 2 decimals	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
+AU.Portal.earlier_run_p_AU	1.8e-3	p_AU of the earlier run (no script) on the same Portal alignment (identical logL)	tables_revised/TableS4_revised.tsv	none
+S2a.integrated_taxa	4	integrated-mtDNA taxa in Table S2a (Terfezia, Picoa, Tirmania, Pseudorhizina)	tables_revised/TableS2a_revised.tsv	r8_tables_figures.py
+S1.declared_windows	3	declared windows: two on CP125275.1, one on NZ_LN828718.1	TableS1_revised.tsv	r1_tableS1.py
+r3.dup_collapse_id	95	near-duplicate MRE sequences above this % identity were to be collapsed (none were)	r3_pruned_au.py	r3_pruned_au.py
+r3.min_shared_columns	50	minimum shared alignment columns for a pairwise identity	r3_pruned_au.py	r3_pruned_au.py
+prom.moen2.exp_2dp	0.75	expected copies, 2 decimals (Moeniiplasma, 2 chromosomes)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tsh_nuc.exp_2dp	0.34	expected copies, 2 decimals (T. shii nuclear)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+prom.tuber_mt.exp_2dp	0.78	expected copies, 2 decimals (Tuber mtDNA panel)	promoter_motif_counts.tsv	r4b_promoter_counts.py
+S1win.widened_narrowed.max_p	0.003	largest p over all widened/narrowed-window comparisons (rounded up in text as <0.003)	TableS1_window_sensitivity.tsv	r1_tableS1.py
+S1win.widened_narrowed.max_p_bound	0.003	bound quoted in text	TableS1_window_sensitivity.tsv	r9_numbers.py
+S1win.NZ_LN828718.1.shifted_+10kb.p_nonprophage_sci	1.97e-4	p vs other CDS, LN +10 kb	TableS1_window_sensitivity.tsv	r1_tableS1.py
+circle.sizes_kb_1dp	13.4, 15.9	Gyromitra (13,367 bp) and T. shii (15,858 bp) circle sizes, kb, 1 decimal	06_clean_tetranucleotide_similarity.tsv	scripts/06
+Win8.contig_kb	14.4	SRR11908123_149 length, kb (14,436 bp)	results/head_genes/Morchella_Win8_DNA_SRR11908123_head_contigs.fna	scripts/04
+circle.sizes_kb	13.3, 15.9	Gyromitra and T. shii circle sizes in kb (13,367 bp; 15,858 bp)	06_clean_tetranucleotide_similarity.tsv	scripts/06
+pb.read_kb	7.9	PacBio read length in kb (7,900 bp)	tirmania_spanning_pacbio.fna	r9_numbers.py
+prom.pez23.fold_int	59	fold enrichment rounded	promoter_motif_counts.tsv	r4b_promoter_counts.py
+dnds.cap_pS	0.73	pS cap in the shipped scripts/06 (JC dS = 2.718 at the cap)	scripts/06_*.py	scripts/06
+label.conjecture	158	Conjecture number	-	-
+label.kmer	256	256-mer tetranucleotide vectors	scripts/06	scripts/06
+label.Win8_strain	2015	Morchella 2015-Win8 strain label	scripts/01	scripts/01
+label.date	2026	manuscript date	-	-
+label.orcid	0009-0003-1626-5919	author ORCID	-	-
+label.ML121749	121749.1	contig accession ML121749.1	data/contigs	scripts/01
+withdrawn.promoter_p1	5.11e-4	shipped promoter p-value, withdrawn: produced by no script	manuscript/manuscript.tex (original)	none
+withdrawn.promoter_p2	1.33e-4	shipped promoter p-value, withdrawn: produced by no script	manuscript/manuscript.tex (original)	none
+withdrawn.S1_LN_p	1.78e-6	shipped LN828718.1 non-prophage p, wrong (file value 4.30e-6)	manuscript/manuscript.tex (original)	none
+withdrawn.capsid_median	0.140	shipped Capsid fungal-MRE median omega, withdrawn	results/phylogeny/06_strict_dnds_table4.tsv	scripts/06
+withdrawn.ATPase_lowest	0.128, 0.268	two lowest shipped ATPase omega values	results/phylogeny/06_strict_dnds_table4.tsv	scripts/06
+withdrawn.AU_ATPase	1004.70	shipped ATPase dlnL (paralogy)	results/phylogeny/07c_full_mre_au_tests.tsv	scripts/07c
+const.windows	154-166 kb and 207-211 kb (CP125275.1); 269-287 kb (NZ_LN828718.1)	method constant	scripts/03 lines 100-110; scripts/08 lines 47-58	scripts/03 lines 100-110; scripts/08 lines 47-58
+const.filter	bitscore 50; E 1e-6; coverage 25%; bitscore 80	method constant	scripts/03; r1_tableS1.py	scripts/03; r1_tableS1.py
+const.orf_params	start ATG/GTG/TTG; +-2 kb; overlap 60%; truncation threshold 75%	method constant	r2_cargo_orfs.py	r2_cargo_orfs.py
+const.inventory	ORF >= 70% of reference length; DIAMOND E 1e-5; eight-sequence seed database	method constant	scripts/04	scripts/04
+const.pfam	Z 25000; E 1e-3; 1,061 HMMs	method constant	r6_pfam_roles.py	r6_pfam_roles.py
+const.dnds	pS 0.552; JC dS > 1	method constant	r7_dnds.py	r7_dnds.py
+const.tree	LG+F+G4; 40% identity; 70% / 80% fragment cut; 10,000 RELL	method constant	r3_pruned_au.py	r3_pruned_au.py
+const.seed_db	five UniProt-verified controls	method constant	r6_controls/verified_controls.faa	r6_controls/verified_controls.faa
+const.window_shift	10 kb shift	method constant	r1_tableS1.py	r1_tableS1.py

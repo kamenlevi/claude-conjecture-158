@@ -1,0 +1,23 @@
+dataset                                   len(Mb)    GC%   obs   E[iid]   E[MM1]  P(obs|E_MM1)
+Moeniiplasma 2 complete chromosomes         1.264   31.9     0     1.35     0.75         0.473
+ALL MRE NCBI genomes (all_mre_ncbi)       461.222   43.6   191   134.07    75.71             0
+T. shii nuclear 2.5 Mb                      2.505   47.5     0     0.44     0.34          0.71
+28 Pezizales mitogenomes                    7.082   38.4   238     3.99     4.29             0
+Gyromitra 13.3 kb circle                    0.013   31.7     1     0.01     0.02        0.0179
+
+--- tuber_shii_panel_ref.fna records ---
+   CIRCLE_SRR41478672_2035            6822 bp  GC 30.3  motif=1
+   NUCLEAR_SRR41478672_2367          14156 bp  GC 47.9  motif=0
+   CIRCLE_SRR41478672_4207            6939 bp  GC 32.1  motif=0
+   NUCLEAR_SRR41478672_7968           9525 bp  GC 44.7  motif=0
+   CIRCLE_SRR41478672_8794            2097 bp  GC 33.8  motif=0
+   MTDNA_CM115277.1                 302175 bp  GC 30.3  motif=13
+   MTDNA_NC_053885.1                287403 bp  GC 29.9  motif=11
+   CIRCLE recs: obs=1 len=15858 GC=31.6 E[MM1]=0.019
+   other recs (mtDNA panel): obs=24 len=613259 GC=30.7 E[MM1]=0.771
+
+--- motif-family counts across ALL MRE genomes (sanity: is the 9-mer core present?) ---
+   TATAAGTAA      obs= 6859  E[MM1]= 3524.50  len=461.22 Mb GC=43.6
+   ATATAAGTA      obs= 8273  E[MM1]= 3105.89  len=461.22 Mb GC=43.6
+   TATAAGTA       obs=21181  E[MM1]=11000.87  len=461.22 Mb GC=43.6
+   TTCTATAAGTAA   obs=  191  E[MM1]=   75.71  len=461.22 Mb GC=43.6

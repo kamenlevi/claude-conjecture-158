@@ -1,0 +1,6 @@
+feature	start_bp	end_bp	aa	strand	source	rna_covered_pct
+ATPase	1875	3828	651.0	-1	Code-4 ORF store, oid=Terfezia_boudieri__28	38.7
+Capsid	4281	5283	334.0	-1	Code-4 ORF store, oid=Terfezia_boudieri__27	19.6
+Scaffold	6033	7125	364.0	-1	Code-4 ORF store, oid=Terfezia_boudieri__26	53.8
+Portal	7142	8066	308.0	-1	Code-4 ORF store, oid=Terfezia_boudieri__31	44.6
+Recombinase (XerC-like)	8525	9319		0	best recombinase tblastn hit mread185_000261 bs=326.0	52.0

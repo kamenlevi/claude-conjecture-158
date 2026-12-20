@@ -1,0 +1,23 @@
+28 records, 23 distinct genomes; distinct genomes with >=1 copy: 18/23; median 11.0, max 19, total 211
+                                                                                    dataset  n_records  length_bp  gc_pct  observed  expected_markov1  obs_over_exp_markov1  per_100kb  poisson_p_ge_obs_markov1  poisson_p_le_obs_markov1
+    Moeniiplasma, the 2 complete chromosomes analysed in the paper (CP125275.1, LN828718.1)          2    1264091   31.85         0            0.7496                     0          0                         1                    0.4726
+                          All genuine Mollicutes/MRE assemblies (R4 filtered set, 14 files)        320   11141440   31.98         9             7.088                  1.27    0.08078                    0.2824                    0.8215
+                               of which 5 complete MRE chromosomes (CP125274-277, LN828718)          5    2479394   29.17         1             1.842                 0.543    0.04033                    0.8415                    0.4505
+                         of which 9 MAG assemblies (GCA_001017685/705, GCA_0214096-0214097)        315    8662046   32.78         8             5.262                  1.52    0.09236                    0.1622                    0.9134
+EXCLUDED non-MRE assemblies (Aspergillus, Melaleuca, Phytophthora, Listeria, Endobacterium)       1446  450080842   43.93       182             70.49                 2.582    0.04044                 1.373e-28                         1
+                         T. shii nuclear reads/contigs, 2.5 Mb (tuber_shii_nuclear_2mb.fna)        132    2504971   47.52         0             0.342                     0          0                         1                    0.7104
+                                   28 Pezizales mitogenome records (5 are exact duplicates)         28    7081652   38.41       238             4.288                  55.5      3.361                         0                         1
+                                     23 distinct Pezizales mitogenomes (duplicates removed)         23    6029565   38.59       211             3.555                 59.36      3.499                2.176e-286                         1
+               Tuber mtDNA panel (T. calosporum NC_053885.1 + T. panzhihuanense CM115277.1)          2     589578   30.11        24            0.7836                 30.63      4.071                 2.186e-27                         1
+                                                                   Gyromitra 13.3-kb circle          1      13367    31.7         1            0.0181                 55.25      7.481                   0.01794                    0.9998
+                                                  Tuber shii free circle (3 CIRCLE contigs)          3      15858   31.56         1           0.01878                 53.25      6.306                   0.01861                    0.9998
+
+       motif                           dataset  length_bp  observed  expected_markov1  obs_over_exp
+   TATAAGTAA                  filtered MRE set   11141440       254               269        0.9443
+   TATAAGTAA 23 distinct Pezizales mitogenomes    6029565       410             188.7         2.173
+   ATATAAGTA                  filtered MRE set   11141440       224             165.3         1.355
+   ATATAAGTA 23 distinct Pezizales mitogenomes    6029565       149             150.9        0.9871
+    TATAAGTA                  filtered MRE set   11141440       632             607.3         1.041
+    TATAAGTA 23 distinct Pezizales mitogenomes    6029565       813               512         1.588
+TTCTATAAGTAA                  filtered MRE set   11141440         9             7.088          1.27
+TTCTATAAGTAA 23 distinct Pezizales mitogenomes    6029565       211             3.555         59.36

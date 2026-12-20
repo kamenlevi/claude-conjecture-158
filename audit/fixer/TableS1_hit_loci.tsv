@@ -1,0 +1,73 @@
+genome	locus_tag	start	end	aa	in_declared_window	product	best_bitscore
+Moeniiplasma sp. (CP125275.1)	mread185_000033	31580	32147	188	False	hypothetical protein	54.7
+Moeniiplasma sp. (CP125275.1)	mread185_000035	32422	32767	114	False	hypothetical protein	56.2
+Moeniiplasma sp. (CP125275.1)	mread185_000037	33202	34060	285	False	Tyrosine recombinase XerC	233.0
+Moeniiplasma sp. (CP125275.1)	mread185_000084	75851	76052	66	False	Lipopolysaccharide assembly protein A	55.8
+Moeniiplasma sp. (CP125275.1)	mread185_000133	117758	118154	131	False	hypothetical protein	62.0
+Moeniiplasma sp. (CP125275.1)	mread185_000145	128284	128566	93	False	Endoribonuclease HigB	83.2
+Moeniiplasma sp. (CP125275.1)	mread185_000150	131400	132156	251	False	Sporulation initiation inhibitor protein Soj	267.0
+Moeniiplasma sp. (CP125275.1)	mread185_000168	146233	146830	198	False	Tyrosine recombinase XerD	53.5
+Moeniiplasma sp. (CP125275.1)	mread185_000172	147929	148475	181	False	Tyrosine recombinase XerD	58.2
+Moeniiplasma sp. (CP125275.1)	mread185_000184	154632	154950	105	True	hypothetical protein	56.6
+Moeniiplasma sp. (CP125275.1)	mread185_000188	156558	159495	978	True	hypothetical protein	450.0
+Moeniiplasma sp. (CP125275.1)	mread185_000189	159498	159969	156	True	Lon protease	171.0
+Moeniiplasma sp. (CP125275.1)	mread185_000190	160250	160916	221	True	hypothetical protein	264.0
+Moeniiplasma sp. (CP125275.1)	mread185_000191	160872	161433	186	True	hypothetical protein	315.0
+Moeniiplasma sp. (CP125275.1)	mread185_000192	161435	161834	132	True	hypothetical protein	152.0
+Moeniiplasma sp. (CP125275.1)	mread185_000193	161823	162078	84	True	Cell division coordinator CpoB	50.8
+Moeniiplasma sp. (CP125275.1)	mread185_000194	162079	163078	332	True	hypothetical protein	345.0
+Moeniiplasma sp. (CP125275.1)	mread185_000196	163286	164042	251	True	Chromosome partition protein Smc	117.0
+Moeniiplasma sp. (CP125275.1)	mread185_000197	164051	164981	309	True	hypothetical protein	410.0
+Moeniiplasma sp. (CP125275.1)	mread185_000198	164983	165322	112	True	hypothetical protein	94.7
+Moeniiplasma sp. (CP125275.1)	mread185_000219	182122	182563	146	False	Tyrosine recombinase XerD	161.0
+Moeniiplasma sp. (CP125275.1)	mread185_000225	187068	187548	159	False	Tyrosine recombinase XerC	89.4
+Moeniiplasma sp. (CP125275.1)	mread185_000226	187675	187912	78	False	Tyrosine recombinase XerC	94.7
+Moeniiplasma sp. (CP125275.1)	mread185_000255	208070	208523	150	True	hypothetical protein	181.0
+Moeniiplasma sp. (CP125275.1)	mread185_000256	208515	209064	182	True	hypothetical protein	213.0
+Moeniiplasma sp. (CP125275.1)	mread185_000257	209423	209618	64	True	hypothetical protein	87.4
+Moeniiplasma sp. (CP125275.1)	mread185_000259	209748	210261	170	True	hypothetical protein	172.0
+Moeniiplasma sp. (CP125275.1)	mread185_000261	211233	212067	277	False	Tyrosine recombinase XerC	326.0
+Moeniiplasma sp. (CP125275.1)	mread185_000262	212069	212246	58	False	hypothetical protein	53.5
+Moeniiplasma sp. (CP125275.1)	mread185_000275	221854	222178	107	False	hypothetical protein	69.7
+Moeniiplasma sp. (CP125275.1)	mread185_000276	222170	222575	134	False	hypothetical protein	115.0
+Moeniiplasma sp. (CP125275.1)	mread185_000280	223727	224447	239	False	Lon protease	81.6
+Moeniiplasma sp. (CP125275.1)	mread185_000326	273403	274039	211	False	Tyrosine recombinase XerC	201.0
+Moeniiplasma sp. (CP125275.1)	mread185_000374	319831	320437	201	False	hypothetical protein	102.0
+Moeniiplasma sp. (CP125275.1)	mread185_000413	352670	353282	203	False	Lon protease	94.4
+Moeniiplasma sp. (CP125275.1)	mread185_000455	385476	385827	116	False	Endoribonuclease EndoA	61.6
+Moeniiplasma sp. (CP125275.1)	mread185_000478	401899	402280	126	False	Endoribonuclease MazF	76.3
+Moeniiplasma sp. (CP125275.1)	mread185_000489	411244	413500	751	False	hypothetical protein	115.0
+Moeniiplasma sp. (CP125275.1)	mread185_000569	473842	474709	288	False	Tyrosine recombinase XerD	194.0
+Moeniiplasma sp. (CP125275.1)	mread185_000601	502177	504007	609	False	Lon protease 1	82.0
+Moeniiplasma sp. (CP125275.1)	mread185_000640	537246	539634	795	False	Lon protease 1	84.0
+Moeniiplasma sp. (CP125275.1)	mread185_000673	572714	573881	388	False	hypothetical protein	52.8
+Moeniiplasma sp. (CP125275.1)	mread185_000685	584471	585530	352	False	Lon protease	55.8
+Moeniiplasma sp. (CP125275.1)	mread185_000705	602674	603022	115	False	Tyrosine recombinase XerC	108.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS00420	23347	24949	533	False	lecithin retinol acyltransferase family protein	189.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS00430	26255	27920	554	False	AAA family ATPase	103.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS00505	42407	43010	200	False	hypothetical protein	97.8
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01710	269228	270149	306	True	hypothetical protein	111.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01760	275132	275315	60	True	hypothetical protein	62.4
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01765	275325	277299	657	True	AAA family ATPase	533.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01795	279274	282067	930	True	hypothetical protein	390.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01815	283294	284407	370	True	hypothetical protein	402.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01830	284716	285184	155	True	hypothetical protein	98.2
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01835	285327	285990	220	True	hypothetical protein	57.4
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01840	285989	286850	286	True	tyrosine-type recombinase/integrase	236.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS01895	294454	295621	388	False	AAA family ATPase	51.2
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02225	360107	360317	69	False	hypothetical protein	62.8
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02315	366640	367060	139	False	tyrosine-type recombinase/integrase	54.3
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS04035	369443	370340	298	False	tyrosine-type recombinase/integrase	252.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02350	371314	371605	96	False	hypothetical protein	53.1
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02505	393813	396228	804	False	endopeptidase La	83.2
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02715	431771	432116	114	False	type II toxin-antitoxin system PemK/MazF family toxin	55.8
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02885	467962	468304	113	False	type II toxin-antitoxin system PemK/MazF family toxin	52.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02915	471571	473143	523	False	AAA family ATPase	75.9
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS02985	488818	489643	274	False	tyrosine-type recombinase/integrase	248.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS03060	494738	495683	314	False	hypothetical protein	69.3
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS03095	497484	498453	322	False	hypothetical protein	56.6
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS03130	507681	510642	986	False	P-loop NTPase family protein	85.5
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS03135	510808	511423	204	False	hypothetical protein	100.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS03240	525384	525864	159	False	hypothetical protein	61.6
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS03610	576810	577263	150	False	type II toxin-antitoxin system PemK/MazF family toxin	65.9
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	DHMRE_RS03710	598833	599385	183	False	tyrosine-type recombinase/integrase	54.3

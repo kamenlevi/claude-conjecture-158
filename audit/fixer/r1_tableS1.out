@@ -1,0 +1,85 @@
+REGRESSION: recomputed 'published' columns equal shipped Table S1 -> True
+
+### TableS1_revised (key columns)
+                                           genome  prophage_hits  prophage_total  core_housekeeping_hits  core_housekeeping_total  fisher_p_vs_core  all_nonprophage_hits  all_nonprophage_total  fisher_p_vs_nonprophage  core_housekeeping_hits_unfiltered  fisher_p_vs_core_unfiltered  fisher_p_vs_nonprophage_unfiltered core_loci_hit_unfiltered
+                    Moeniiplasma sp. (CP125275.1)             15              23                       0                      125      3.730337e-15                    29                    694             1.827965e-14                                  1                 5.631967e-14                        2.711510e-14          mread185_000243
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)              8              28                       0                      106      1.491653e-06                    20                    669             4.295180e-06                                  1                 1.153071e-05                        7.668255e-06            DHMRE_RS02725
+
+### filter sensitivity
+                                           genome    filter  prophage_hits  prophage_total  core_hits  core_total  nonprophage_hits  nonprophage_total  fisher_p_vs_core  fisher_p_vs_nonprophage
+                    Moeniiplasma sp. (CP125275.1) published             15              23          0         125                29                694          3.73e-15                 1.83e-14
+                    Moeniiplasma sp. (CP125275.1)      bs50             15              23          1         125                30                694          5.63e-14                 2.71e-14
+                    Moeniiplasma sp. (CP125275.1)  bs50_noE             15              23          1         125                30                694          5.63e-14                 2.71e-14
+                    Moeniiplasma sp. (CP125275.1)      bs40             15              23          1         125                33                694          5.63e-14                 8.31e-14
+                    Moeniiplasma sp. (CP125275.1)      bs80             13              23          0         125                17                694           7.5e-13                 5.73e-14
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) published              8              28          0         106                20                669          1.49e-06                  4.3e-06
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)      bs50              8              28          1         106                22                669          1.15e-05                 7.67e-06
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)  bs50_noE              8              28          1         106                22                669          1.15e-05                 7.67e-06
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)      bs40              8              28          2         106                26                669          4.95e-05                 2.14e-05
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)      bs80              6              28          0         106                 8                669          5.25e-05                 5.81e-06
+
+### window sensitivity
+                                           genome               window_variant  prophage_hits  prophage_total  prophage_pct  core_hits  core_total  nonprophage_hits  nonprophage_total  fisher_p_vs_core  fisher_p_vs_nonprophage
+                    Moeniiplasma sp. (CP125275.1)                 as published             15              23          65.2          0         125                29                694          3.73e-15                 1.83e-14
+                    Moeniiplasma sp. (CP125275.1)                only 154-166k             11              17          64.7          0         125                33                700          1.55e-12                 1.22e-10
+                    Moeniiplasma sp. (CP125275.1)                only 207-211k              4               6          66.7          0         125                40                711          1.28e-06                  0.00017
+                    Moeniiplasma sp. (CP125275.1)  widened 150-170k + 203-215k             17              50            34          0         121                27                667          8.72e-11                 2.38e-10
+                    Moeniiplasma sp. (CP125275.1) narrowed 156-164k + 208-210k             12              16            75          0         125                32                701          2.28e-14                  9.2e-13
+                    Moeniiplasma sp. (CP125275.1)                shifted +10kb              2              20            10          0         118                42                697            0.0201                    0.351
+                    Moeniiplasma sp. (CP125275.1)                shifted -10kb              3              23            13          0         124                41                694           0.00341                    0.162
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)                 as published              8              28          28.6          0         106                20                669          1.49e-06                  4.3e-06
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)             widened 265-291k              8              40            20          0         106                20                657          1.83e-05                 7.71e-05
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)            narrowed 272-284k              4              16            25          0         106                24                681          0.000207                  0.00273
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)                shifted +10kb              6              24            25          0         106                22                673          2.26e-05                 0.000197
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)                shifted -10kb              3              29          10.3          0         106                25                668           0.00911                    0.105
+
+Boundary-free core-housekeeping tally: published filter 0/231; unfiltered (bs>=50) 2/231
+
+### hit loci outside the declared windows (published filter): annotation census
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) 20 hits outside window; 7 annotated 'hypothetical'
+product
+hypothetical protein                                     7
+tyrosine-type recombinase/integrase                      4
+AAA family ATPase                                        3
+type II toxin-antitoxin system PemK/MazF family toxin    3
+lecithin retinol acyltransferase family protein          1
+endopeptidase La                                         1
+P-loop NTPase family protein                             1
+Moeniiplasma sp. (CP125275.1) 29 hits outside window; 9 annotated 'hypothetical'
+product
+hypothetical protein                            9
+Tyrosine recombinase XerC                       6
+Tyrosine recombinase XerD                       4
+Lon protease                                    3
+Lon protease 1                                  2
+Lipopolysaccharide assembly protein A           1
+Endoribonuclease HigB                           1
+Sporulation initiation inhibitor protein Soj    1
+Endoribonuclease EndoA                          1
+Endoribonuclease MazF                           1
+
+### hit loci inside the declared windows
+                                           genome       locus_tag  start  aa                             product  best_bitscore
+                    Moeniiplasma sp. (CP125275.1) mread185_000184 154632 105                hypothetical protein           56.6
+                    Moeniiplasma sp. (CP125275.1) mread185_000188 156558 978                hypothetical protein          450.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000189 159498 156                        Lon protease          171.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000190 160250 221                hypothetical protein          264.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000191 160872 186                hypothetical protein          315.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000192 161435 132                hypothetical protein          152.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000193 161823  84      Cell division coordinator CpoB           50.8
+                    Moeniiplasma sp. (CP125275.1) mread185_000194 162079 332                hypothetical protein          345.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000196 163286 251    Chromosome partition protein Smc          117.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000197 164051 309                hypothetical protein          410.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000198 164983 112                hypothetical protein           94.7
+                    Moeniiplasma sp. (CP125275.1) mread185_000255 208070 150                hypothetical protein          181.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000256 208515 182                hypothetical protein          213.0
+                    Moeniiplasma sp. (CP125275.1) mread185_000257 209423  64                hypothetical protein           87.4
+                    Moeniiplasma sp. (CP125275.1) mread185_000259 209748 170                hypothetical protein          172.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01710 269228 306                hypothetical protein          111.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01760 275132  60                hypothetical protein           62.4
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01765 275325 657                   AAA family ATPase          533.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01795 279274 930                hypothetical protein          390.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01815 283294 370                hypothetical protein          402.0
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01830 284716 155                hypothetical protein           98.2
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01835 285327 220                hypothetical protein           57.4
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)   DHMRE_RS01840 285989 286 tyrosine-type recombinase/integrase          236.0

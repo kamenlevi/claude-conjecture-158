@@ -1,0 +1,67 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# LaTeX build files (manuscript.pdf is kept)
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+manuscript/*.synctex.gz
+audit/fixer/build/
+audit/fixer/figures
+
+# Large public inputs (re-downloaded by scripts/01, 03, 04, 07c; ~0.65 GB)
+data/logan/
+data/pdb/
+data/moeniiplasma/all_mre_ncbi/
+# Small inputs are kept: data/contigs, data/pezizales_mtdna, data/moeniiplasma/*.{fna,faa,gb}
+
+# BLAST / DIAMOND databases and the 461 MB concatenation of all MRE genomes (rebuilt by scripts/07c)
+results/phylogeny/all_mre_genomes.fna
+results/phylogeny/all_mre_genomes.fna.*
+results/scan_tmp/*db.*
+results/scan_tmp/targets_nucldb.*
+results/scan_tmp/all_targets_mtdna.fna
+results/head_genes/*.dmnd
+results/raw_verification/*.fastq.gz
+
+# IQ-TREE scratch (the .iqtree reports, .treefile, .contree and .trees files are kept)
+results/**/*.ckp.gz
+results/**/*.log
+results/**/*.mldist
+results/**/*.bionj
+results/**/*.parstree
+results/**/*.splits.nex
+
+# Verifier / fixer scratch
+audit/tmp/
+
+# Local-only files (contain absolute paths or are bookkeeping)
+SUBMISSION_CHECKLIST.md
+CLAUDE_AUDIT_PROMPT.md
+
+# Fixer scratch, re-created by audit/fixer/r*.py (Pfam HMMs are re-fetched by pfam/fetch_hmms.sh)
+audit/fixer/tmp/
+audit/fixer/pfam/hmms/
+audit/fixer/pfam/CL0023*.json
+audit/fixer/pfam/phage_search_hits.json
+audit/fixer/pfam/fetch*.log
+audit/fixer/pfam/fetch_done.flag
+audit/fixer/r3/*.ckp.gz
+audit/fixer/r3/*.mldist
+audit/fixer/r3/*.bionj
+audit/fixer/r3/*.parstree
+audit/fixer/r3/*.splits.nex
+audit/fixer/r3/*.log
+audit/fixer/manuscript/*.aux
+audit/fixer/manuscript/*.log
+audit/fixer/manuscript/*.out
+audit/fixer/manuscript/pg-*.png
+
+# Release helpers and drafts (local; release_prep.py copies the final files to the root)
+audit/fixer/scaffold/

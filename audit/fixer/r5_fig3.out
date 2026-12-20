@@ -1,0 +1,15 @@
+23 distinct mitogenomes written; 28 -> 23
+
+ML121749.1 length 20850
+                feature  start_bp  end_bp    aa  strand                                                source  rna_covered_pct
+                 ATPase      1875    3828 651.0      -1           Code-4 ORF store, oid=Terfezia_boudieri__28             38.7
+                 Capsid      4281    5283 334.0      -1           Code-4 ORF store, oid=Terfezia_boudieri__27             19.6
+               Scaffold      6033    7125 364.0      -1           Code-4 ORF store, oid=Terfezia_boudieri__26             53.8
+                 Portal      7142    8066 308.0      -1           Code-4 ORF store, oid=Terfezia_boudieri__31             44.6
+Recombinase (XerC-like)      8525    9319   NaN       0 best recombinase tblastn hit mread185_000261 bs=326.0             52.0
+
+mt-homology intervals (blastn word 11, E<=1e-10, merged gap 200): [[1, 67], [347, 619], [952, 1145], [18260, 18364], [19704, 20850]]  total bp 1786
+Moeniiplasma tblastn-hit intervals (bs>=50, merged gap 600): [[325, 5283], [6721, 9551], [10900, 11497], [12664, 13104]]
+RNA contigs: 38  whole-contig coverage % 48.7
+Nanopore: circle n=29, mt n=453, nuc n=214; p(circle,mt)=0.898; p(circle,nuc)=7.250e-07
+callout values: PacBio nad4 E = 1.65e-56 | motif pez obs/exp 211 3.55 | MRE 9 7.09

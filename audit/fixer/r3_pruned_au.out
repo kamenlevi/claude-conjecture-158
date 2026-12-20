@@ -1,0 +1,88 @@
+variant   role                        seq     action                                                 reason
+   main Portal      FUNGAL_Morchella_Win8    dropped        Win8: non-orthologous, non-mitochondrial contig
+   main Capsid      FUNGAL_Morchella_Win8    dropped        Win8: non-orthologous, non-mitochondrial contig
+   main Capsid  MRE_GCA_021409645_1_21544 not tested        Capsid_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+   main Capsid MRE_NUCC_LN828718_1_269361 not tested        Capsid_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+   main Capsid   MRE_GCA_021409645_1_5707 not tested        Capsid_fam3: 0 fungal + 1 MRE (needs >=2 + >=2)
+   main Capsid   MRE_GCA_001017685_1_6182 not tested        Capsid_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)
+   main ATPase      FUNGAL_Tirmania_nivea    dropped             fragment: 329 aa < 70% of panel median 656
+   main ATPase      FUNGAL_Morchella_Win8    dropped        Win8: non-orthologous, non-mitochondrial contig
+   main ATPase  MRE_GCA_021409665_1_70088    dropped             fragment: 382 aa < 70% of panel median 656
+   main ATPase  MRE_GCA_021409705_1_10776    dropped             fragment: 382 aa < 70% of panel median 656
+   main ATPase    FUNGAL_Gyromitra_circle not tested        ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+   main ATPase   MRE_GCA_021409665_1_8891 not tested        ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+   main ATPase MRE_NUCC_CP125274_1_327444 not tested        ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+   main ATPase MRE_NUCC_LN828718_1_275332 not tested        ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+   main ATPase   FUNGAL_Terfezia_boudieri not tested        ATPase_fam2: 2 fungal + 1 MRE (needs >=2 + >=2)
+   main ATPase            FUNGAL_Picoa_sp not tested        ATPase_fam2: 2 fungal + 1 MRE (needs >=2 + >=2)
+   main ATPase   MRE_GCA_001017685_1_6897 not tested        ATPase_fam2: 2 fungal + 1 MRE (needs >=2 + >=2)
+   main ATPase   FUNGAL_Tuber_shii_circle not tested        ATPase_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+   main ATPase  MRE_GCA_001017685_1_19615 not tested        ATPase_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+   main ATPase  MRE_GCA_001017685_1_33978 not tested        ATPase_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)
+ frag80 Portal      FUNGAL_Morchella_Win8    dropped        Win8: non-orthologous, non-mitochondrial contig
+ frag80 Capsid      FUNGAL_Tirmania_nivea    dropped             fragment: 242 aa < 80% of panel median 332
+ frag80 Capsid      FUNGAL_Morchella_Win8    dropped        Win8: non-orthologous, non-mitochondrial contig
+ frag80 Capsid  MRE_GCA_021409645_1_21544 not tested Capsid_frag80_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+ frag80 Capsid MRE_NUCC_LN828718_1_269361 not tested Capsid_frag80_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+ frag80 Capsid   MRE_GCA_021409645_1_5707 not tested Capsid_frag80_fam3: 0 fungal + 1 MRE (needs >=2 + >=2)
+ frag80 Capsid   MRE_GCA_001017685_1_6182 not tested Capsid_frag80_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)
+ frag80 ATPase            FUNGAL_Picoa_sp    dropped             fragment: 467 aa < 80% of panel median 656
+ frag80 ATPase      FUNGAL_Tirmania_nivea    dropped             fragment: 329 aa < 80% of panel median 656
+ frag80 ATPase      FUNGAL_Morchella_Win8    dropped        Win8: non-orthologous, non-mitochondrial contig
+ frag80 ATPase  MRE_GCA_021409665_1_70088    dropped             fragment: 382 aa < 80% of panel median 656
+ frag80 ATPase  MRE_GCA_021409705_1_10776    dropped             fragment: 382 aa < 80% of panel median 656
+ frag80 ATPase    FUNGAL_Gyromitra_circle not tested ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+ frag80 ATPase   MRE_GCA_021409665_1_8891 not tested ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+ frag80 ATPase MRE_NUCC_CP125274_1_327444 not tested ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+ frag80 ATPase MRE_NUCC_LN828718_1_275332 not tested ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+ frag80 ATPase   FUNGAL_Terfezia_boudieri not tested ATPase_frag80_fam2: 1 fungal + 1 MRE (needs >=2 + >=2)
+ frag80 ATPase   MRE_GCA_001017685_1_6897 not tested ATPase_frag80_fam2: 1 fungal + 1 MRE (needs >=2 + >=2)
+ frag80 ATPase   FUNGAL_Tuber_shii_circle not tested ATPase_frag80_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+ frag80 ATPase  MRE_GCA_001017685_1_19615 not tested ATPase_frag80_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+ frag80 ATPase  MRE_GCA_001017685_1_33978 not tested ATPase_frag80_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)
+
+variant   role             family  n_fungal  n_mre  testable  median_pairwise_id  min_pairwise_id                                note
+   main Portal        Portal_fam1         5      4      True                64.9             48.2                                 NaN
+   main Capsid        Capsid_fam1         5      4      True                50.9             41.9                                 NaN
+   main Capsid        Capsid_fam2         0      2     False                76.6             76.6                                 NaN
+   main Capsid        Capsid_fam3         0      1     False                 NaN              NaN                                 NaN
+   main Capsid        Capsid_fam4         0      1     False                 NaN              NaN                                 NaN
+   main ATPase        ATPase_fam1         1      3     False                56.8             49.1                                 NaN
+   main ATPase        ATPase_fam2         2      1     False                57.5             56.8                                 NaN
+   main ATPase        ATPase_fam3         1      1     False                56.2             56.2                                 NaN
+   main ATPase        ATPase_fam4         0      1     False                 NaN              NaN                                 NaN
+ frag80 Portal Portal_frag80_fam1         5      4      True                64.9             48.2 identical to Portal_fam1; not rerun
+ frag80 Capsid Capsid_frag80_fam1         4      4      True                53.2             45.5                                 NaN
+ frag80 Capsid Capsid_frag80_fam2         0      2     False                76.6             76.6                                 NaN
+ frag80 Capsid Capsid_frag80_fam3         0      1     False                 NaN              NaN                                 NaN
+ frag80 Capsid Capsid_frag80_fam4         0      1     False                 NaN              NaN                                 NaN
+ frag80 ATPase ATPase_frag80_fam1         1      3     False                56.8             49.1                                 NaN
+ frag80 ATPase ATPase_frag80_fam2         1      1     False                57.5             57.5                                 NaN
+ frag80 ATPase ATPase_frag80_fam3         1      1     False                56.2             56.2                                 NaN
+ frag80 ATPase ATPase_frag80_fam4         0      1     False                 NaN              NaN                                 NaN
+
+Portal_fam1 | F:Gyromitra_circle;F:Picoa_sp;F:Terfezia_boudieri;F:Tirmania_nivea;F:Tuber_shii_circle;M:GCA_001017685_1_11431;M:GCA_001017685_1_2188;M:NUCC_CP125274_1_324239;M:NUCC_CP125275_1_164055
+Capsid_fam1 | F:Gyromitra_circle;F:Picoa_sp;F:Terfezia_boudieri;F:Tirmania_nivea;F:Tuber_shii_circle;M:GCA_001017685_1_22865;M:GCA_001017685_1_4590;M:NUCC_CP125274_1_326008;M:NUCC_CP125275_1_162092
+Capsid_fam2 | M:GCA_021409645_1_21544;M:NUCC_LN828718_1_269361
+Capsid_fam3 | M:GCA_021409645_1_5707
+Capsid_fam4 | M:GCA_001017685_1_6182
+ATPase_fam1 | F:Gyromitra_circle;M:GCA_021409665_1_8891;M:NUCC_CP125274_1_327444;M:NUCC_LN828718_1_275332
+ATPase_fam2 | F:Picoa_sp;F:Terfezia_boudieri;M:GCA_001017685_1_6897
+ATPase_fam3 | F:Tuber_shii_circle;M:GCA_001017685_1_19615
+ATPase_fam4 | M:GCA_001017685_1_33978
+Portal_frag80_fam1 | F:Gyromitra_circle;F:Picoa_sp;F:Terfezia_boudieri;F:Tirmania_nivea;F:Tuber_shii_circle;M:GCA_001017685_1_11431;M:GCA_001017685_1_2188;M:NUCC_CP125274_1_324239;M:NUCC_CP125275_1_164055
+Capsid_frag80_fam1 | F:Gyromitra_circle;F:Picoa_sp;F:Terfezia_boudieri;F:Tuber_shii_circle;M:GCA_001017685_1_22865;M:GCA_001017685_1_4590;M:NUCC_CP125274_1_326008;M:NUCC_CP125275_1_162092
+Capsid_frag80_fam2 | M:GCA_021409645_1_21544;M:NUCC_LN828718_1_269361
+Capsid_frag80_fam3 | M:GCA_021409645_1_5707
+Capsid_frag80_fam4 | M:GCA_001017685_1_6182
+ATPase_frag80_fam1 | F:Gyromitra_circle;M:GCA_021409665_1_8891;M:NUCC_CP125274_1_327444;M:NUCC_LN828718_1_275332
+ATPase_frag80_fam2 | F:Terfezia_boudieri;M:GCA_001017685_1_6897
+ATPase_frag80_fam3 | F:Tuber_shii_circle;M:GCA_001017685_1_19615
+ATPase_frag80_fam4 | M:GCA_001017685_1_33978
+
+### pruned AU tests
+variant   role             family  n_fungal  n_mre  alignment_columns  logL_unconstrained  logL_monophyly  deltaL  bp_RELL   p_KH   p_SH         p_AU
+   main Portal        Portal_fam1         5      4                320        -3389.961416    -3439.519151  49.558   0.0008 0.0031 0.0031 8.800000e-04
+   main Capsid        Capsid_fam1         5      4                425        -4851.337446    -4975.715447 124.380   0.0000 0.0000 0.0000 6.990000e-49
+ frag80 Capsid Capsid_frag80_fam1         4      4                425        -4449.135775    -4513.799163  64.663   0.0000 0.0002 0.0002 1.280000e-04
+exit 0

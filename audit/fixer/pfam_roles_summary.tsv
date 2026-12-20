@@ -1,0 +1,5 @@
+role	n_sequences	generic_P-loop_NTPase(CL0023)	no significant hit in panel (E<=1e-3)	phage_capsid	phage_portal_or_connector	terminase_or_packaging_ATPase
+Portal	11	0	11	0	0	0
+Scaffold	7	2	5	0	0	0
+Capsid	16	0	16	0	0	0
+ATPase	15	14	1	0	0	0

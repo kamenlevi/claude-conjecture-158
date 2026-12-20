@@ -1,0 +1,97 @@
+key	value	source
+S1.CP125275.1.prophage	15/23	TableS1_revised.tsv
+S1.CP125275.1.core_published	0/125	TableS1_revised.tsv
+S1.CP125275.1.core_unfiltered	1/125	TableS1_revised.tsv
+S1.CP125275.1.p_core_published	3.73e-15	TableS1_revised.tsv
+S1.CP125275.1.p_core_unfiltered	5.63e-14	TableS1_revised.tsv
+S1.CP125275.1.nonprophage	29/694	TableS1_revised.tsv
+S1.CP125275.1.p_nonprophage_published	1.83e-14	TableS1_revised.tsv
+S1.NZ_LN828718.1.prophage	8/28	TableS1_revised.tsv
+S1.NZ_LN828718.1.core_published	0/106	TableS1_revised.tsv
+S1.NZ_LN828718.1.core_unfiltered	1/106	TableS1_revised.tsv
+S1.NZ_LN828718.1.p_core_published	1.49e-06	TableS1_revised.tsv
+S1.NZ_LN828718.1.p_core_unfiltered	1.15e-05	TableS1_revised.tsv
+S1.NZ_LN828718.1.nonprophage	20/669	TableS1_revised.tsv
+S1.NZ_LN828718.1.p_nonprophage_published	4.3e-06	TableS1_revised.tsv
+S2a.head_TGA_TGG_excl_Win8	87/101	TableS2a_revised.tsv (INTACT rows, Win8 excluded)
+S2a.head_TGA_pct_excl_Win8	86.1	TableS2a_revised.tsv
+S2a.head_TGA_TGG_as_shipped_incl_Win8	112/133	results/head_genes/04_fungal_head_gene_inventory.tsv
+S2a.n_species_with_intact_head_ORFs_excl_Win8	5	TableS2a_revised.tsv
+S2a.n_intact_rows_excl_Win8	18	TableS2a_revised.tsv
+head_ORFs_truncated_to_<75pct_under_code1	14/14	tables_revised/head_gene_code1_truncation.tsv (Portal/Capsid/ATPase INTACT ORFs, Win8 excluded)
+S3.loci_total	16	TableS3_revised.tsv
+S3.loci_with_start_stop_ORF	13	TableS3_revised.tsv
+S3.TGA_total	36	TableS3_revised.tsv
+S3.TGG_total	17	TableS3_revised.tsv
+S3.TGA_pct_of_Trp	67.9	TableS3_revised.tsv
+S3.shattered_YES	10/13	TableS3_revised.tsv
+S3.weak_hits_bitscore_lt50	3	TableS3_revised.tsv
+S4.Portal_fam1.n	5F+4M	TableS4_revised.tsv
+S4.Portal_fam1.deltaL	49.56	TableS4_revised.tsv
+S4.Portal_fam1.p_AU	0.00088	TableS4_revised.tsv
+S4.Portal_fam1.logL_unconstrained	-3389.96	TableS4_revised.tsv
+S4.Capsid_fam1.n	5F+4M	TableS4_revised.tsv
+S4.Capsid_fam1.deltaL	124.38	TableS4_revised.tsv
+S4.Capsid_fam1.p_AU	6.99e-49	TableS4_revised.tsv
+S4.Capsid_fam1.logL_unconstrained	-4851.34	TableS4_revised.tsv
+S4.Capsid_frag80_fam1.n	4F+4M	TableS4_revised.tsv
+S4.Capsid_frag80_fam1.deltaL	64.66	TableS4_revised.tsv
+S4.Capsid_frag80_fam1.p_AU	0.000128	TableS4_revised.tsv
+S4.Capsid_frag80_fam1.logL_unconstrained	-4449.14	TableS4_revised.tsv
+S4.superseded.Portal.deltaL	47.43	results/phylogeny/07c_full_mre_au_tests.tsv
+S4.superseded.Portal.p_AU	0.00316	results/phylogeny/07c_full_mre_au_tests.tsv
+S4.superseded.Capsid.deltaL	164.27	results/phylogeny/07c_full_mre_au_tests.tsv
+S4.superseded.Capsid.p_AU	5.72e-42	results/phylogeny/07c_full_mre_au_tests.tsv
+S4.superseded.ATPase.deltaL	1004.70	results/phylogeny/07c_full_mre_au_tests.tsv
+S4.superseded.ATPase.p_AU	5.43e-54	results/phylogeny/07c_full_mre_au_tests.tsv
+S4.superseded_exclWin8.Portal.deltaL	49.56	results/phylogeny/Portal_nm_au.iqtree
+S4.superseded_exclWin8.Portal.p_AU	0.0018	results/phylogeny/Portal_nm_au.iqtree
+S4.superseded_exclWin8.Capsid.deltaL	127.17	results/phylogeny/Capsid_nm_au.iqtree
+S4.superseded_exclWin8.Capsid.p_AU	1.5e-06	results/phylogeny/Capsid_nm_au.iqtree
+S4.superseded_exclWin8.ATPase.deltaL	904.84	results/phylogeny/ATPase_nm_au.iqtree
+S4.superseded_exclWin8.ATPase.p_AU	1.67e-41	results/phylogeny/ATPase_nm_au.iqtree
+strictAU.Capsid.n	5F+3M	results/phylogeny/06_iqtree3_au_test_summary.tsv
+strictAU.Capsid.deltaL	16.21	06_iqtree3_au_test_summary.tsv
+strictAU.Capsid.p_AU	0.0668	06_iqtree3_au_test_summary.tsv
+strictAU.ATPase.n	5F+2M	results/phylogeny/06_iqtree3_au_test_summary.tsv
+strictAU.ATPase.deltaL	6.586e-06	06_iqtree3_au_test_summary.tsv
+strictAU.ATPase.p_AU	1	06_iqtree3_au_test_summary.tsv
+S4b.Portal_fam1	5F+4M median_id=64.9	r3_families.tsv
+S4b.Capsid_fam1	5F+4M median_id=50.9	r3_families.tsv
+S4b.Capsid_fam2	0F+2M median_id=76.6	r3_families.tsv
+S4b.Capsid_fam3	0F+1M median_id=nan	r3_families.tsv
+S4b.Capsid_fam4	0F+1M median_id=nan	r3_families.tsv
+S4b.ATPase_fam1	1F+3M median_id=56.8	r3_families.tsv
+S4b.ATPase_fam2	2F+1M median_id=57.5	r3_families.tsv
+S4b.ATPase_fam3	1F+1M median_id=56.2	r3_families.tsv
+S4b.ATPase_fam4	0F+1M median_id=nan	r3_families.tsv
+S2b.ATPase.n_pairs	15	TableS2b_summary.tsv
+S2b.ATPase.n_dS_saturated	14	TableS2b_summary.tsv
+S2b.ATPase.n_pS_at_cap	0	TableS2b_summary.tsv
+S2b.ATPase.median_pN	0.523	TableS2b_summary.tsv
+S2b.ATPase.median_pS	0.583	TableS2b_summary.tsv
+S2b.ATPase.median_pN_over_pS	0.868	TableS2b_summary.tsv
+S2b.ATPase.shipped_median_omega	0.732	TableS2b_summary.tsv
+S2b.ATPase.shipped_omega_range	0.128-0.909	TableS2b_summary.tsv
+S2b.Capsid.n_pairs	15	TableS2b_summary.tsv
+S2b.Capsid.n_dS_saturated	15	TableS2b_summary.tsv
+S2b.Capsid.n_pS_at_cap	6	TableS2b_summary.tsv
+S2b.Capsid.median_pN	0.319	TableS2b_summary.tsv
+S2b.Capsid.median_pS	0.669	TableS2b_summary.tsv
+S2b.Capsid.median_pN_over_pS	0.504	TableS2b_summary.tsv
+S2b.Capsid.shipped_median_omega	0.236	TableS2b_summary.tsv
+S2b.Capsid.shipped_omega_range	0.108-0.373	TableS2b_summary.tsv
+S2b.Portal.n_pairs	15	TableS2b_summary.tsv
+S2b.Portal.n_dS_saturated	14	TableS2b_summary.tsv
+S2b.Portal.n_pS_at_cap	0	TableS2b_summary.tsv
+S2b.Portal.median_pN	0.233	TableS2b_summary.tsv
+S2b.Portal.median_pS	0.628	TableS2b_summary.tsv
+S2b.Portal.median_pN_over_pS	0.349	TableS2b_summary.tsv
+S2b.Portal.shipped_median_omega	0.195	TableS2b_summary.tsv
+S2b.Portal.shipped_omega_range	0.099-0.304	TableS2b_summary.tsv
+S2b.unsaturated.Portal.Gyromitra_circle-Tuber_shii_circle	omega=0.110 dS=0.871 pN=0.090 pS=0.515	TableS2b_revised.tsv
+S2b.unsaturated.ATPase.Picoa_sp-Terfezia_boudieri	omega=0.128 dS=0.565 pN=0.069 pS=0.397	TableS2b_revised.tsv
+S2b.Capsid_fungal_MRE.pS_range	0.762-0.781	TableS2b_revised.tsv
+S2b.Capsid_fungal_MRE.pN_range	0.242-0.365	TableS2b_revised.tsv
+S2b.Capsid_fungal_MRE.n_pS_ge_0.75	5	TableS2b_revised.tsv
+S2b.total_dS_saturated	43/45	TableS2b_revised.tsv

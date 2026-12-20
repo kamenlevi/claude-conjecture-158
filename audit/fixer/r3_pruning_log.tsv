@@ -1,0 +1,42 @@
+variant	role	seq	action	reason
+main	Portal	FUNGAL_Morchella_Win8	dropped	Win8: non-orthologous, non-mitochondrial contig
+main	Capsid	FUNGAL_Morchella_Win8	dropped	Win8: non-orthologous, non-mitochondrial contig
+main	Capsid	MRE_GCA_021409645_1_21544	not tested	Capsid_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+main	Capsid	MRE_NUCC_LN828718_1_269361	not tested	Capsid_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+main	Capsid	MRE_GCA_021409645_1_5707	not tested	Capsid_fam3: 0 fungal + 1 MRE (needs >=2 + >=2)
+main	Capsid	MRE_GCA_001017685_1_6182	not tested	Capsid_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)
+main	ATPase	FUNGAL_Tirmania_nivea	dropped	fragment: 329 aa < 70% of panel median 656
+main	ATPase	FUNGAL_Morchella_Win8	dropped	Win8: non-orthologous, non-mitochondrial contig
+main	ATPase	MRE_GCA_021409665_1_70088	dropped	fragment: 382 aa < 70% of panel median 656
+main	ATPase	MRE_GCA_021409705_1_10776	dropped	fragment: 382 aa < 70% of panel median 656
+main	ATPase	FUNGAL_Gyromitra_circle	not tested	ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+main	ATPase	MRE_GCA_021409665_1_8891	not tested	ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+main	ATPase	MRE_NUCC_CP125274_1_327444	not tested	ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+main	ATPase	MRE_NUCC_LN828718_1_275332	not tested	ATPase_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+main	ATPase	FUNGAL_Terfezia_boudieri	not tested	ATPase_fam2: 2 fungal + 1 MRE (needs >=2 + >=2)
+main	ATPase	FUNGAL_Picoa_sp	not tested	ATPase_fam2: 2 fungal + 1 MRE (needs >=2 + >=2)
+main	ATPase	MRE_GCA_001017685_1_6897	not tested	ATPase_fam2: 2 fungal + 1 MRE (needs >=2 + >=2)
+main	ATPase	FUNGAL_Tuber_shii_circle	not tested	ATPase_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+main	ATPase	MRE_GCA_001017685_1_19615	not tested	ATPase_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+main	ATPase	MRE_GCA_001017685_1_33978	not tested	ATPase_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)
+frag80	Portal	FUNGAL_Morchella_Win8	dropped	Win8: non-orthologous, non-mitochondrial contig
+frag80	Capsid	FUNGAL_Tirmania_nivea	dropped	fragment: 242 aa < 80% of panel median 332
+frag80	Capsid	FUNGAL_Morchella_Win8	dropped	Win8: non-orthologous, non-mitochondrial contig
+frag80	Capsid	MRE_GCA_021409645_1_21544	not tested	Capsid_frag80_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+frag80	Capsid	MRE_NUCC_LN828718_1_269361	not tested	Capsid_frag80_fam2: 0 fungal + 2 MRE (needs >=2 + >=2)
+frag80	Capsid	MRE_GCA_021409645_1_5707	not tested	Capsid_frag80_fam3: 0 fungal + 1 MRE (needs >=2 + >=2)
+frag80	Capsid	MRE_GCA_001017685_1_6182	not tested	Capsid_frag80_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)
+frag80	ATPase	FUNGAL_Picoa_sp	dropped	fragment: 467 aa < 80% of panel median 656
+frag80	ATPase	FUNGAL_Tirmania_nivea	dropped	fragment: 329 aa < 80% of panel median 656
+frag80	ATPase	FUNGAL_Morchella_Win8	dropped	Win8: non-orthologous, non-mitochondrial contig
+frag80	ATPase	MRE_GCA_021409665_1_70088	dropped	fragment: 382 aa < 80% of panel median 656
+frag80	ATPase	MRE_GCA_021409705_1_10776	dropped	fragment: 382 aa < 80% of panel median 656
+frag80	ATPase	FUNGAL_Gyromitra_circle	not tested	ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+frag80	ATPase	MRE_GCA_021409665_1_8891	not tested	ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+frag80	ATPase	MRE_NUCC_CP125274_1_327444	not tested	ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+frag80	ATPase	MRE_NUCC_LN828718_1_275332	not tested	ATPase_frag80_fam1: 1 fungal + 3 MRE (needs >=2 + >=2)
+frag80	ATPase	FUNGAL_Terfezia_boudieri	not tested	ATPase_frag80_fam2: 1 fungal + 1 MRE (needs >=2 + >=2)
+frag80	ATPase	MRE_GCA_001017685_1_6897	not tested	ATPase_frag80_fam2: 1 fungal + 1 MRE (needs >=2 + >=2)
+frag80	ATPase	FUNGAL_Tuber_shii_circle	not tested	ATPase_frag80_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+frag80	ATPase	MRE_GCA_001017685_1_19615	not tested	ATPase_frag80_fam3: 1 fungal + 1 MRE (needs >=2 + >=2)
+frag80	ATPase	MRE_GCA_001017685_1_33978	not tested	ATPase_frag80_fam4: 0 fungal + 1 MRE (needs >=2 + >=2)

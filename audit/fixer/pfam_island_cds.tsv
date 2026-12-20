@@ -1,0 +1,52 @@
+query	role	group	len_aa	pfam	pfam_name	category	seq_score	seq_evalue	best_score_terminase_or_packaging_ATPase	best_score_generic_P-loop_NTPase(CL0023)	best_score_phage_portal_or_connector	best_score_phage_capsid
+ISLAND|CP125275|mread185_000183|154138|Cell_division_protein_FtsL	island_context	Moeniiplasma_island_CDS	95			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000184|154632|hypothetical_protein	island_context	Moeniiplasma_island_CDS	105			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000185|154915|Internalin_A	island_context	Moeniiplasma_island_CDS	178			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000186|156055|hypothetical_protein	island_context	Moeniiplasma_island_CDS	103			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000187|156490|hypothetical_protein	island_context	Moeniiplasma_island_CDS	34			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000188|156558|hypothetical_protein	island_context	Moeniiplasma_island_CDS	978			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000189|159498|Lon_protease	island_context	Moeniiplasma_island_CDS	156			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000190|160250|hypothetical_protein	island_context	Moeniiplasma_island_CDS	221			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000191|160872|hypothetical_protein	island_context	Moeniiplasma_island_CDS	186			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000192|161435|hypothetical_protein	island_context	Moeniiplasma_island_CDS	132			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000193|161823|Cell_division_coordinator_CpoB	island_context	Moeniiplasma_island_CDS	84			no significant hit in panel (E<=1e-3)			0.0	16.1	0.0	0.0
+ISLAND|CP125275|mread185_000194|162079|hypothetical_protein	island_context	Moeniiplasma_island_CDS	332			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000195|163091|hypothetical_protein	island_context	Moeniiplasma_island_CDS	64			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000196|163286|Chromosome_partition_protein_Smc	island_context	Moeniiplasma_island_CDS	251	PF27241	CLIP1	generic_P-loop_NTPase(CL0023)	23.2	8.2e-05	0.0	23.2	0.0	0.0
+ISLAND|CP125275|mread185_000197|164051|hypothetical_protein	island_context	Moeniiplasma_island_CDS	309			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000198|164983|hypothetical_protein	island_context	Moeniiplasma_island_CDS	112			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000199|165733|ATP-dependent_DNA_helicase_PcrA	island_context	Moeniiplasma_island_CDS	629	PF00580	UvrD-helicase	generic_P-loop_NTPase(CL0023)	248.0	1.8e-73	0.0	248.0	0.0	0.0
+ISLAND|CP125275|mread185_000255|208070|hypothetical_protein	island_context	Moeniiplasma_island_CDS	150			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000256|208515|hypothetical_protein	island_context	Moeniiplasma_island_CDS	182			no significant hit in panel (E<=1e-3)			0.0	13.3	0.0	0.0
+ISLAND|CP125275|mread185_000257|209423|hypothetical_protein	island_context	Moeniiplasma_island_CDS	64			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000258|209642|hypothetical_protein	island_context	Moeniiplasma_island_CDS	67			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000259|209748|hypothetical_protein	island_context	Moeniiplasma_island_CDS	170			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000260|210333|hypothetical_protein	island_context	Moeniiplasma_island_CDS	182			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01710|269228|hypothetical_protein	island_context	Moeniiplasma_island_CDS	306			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01715|270150|hypothetical_protein	island_context	Moeniiplasma_island_CDS	52			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01720|270314|leucine-rich_repeat_domain-containing_protein	island_context	Moeniiplasma_island_CDS	322	PF23598	LRR_14	generic_P-loop_NTPase(CL0023)	23.8	2.3e-05	0.0	23.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01725|271263|hypothetical_protein	island_context	Moeniiplasma_island_CDS	89			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01730|271535|hypothetical_protein	island_context	Moeniiplasma_island_CDS	119			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01735|271896|coiled-coil_domain-containing_protein	island_context	Moeniiplasma_island_CDS	529			no significant hit in panel (E<=1e-3)			0.0	12.6	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01740|273507|leucine-rich_repeat_domain-containing_protein	island_context	Moeniiplasma_island_CDS	225			no significant hit in panel (E<=1e-3)			0.0	17.3	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01745|274393|hypothetical_protein	island_context	Moeniiplasma_island_CDS	67			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01750|274616|hypothetical_protein	island_context	Moeniiplasma_island_CDS	114			no significant hit in panel (E<=1e-3)			0.0	13.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01755|274974|hypothetical_protein	island_context	Moeniiplasma_island_CDS	52			no significant hit in panel (E<=1e-3)			0.0	11.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01760|275132|hypothetical_protein	island_context	Moeniiplasma_island_CDS	60			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01765|275325|AAA_family_ATPase	island_context	Moeniiplasma_island_CDS	657	PF00004	AAA	generic_P-loop_NTPase(CL0023)	42.1	1.5e-10	0.0	42.1	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01770|277376|hypothetical_protein	island_context	Moeniiplasma_island_CDS	112			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01775|277720|hypothetical_protein	island_context	Moeniiplasma_island_CDS	93			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01780|278010|hypothetical_protein	island_context	Moeniiplasma_island_CDS	58			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01785|278203|hypothetical_protein	island_context	Moeniiplasma_island_CDS	240			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01790|279072|hypothetical_protein	island_context	Moeniiplasma_island_CDS	55			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01795|279274|hypothetical_protein	island_context	Moeniiplasma_island_CDS	930			no significant hit in panel (E<=1e-3)			0.0	13.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01800|282081|hypothetical_protein	island_context	Moeniiplasma_island_CDS	88	PF14712	Snapin_Pallidin	generic_P-loop_NTPase(CL0023)	21.0	0.00048	0.0	21.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01805|282347|hypothetical_protein	island_context	Moeniiplasma_island_CDS	90			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01810|282853|hypothetical_protein	island_context	Moeniiplasma_island_CDS	146			no significant hit in panel (E<=1e-3)			0.0	13.3	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01815|283294|hypothetical_protein	island_context	Moeniiplasma_island_CDS	370			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01820|284407|hypothetical_protein	island_context	Moeniiplasma_island_CDS	54			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01825|284552|hypothetical_protein	island_context	Moeniiplasma_island_CDS	50			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01830|284716|hypothetical_protein	island_context	Moeniiplasma_island_CDS	155			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01835|285327|hypothetical_protein	island_context	Moeniiplasma_island_CDS	220			no significant hit in panel (E<=1e-3)			0.0	14.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01840|285989|tyrosine-type_recombinase/integrase	island_context	Moeniiplasma_island_CDS	286			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01845|286884|hypothetical_protein	island_context	Moeniiplasma_island_CDS	84			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0

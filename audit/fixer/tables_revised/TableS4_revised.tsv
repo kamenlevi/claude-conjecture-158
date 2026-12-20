@@ -1,0 +1,10 @@
+variant	role	family	n_fungal	n_mre	alignment_columns	logL_unconstrained	logL_monophyly	deltaL	bp_RELL	p_KH	p_SH	p_AU	panel	note
+main	Portal	Portal_fam1	5	4	320.0	-3389.961416	-3439.519151	49.558	0.0008	0.0031	0.0031	0.00088	R3_pruned_orthologs	
+main	Capsid	Capsid_fam1	5	4	425.0	-4851.337446	-4975.715447	124.38	0.0	0.0	0.0	6.99e-49	R3_pruned_orthologs	
+frag80	Capsid	Capsid_frag80_fam1	4	4	425.0	-4449.135775	-4513.799163	64.663	0.0	0.0002	0.0002	0.000128	R3_pruned_orthologs_sensitivity_frag80	
+	Portal		6	4		-4211.619699	-4259.050525	47.431	0.0031	0.0075	0.0075	0.00316	SUPERSEDED_unpruned_6F_incl_Win8	
+	Capsid		6	8		-8433.059434	-8597.325857	164.27	0.0	0.0	0.0	5.72e-42	SUPERSEDED_unpruned_6F_incl_Win8	panel includes divergent paralogs and a fragment; see pruned rows
+	ATPase		6	8		-15062.97585	-16067.71033	1004.7	0.0	0.0	0.0	5.43e-54	SUPERSEDED_unpruned_6F_incl_Win8	dL reflects forced monophyly across >=4 paralogous AAA+ families, not multiple transfers
+	Portal		5	4		-3389.961416	-3439.519151	49.558	0.0007	0.0014	0.0014	0.0018	SUPERSEDED_unpruned_excl_Win8 (no script produced these runs)	
+	Capsid		5	8		-7666.002156	-7793.170726	127.17	0.0	0.0	0.0	1.5e-06	SUPERSEDED_unpruned_excl_Win8 (no script produced these runs)	panel includes divergent paralogs and a fragment; see pruned rows
+	ATPase		5	8		-13226.09406	-14130.93336	904.84	0.0	0.0	0.0	1.67e-41	SUPERSEDED_unpruned_excl_Win8 (no script produced these runs)	dL reflects forced monophyly across >=4 paralogous AAA+ families, not multiple transfers

@@ -1,0 +1,4 @@
+variant	role	family	n_fungal	n_mre	alignment_columns	logL_unconstrained	logL_monophyly	deltaL	bp_RELL	p_KH	p_SH	p_AU
+main	Portal	Portal_fam1	5	4	320	-3389.961416	-3439.519151	49.558	0.0008	0.0031	0.0031	0.00088
+main	Capsid	Capsid_fam1	5	4	425	-4851.337446	-4975.715447	124.38	0.0	0.0	0.0	6.99e-49
+frag80	Capsid	Capsid_frag80_fam1	4	4	425	-4449.135775	-4513.799163	64.663	0.0	0.0002	0.0002	0.000128

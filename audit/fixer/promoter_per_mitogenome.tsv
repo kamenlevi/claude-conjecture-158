@@ -1,0 +1,29 @@
+record	description	length_bp	gc_pct	observed	expected_markov1	duplicate_of
+OZ591214.1	OZ591214.1 Verpa conica genome assembly, organelle: mitochondrion	231216	38.31	16	0.13531015216882764	
+QB326773.1	QB326773.1 Morchella galilaea isolate Mor-1A mitochondrion, complete genome	583697	45.27	13	0.15118922280114794	
+CM147176.1	CM147176.1 Peziza echinospora strain CBS144458 mitochondrion, complete sequence, whole gen	235649	38.66	0	0.22221400737964705	
+CM146936.1	CM146936.1 Pyronema omphalodes strain CBS144459 mitochondrion, complete sequence, whole ge	215759	44.46	0	0.073612506823184	
+CM144328.1	CM144328.1 Geopyxis carbonaria strain CBS144460 mitochondrion, complete sequence, whole ge	141472	36.42	0	0.12180300891057924	
+CM115277.1	CM115277.1 Tuber panzhihuanense isolate TPZIS012023 mitochondrion, complete sequence, whol	302175	30.29	13	0.3933422904751052	
+OP795146.1	OP795146.1 Verpa conica strain 21120 mitochondrion, complete genome	214747	38.8	14	0.11693854586083749	
+OP795145.1	OP795145.1 Verpa conica strain 21117 mitochondrion, complete genome	218961	38.73	14	0.1209407764785905	
+OP795144.1	OP795144.1 Verpa conica strain 21110 mitochondrion, complete genome	244482	38.06	19	0.1470145078109837	
+OP795143.1	OP795143.1 Verpa bohemica strain 21108 mitochondrion, complete genome	360857	40.6	15	0.16151486302154414	
+OP795142.1	OP795142.1 Verpa bohemica strain 20124 mitochondrion, complete genome	333785	40.16	13	0.15261914769937096	
+OP795141.1	OP795141.1 Verpa bohemica strain 20020 mitochondrion, complete genome	336048	39.4	13	0.16505970910797227	
+NC_067992.1	NC_067992.1 Urnula craterium mitochondrion, complete sequence	43967	24.36	0	0.08277493789402389	
+NC_058917.1	NC_058917.1 Morchella brunnea isolate CMM1 mitochondrion, complete genome	257290	41.04	7	0.12373899001307606	
+NC_053885.1	NC_053885.1 Tuber calosporum mitochondrion, complete genome	287403	29.92	11	0.3904132259384498	
+NC_045397.1	NC_045397.1 Morchella importuna mitochondrion, complete genome	272238	39.95	9	0.14658795201328326	
+NC_029745.1	NC_029745.1 Pyronema omphalodes strain CBS 100304 culture-collection CBS:100304 mitochondr	191189	42.98	0	0.0820874757214107	
+MN542893.2	MN542893.2 Morchella crassipes strain M10 mitochondrion, complete genome	531195	46.16	11	0.11779976240199298	
+OM009239.1	OM009239.1 Urnula craterium mitochondrion, complete genome	43967	24.36	0	0.08277493789402389	NC_067992.1
+MW538937.1	MW538937.1 Morchella brunnea isolate CMM1 mitochondrion, complete genome	257290	41.04	7	0.12373899001307606	NC_058917.1
+MW924653.1	MW924653.1 UNVERIFIED: Tuber indicum mitochondrion sequence	178612	29.45	8	0.24984979376487199	
+MW924655.1	MW924655.1 Tuber umbilicatum mitochondrion, complete genome	197831	29.54	10	0.27745997765980374	
+MW924654.1	MW924654.1 Tuber microsphaerosporum mitochondrion, complete genome	204855	30.15	11	0.26843522445665147	
+MW924652.1	MW924652.1 Tuber brumale mitochondrion, complete genome	202174	29.77	7	0.2791822982356179	
+MT028548.1	MT028548.1 Tuber calosporum mitochondrion, complete genome	287403	29.92	11	0.3904132259384498	NC_053885.1
+MT635617.1	MT635617.1 UNVERIFIED: Morchella norvegiensis mitochondrion sequence	243963	40.28	7	0.1283537732964934	
+MK527108.1	MK527108.1 Morchella importuna mitochondrion, complete genome	272238	39.95	9	0.14658795201328326	NC_045397.1
+KU707476.1	KU707476.1 Pyronema omphalodes culture CBS:100304 strain CBS 100304 mitochondrion, complet	191189	42.98	0	0.0820874757214107	NC_029745.1

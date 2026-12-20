@@ -1,0 +1,204 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{setspace}
+
+\graphicspath{{../figures_revised/}{../figures/}}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={An independent computational test of Claude Conjecture \#158: Moeniiplasma-like phage head genes in Pezizales mitochondria},
+  pdfauthor={Kamen Petrov Levi}
+}
+\captionsetup{font=small,labelfont=bf}
+\setstretch{1.06}
+
+\title{\textbf{An independent computational test of Claude Conjecture \#158: \textit{Moeniiplasma}-like phage head genes in Pezizales mitochondria}\\[4pt]
+\large Audit, corrections and extension}
+
+\author{
+Kamen Petrov Levi\thanks{Independent Researcher. ORCID: \href{https://orcid.org/0009-0003-1626-5919}{0009-0003-1626-5919}.}
+}
+\date{December 20, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Claude Conjecture \#158 proposed that the mitochondria of some truffles and morels (Pezizales) acquired tailed-phage head genes (portal, major capsid, packaging ATPase) from phages of \textit{Candidatus} Moeniiplasma, a Mollicutes-related endobacterium (MRE) of fungi that shares genetic code 4 (\texttt{TGA}=Trp) with fungal mitochondria. We re-tested it with public data only. This paper states for every result whether it confirms the conjecture or adds to it; several results of the first analysis were withdrawn or restated after an independent audit (Section~\ref{sec:changes}).
+\textbf{(1)}~Among 1,414 \textit{Moeniiplasma} CDS from two complete chromosomes, mitochondrial hits concentrate in windows drawn around the head-gene homology blocks (15/23 and 8/28 CDS) and are absent from core housekeeping genes (0/125 and 0/106; Fisher $p = 3.73\times10^{-15}$ and $1.49\times10^{-6}$; with no coverage filter 1/125 and 1/106, $p = 5.63\times10^{-14}$ and $1.15\times10^{-5}$). The region boundaries were drawn around the hits; a boundary-free comparison of all non-core CDS with core CDS is weaker ($p = 2.90\times10^{-4}$ and $1.41\times10^{-2}$).
+\textbf{(2)}~Thirteen of 16 \textit{Moeniiplasma}-like loci in two \textit{Morchella} mitogenomes carry a start-to-stop ORF; \texttt{TGA} is 67.9\% of their Trp codons, against 86.1\% (87/101) in the head-gene ORFs of five fungi (Fisher $p=0.011$ for the difference). This shows code-4 usage, not donor identity.
+\textbf{(3)}~The head-gene labels have no independent support here: in a scan of 1,061 Pfam HMMs, none of 9 portal and 14 capsid sequences hits a portal or capsid family and 12 of 13 ``packaging ATPases'' best-hit the generic AAA family (PF00004); the labels are inherited from the conjecture.
+\textbf{(4)}~Synonymous sites are saturated in 43 of 45 pairs, so $d_N/d_S$ cannot be estimated; Portal $p_N/p_S$ is 0.349.
+\textbf{(5)}~On orthology-pruned, unrooted panels, forced fungal monophyly is rejected for Portal ($\Delta\ln L = 49.56$, $p_{\mathrm{AU}} = 8.8\times10^{-4}$) and Capsid ($124.38$, $7.0\times10^{-49}$; $64.66$, $1.3\times10^{-4}$ without a short fragment); the ATPase set has no testable family, and its earlier $\Delta\ln L$ of 1004.70 reflects paralogy.
+\textbf{(6)}~The promoter-like 12-mer \texttt{TTCTATAAGTAA} is 59.4-fold enriched in 23 distinct Pezizales mitogenomes (211 vs.\ 3.55 expected); its absence from \textit{Moeniiplasma} is expected by composition ($p=0.47$). \textbf{(7)}~A 7.9-kb PacBio read joins a mitochondrial \textit{nad4} to the \textit{Tirmania} phage-block contig.
+The promoter motif, the free-circle observations, the Nanopore comparison and the head-gene taxa reproduce observations already on the conjecture page; the CDS census, the cargo loci, the AU tests on pruned panels and the \textit{Tirmania} read are new. Physical proof of mitochondrial residency and capsid assembly remains experimental.
+\end{abstract}
+
+\section{Introduction}
+Foreign DNA and viruses are documented in mitochondria across eukaryotes: bacterial genes in a fern mitogenome \cite{zumkeller2023}, a bacterial restriction--modification system in a protist mitogenome \cite{milner2021}, mitoviruses in fungi \cite{ezawa2023} and a single-stranded DNA virus that replicates in oomycete mitochondria \cite{sakuta2026}. Conjecture \#158 (\url{https://conjectures.claude.com/genome-gazing/158}) reported portal, major-capsid and packaging-ATPase genes of tailed-phage type in mitochondrial genomes and small circular elements of Pezizales (truffles, false morels, true morels), with closest relatives in \textit{Moeniiplasma}, a Mollicutes-related endobacterium of fungi \cite{longley2023}. Because \textit{Moeniiplasma} and fungal mitochondria both read \texttt{TGA} as Trp, the conjecture suggested that shared decoding lets bacterial genes remain translatable in mitochondria while being unusable in the nucleus (code 1); that a difference in genetic code restricts gene transfer has been shown in engineered \textit{Escherichia coli} \cite{zurcher2022}. We asked four questions: (i) is the mitochondrial material selectively mobile-element DNA rather than random lysed-cell DNA; (ii) do non-head \textit{Moeniiplasma} genes also occur in Pezizales mitogenomes, with code-4 usage; (iii) is there evidence of selection on the head genes, and are the role labels supported; (iv) do phylogenies and raw reads support more than one transfer and mitochondrial residence?
+
+\section{Methods}
+\subsection{Data}
+We used the 11 contigs named in the conjecture (\textit{Picoa}, \textit{Terfezia boudieri}, \textit{Tirmania nivea}, \textit{Gyromitra} 13.4-kb circle, \textit{Pseudorhizina}, and the plant mitogenome \textit{Euphorbia lathyris} \texttt{OY755230.1}), the two complete annotated chromosomes \texttt{CP125275.1} (717 CDS) and \texttt{NZ\_LN828718.1} (697 CDS), and 28 public Pezizales mitogenome records (7.08 Mb, up to 583.7 kb). These 28 records are 23 distinct genomes (6.03 Mb): five RefSeq/GenBank pairs are identical (\texttt{promoter\_per\_mitogenome.tsv}). Presence/absence of a hit is unaffected by duplication; counts of motif copies are given for both versions. Raw data were \textit{Tuber shii} Illumina contigs (Logan, \texttt{SRR41478672}), Nanopore reads (\texttt{SRR41478670}), \textit{Terfezia boudieri} RNA Logan contigs (\texttt{SRR4051876}) and \textit{Tirmania nivea} PacBio reads (\texttt{SRR8529727}).
+A directory of 26 ``MRE genomes'' used in the first analysis contained 12 assemblies that are not Mollicutes (4 \textit{Aspergillus}, 1 \textit{Melaleuca}, 4 \textit{Endobacterium}, 2 \textit{Phytophthora}, 1 \textit{Listeria}; 450.1 Mb of 461.2 Mb). We kept the 14 assemblies whose every sequence header is Mycoplasmataceae/Mollicutes/\textit{Moeniiplasma} (2 Mycoplasmataceae MAGs, 7 \textit{Moeniiplasma} MAGs, 5 complete chromosomes; 320 records, 11.14 Mb; \texttt{mre\_genome\_manifest.tsv}). Of 265 \texttt{tblastn} hits of the head-gene seeds, 242 lie in kept assemblies and 23 in excluded ones; no sequence from an excluded assembly entered any tree.
+
+\subsection{Enrichment census}
+Every \textit{Moeniiplasma} CDS was searched by \texttt{tblastn -db\_gencode 4} against the focal contigs and the 28 mitogenome records. A hit required bitscore $\ge50$ and $E\le10^{-6}$, and, in the published filter, query coverage $\ge25\%$ or bitscore $\ge80$; we also report the unfiltered ($\ge50$ bits) result. CDS were assigned to declared windows (\texttt{CP125275.1}: 154--166 and 207--211 kb, 23 CDS; \texttt{NZ\_LN828718.1}: 269--287 kb, 28 CDS), to core housekeeping (ribosomal, tRNA synthetase, polymerase, gyrase, glycolysis, FtsZ, Sec, Rec/Uvr/Mut, chaperone, translation factors; 125 and 106 CDS), or to ``all other''. \emph{The windows were not defined a priori}: they were drawn around the head-gene homology block, and none of the 51 CDS inside is annotated as phage, capsid, portal, terminase or prophage. We therefore also report (a)~windows widened, narrowed and shifted by 10 kb and (b)~a window-free Fisher test of all non-core CDS against core CDS. Tests are two-sided Fisher exact tests (\texttt{r1\_tableS1.py}).
+
+\subsection{ORFs, codon usage, role labels}
+ORFs were called under code 4 (stops \texttt{TAA}/\texttt{TAG}). In the head-gene inventory ``intact'' means an ORF $\ge70\%$ of the reference length (no start, stop or motif requirement) and ``absent'' means no DIAMOND hit ($E\le10^{-5}$) against an eight-sequence seed database; it does not demonstrate loss. Walker A was tested by regular expression only; Walker B was not tested. For the \textit{Morchella} cargo loci we recalled ORFs requiring ATG/GTG/TTG and a terminating \texttt{TAA}/\texttt{TAG} within $\pm2$ kb of the hit and overlapping $\ge60\%$ of it (\texttt{r2\_cargo\_orfs.py}); ``truncated under code 1'' means at least one \texttt{TGA} and a longest \texttt{TGA}-free fragment $<75\%$ of the ORF. Portal, scaffold, capsid and ATPase assignments come from the coordinates reported in the conjecture, propagated by homology. To test them, all 939 P-loop-clan (CL0023) and 121 phage-head Pfam HMMs plus one Lon\_C anchor (1,061 in total, fetched by accession from InterPro) were run with \texttt{hmmscan} ($Z=25{,}000$; significant if $E\le10^{-3}$) on the fungal and MRE sequences and on 51 island CDS, with five UniProt-verified positive controls (\texttt{r6\_pfam\_roles.py}). This is a targeted panel, not all of Pfam-A.
+
+\subsection{Selection and phylogeny}
+Nei--Gojobori counting under code 4 was reused unchanged; we report $p_N$, $p_S$, $p_N/p_S$ and uncapped $d_N$, $d_S$ (undefined when $p_S\ge0.75$), and flag $d_S>1$ ($p_S\ge0.552$) as saturated (\texttt{r7\_dnds.py}). No codon model was run (\texttt{codeml} was not available). For trees we started from each head-gene panel and (a)~dropped the \textit{Morchella} Win8 sequences, (b)~dropped fragments shorter than 70\% of the panel median (80\% as sensitivity), and (c)~grouped sequences by single linkage at $\ge40\%$ pairwise identity, testing only a family with $\ge2$ fungal lineages and $\ge2$ MRE sequences (identities need $\ge50$ shared columns; MRE sequences $>95\%$ identical were to be collapsed, but none were). Alignments used MAFFT L-INS-i; trees used IQ-TREE 3.1.4 under \texttt{LG+F+G4} (1,000 UFBoot and SH-aLRT replicates, seed 20261220); forced fungal monophyly was compared by KH, SH and AU tests (10,000 RELL replicates) (\texttt{r3\_pruned\_au.py}).
+
+\subsection{Motif counts and raw reads}
+\texttt{TTCTATAAGTAA} was selected by intersecting 12-mers shared by the \textit{Gyromitra} and \textit{T.\ shii} circles and filtering for the ascomycete mitochondrial-promoter core \texttt{TATAAGTA}; this is a targeted, not an unbiased, scan. Both strands were counted; expectations use a first-order Markov model fitted to each sequence set, and Poisson tails are given (\texttt{r4b\_promoter\_counts.py}). Nanopore lengths were compared with two-sided Mann--Whitney tests; 256-mer cosine similarities were taken from the first analysis; the PacBio read was aligned to the contig by BLASTN. The \texttt{ML121749.1} gene boxes in Figure~\ref{fig:fig3}C are computed from the ORF enumeration and from BLAST (word size 11) against the 23 distinct mitogenomes (\texttt{r5\_fig3.py}).
+
+\section{Results}
+\subsection{Mitochondrial hits concentrate in windows around the head-gene blocks and avoid core genes}
+Of the 1,414 CDS, 231 are core housekeeping (15.2--17.4\% of each chromosome). Under the published filter none of the 231 has a hit; without the coverage filter two do, one tRNA ligase per chromosome (\texttt{mread185\_000243}, \texttt{DHMRE\_RS02725}), each matching the \textit{Gyromitra} circle at 62.4 and 62.8 bits over 7\% of the query. We treat these as partial-domain matches, but they show that ``zero core genes'' holds only under the coverage filter. In \texttt{CP125275.1}, 15/23 window CDS (65.2\%) have a hit against 0/125 core CDS ($p=3.73\times10^{-15}$) and 29/694 other CDS (4.2\%; $p=1.83\times10^{-14}$); in \texttt{NZ\_LN828718.1}, 8/28 (28.6\%) against 0/106 ($p=1.49\times10^{-6}$) and 20/669 (3.0\%; $p=4.30\times10^{-6}$) (Table~\ref{tab:enrichment}, Figure~\ref{fig:fig1}A). The 29 and 20 hits outside the windows are hypothetical proteins (9 and 7), tyrosine recombinases (10 and 4), Lon-family AAA+ proteases (5 and 1), toxin--antitoxin proteins (3 and 3), other P-loop ATPases including Soj/ParA (1 and 4) and single others (1 and 1); none is a ribosomal, polymerase or translation gene. The window-free comparison supports the same direction with less force: 44/592 non-core CDS against 0/125 core CDS in \texttt{CP125275.1} ($p=2.90\times10^{-4}$; $3.49\times10^{-3}$ unfiltered) and 28/591 against 0/106 in \texttt{NZ\_LN828718.1} ($p=1.41\times10^{-2}$; $6.92\times10^{-2}$ unfiltered).
+
+The windows are not robust to arbitrary placement. Shifting the \texttt{CP125275.1} windows by $+10$ or $-10$ kb gives 2/20 and 3/23 hits and removes the difference from other CDS ($p=0.351$ and $0.162$); in \texttt{NZ\_LN828718.1} a $-10$-kb shift gives $p=0.105$ but a $+10$-kb shift still gives 6/24 ($p=1.97\times10^{-4}$), so localisation is weaker there. Widening or narrowing the windows leaves $p<0.003$ in every comparison (Table~S1). \emph{Euphorbia lathyris} mtDNA (886,364 bp) has 16 alignments at $\ge50$ bits (to 10 \textit{Moeniiplasma} CDS), the best an \textit{rpoB} hit (432 bits), and none to a window CDS.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Mitochondrial hits of \textit{Moeniiplasma} CDS by region (28 Pezizales mitogenome records = 23 distinct genomes, plus focal contigs).} Brackets: the same count or test without the coverage filter. Window-free: all non-core CDS vs.\ core CDS. Fisher exact tests, two-sided.}
+\label{tab:enrichment}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Chromosome (CDS)} & \textbf{Windows} & \textbf{Other CDS} & \textbf{Core} & \textbf{$p$, windows vs.\ core} & \textbf{$p$, window-free} \\
+\midrule
+\texttt{CP125275.1} (717) & 15/23 & 29/694 & 0/125 [1/125] & $3.73\times10^{-15}$ [$5.63\times10^{-14}$] & $2.90\times10^{-4}$ [$3.49\times10^{-3}$] \\
+\texttt{NZ\_LN828718.1} (697) & 8/28 & 20/669 & 0/106 [1/106] & $1.49\times10^{-6}$ [$1.15\times10^{-5}$] & $1.41\times10^{-2}$ [$6.92\times10^{-2}$] \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{\textit{Moeniiplasma}-like cargo in \textit{Morchella} mitogenomes uses code 4, as expected}
+The first analysis reported 16 non-head loci in \textit{Morchella galilaea} (\texttt{QB326773.1}, 583.7 kb) and \textit{M.\ crassipes} (\texttt{MN542893.2}, 531.2 kb) at 35.7--77.6\% amino-acid identity and 46.2--267 bits, including a \textit{Soj}/ParA ATPase (53.6\%, 267 bits, \texttt{QB326773.1:562715--563494}). The original ORF column was the longest \texttt{TAA}/\texttt{TAG}-free stretch in a $\pm900$-bp window, which inflated lengths. With start-to-stop calling, 13 of 16 loci have an ORF; the 3 that do not include 2 of the 3 weak hits ($<50$ bits). The 13 ORFs use \texttt{TGA} for 36 of 53 Trp codons (67.9\%; 70.2\% among the 12 loci $\ge50$ bits), every one contains at least one \texttt{TGA}, and 10 of 13 would be truncated below 75\% under code 1 (the first analysis gave 38/55, 69.1\%, and 10/16). \texttt{TGA} dominance inside a code-4 mitogenome shows that these sequences are decoded as mitochondrial; it does not by itself establish a \textit{Moeniiplasma} origin or a ``filter'' (Figure~\ref{fig:fig1}B, Table~S3).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_enrichment_and_head_gene_inventory.pdf}
+\caption{\textbf{Regional enrichment, tryptophan codon usage and head-gene inventory.} \textbf{(A)} Hits by region with the coverage-filtered count and, in brackets, the unfiltered count. \textbf{(B)} \texttt{TGA} vs.\ \texttt{TGG} among Trp codons in intact head-gene ORFs of five fungi (87/101) and in 13 \textit{Morchella} cargo ORFs (36/53). \textbf{(C)} Head-gene ORFs by the length criterion; ``intact'' = ORF $\ge70\%$ of reference length (no start/stop/motif requirement); ``no hit'' = no DIAMOND hit at $E\le10^{-5}$ against the eight-sequence seed database, which is not demonstrated loss. Role names are from Conjecture \#158 (Section~\ref{sec:roles}). The \textit{Morchella} Win8 contig is excluded.}
+\label{fig:fig1}
+\end{figure}
+
+\subsection{Head-gene inventory: the \textit{Morchella} Win8 contig is excluded}
+In the first analysis the \textit{Morchella} 2015-Win8 Logan contig \texttt{SRR11908123\_149} (14,436 bp, 32.0\% GC) supplied ``intact'' portal, capsid and ATPase ORFs. Its three ORFs match the seeds at 22.5--26.4\% identity (best bitscores 73.6, 44.3 and 181), it has 58 bp of BLASTN homology to the 23 distinct Pezizales mitogenomes, and no portal, capsid or scaffold hit exists elsewhere in that assembly. It is therefore not shown to be orthologous or mitochondrial and is excluded. The 18.0-kb \textit{Morchella} mitochondrial insert described on the conjecture page is a different sequence that this work did not analyse. Win8 had contributed 25 of 32 Trp codons to the earlier \texttt{TGA} count.
+Without Win8, five fungi have intact head-gene ORFs (18 ORFs; 5 portal, 4 scaffold, 5 capsid, 4 ATPase; Figure~\ref{fig:fig1}C): the \textit{Gyromitra} (13,367 bp) and \textit{Tuber shii} (15,858 bp, 31.56\% GC) circles retain all four, as do \textit{Terfezia} and \textit{Picoa}; \textit{Tirmania} keeps portal and capsid, with a 163-aa scaffold and a 329-aa ATPase; \textit{Pseudorhizina} yields only a 154-aa capsid fragment. Among their Trp codons \texttt{TGA} is 87/101 (86.1\%), and all 14 portal, capsid and ATPase ORFs would be truncated below 75\% under code 1. Because only four integrated taxa are compared (\textit{Terfezia} and \textit{Picoa} with all four genes, \textit{Tirmania} with two intact, \textit{Pseudorhizina} with a capsid fragment) and ``absent'' is not loss, the contrast of free circles with integrated copies is descriptive.
+
+\subsection{Role labels have no independent Pfam support}\label{sec:roles}
+We scanned 13 ATPase, 9 portal, 14 capsid and 5 scaffold sequences (fungal ORFs and panel MRE members; Win8 excluded; the two seed entries per role are copies of fungal ORFs and are counted once) against 1,061 HMMs. Positive controls were recovered (HK97 gp5, 191 bits; $\lambda$ gpE, 243; phi29 gp10, 510; phi29 gp16, 698; $\lambda$ gpA, 244), so the panel can detect these families (Table~\ref{tab:pfam}). None of the 9 portal and 14 capsid sequences has any significant portal or capsid hit. For the ATPase, 12 of 13 best hits are the generic AAA family PF00004 (21.1--54.5 bits, $E=2.1\times10^{-14}$ to $4.5\times10^{-4}$), none is a terminase or packaging family, and the 329-aa \textit{Tirmania} fragment has no hit. One of 5 scaffold sequences hits a generic P-loop family, and none of the 51 island CDS hits a capsid, portal or terminase family. The head-gene labels are therefore inherited from the conjecture and its structure searches; the ATPase should be called an AAA+ ATPase, a packaging ATPase by position and by the conjecture's assignment only.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pfam role scan (1,061 HMMs; significant if $E\le10^{-3}$).} Columns count distinct sequences by best-hit class; including the two seed copies of fungal ORFs the numbers of entries are 11 (portal), 16 (capsid), 7 (scaffold) and 15 (ATPase).}
+\label{tab:pfam}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Role label} & \textbf{Sequences} & \textbf{Generic P-loop} & \textbf{No significant hit} & \textbf{Capsid/portal/terminase} \\
+\midrule
+Portal & 9 & 0 & 9 & 0 \\
+Capsid & 14 & 0 & 14 & 0 \\
+Scaffold & 5 & 1 & 4 & 0 \\
+ATPase & 13 & 12 & 1 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Synonymous sites are saturated; \texorpdfstring{$d_N/d_S$}{dN/dS} is not estimable}
+Under code 4, 43 of 45 pairs have $d_S>1$ ($p_S\ge0.552$): 14/15 Portal, 15/15 Capsid and 14/15 ATPase pairs. In the first analysis $p_S$ was capped at 0.73, which fixes $d_S$ at 2.718; all five Capsid fungal--MRE pairs ($p_S$ 0.762--0.781, $p_N$ 0.242--0.365) sit at the cap, so their reported $d_N/d_S$ (median 0.140; range 0.108--0.184) is $d_N$ divided by a constant and is withdrawn. Median $p_N/p_S$ is 0.349 for Portal, 0.504 for Capsid (0.526 fungal--fungal) and 0.868 for ATPase; $p_N<p_S$ is compatible with purifying selection on Portal and on fungal--fungal Capsid but not with a strong claim for the ATPase. Only two pairs are unsaturated: Portal \textit{Gyromitra}--\textit{T.\ shii} ($\omega=0.110$, $d_S=0.871$) and ATPase \textit{Picoa}--\textit{Terfezia} ($\omega=0.128$, $d_S=0.565$). The 15 ATPase $\omega$ values (shipped, capped) have median 0.732 (range 0.128--0.909), and 13 of 15 pairs compare different paralogous families (median 0.827; 2 same-family pairs, median 0.198). The pairs derive from five fungi and one \textit{Moeniiplasma} sequence per role and are not independent.
+
+\subsection{Orthology-pruned AU tests: Portal and Capsid reject a single transfer; ATPase is untestable}
+Pairwise identity splits the ATPase panel into four families at the 40\% single-linkage cut (1 fungal + 3 MRE; 2 fungal + 1 MRE; 1 fungal + 1 MRE; 0 fungal + 1 MRE), none with two fungal lineages and two MRE sequences, so no ATPase AU test is defined. The earlier $\Delta\ln L=1004.70$ ($p_{\mathrm{AU}}=5.43\times10^{-54}$) measures the cost of forcing monophyly across paralogous families and is not evidence for multiple transfers. The Portal panel (5 fungi + 4 MRE, median 64.9\% identity) and the main Capsid family (5 + 4, 50.9\%) are single families; four divergent Capsid MRE sequences (two at 76.6\% to each other) are not tested (Table~\ref{tab:au}; Figure~\ref{fig:fig2}B--D).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{AU topology tests on orthology-pruned panels (\texttt{LG+F+G4}, 10,000 RELL replicates), and the superseded unpruned results.} F + M: fungal + MRE taxa. The ATPase has no testable family.}
+\label{tab:au}
+\small
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Gene} & \textbf{Panel} & \textbf{F + M} & $\boldsymbol{\Delta\ln L}$ & $\boldsymbol{p_{\mathrm{AU}}}$ & \textbf{Status} \\
+\midrule
+Portal & pruned & 5 + 4 & 49.56 & $8.8\times10^{-4}$ & monophyly rejected \\
+Capsid & pruned (cutoff 70\%) & 5 + 4 & 124.38 & $7.0\times10^{-49}$ & monophyly rejected \\
+Capsid & pruned (cutoff 80\%) & 4 + 4 & 64.66 & $1.3\times10^{-4}$ & monophyly rejected \\
+ATPase & pruned & --- & --- & --- & not testable \\
+\midrule
+Portal & unpruned, incl.\ Win8 & 6 + 4 & 47.43 & $3.16\times10^{-3}$ & superseded \\
+Capsid & unpruned, incl.\ Win8 & 6 + 8 & 164.27 & $5.72\times10^{-42}$ & superseded \\
+ATPase & unpruned, incl.\ Win8 & 6 + 8 & 1004.70 & $5.43\times10^{-54}$ & superseded (paralogy) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the Portal tree \textit{Picoa} lies with the MRE sequences \texttt{CP125275\_164055} and \texttt{CP125274\_324239} (SH-aLRT/UFBoot 99.6/100), but weakly with \texttt{164055} alone (59.5/65). In the Capsid tree \textit{Terfezia} and \textit{Picoa} are sisters (100/100) and \textit{Tirmania} groups with \texttt{CP125274\_326008} (100/100). These results are qualified: trees are unrooted (no non-MRE outgroup exists; zero hits for Portal or Capsid in 75,545,453 UniProtKB bacterial proteins and an ATPase best hit of 116 bits, a Lon protease), taxon sets are small, and long branches are not excluded. AU $p$-values vary between RELL runs: the same Portal alignment gave $p_{\mathrm{AU}}=1.8\times10^{-3}$ in an earlier run (no script), so only the order of magnitude should be read. An earlier run with 5 fungal and 2--3 \textit{Moeniiplasma} sequences, not reported in the first analysis, did not reject monophyly (Capsid $p_{\mathrm{AU}}=0.0668$; ATPase $p_{\mathrm{AU}}=1.0$), so the result depends on MRE sampling.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_saturation_and_pruned_phylogenies.pdf}
+\caption{\textbf{Saturation of synonymous sites and orthology-pruned phylogenies.} \textbf{(A)} $p_N$ against $p_S$ for 45 pairs; the shaded region is $d_S>1$. \textbf{(B)} $\Delta\ln L$ of forced fungal monophyly on pruned panels. \textbf{(C, D)} Unconstrained trees (SH-aLRT/UFBoot). \textbf{(E)} The unpruned ATPase panel for reference, which spans four AAA+ families; the \textit{Morchella} Win8 tip is excluded from all inference. Unpruned $\Delta\ln L$: Portal 47.43, Capsid 164.27, ATPase 1004.70.}
+\label{fig:fig2}
+\end{figure}
+
+\subsection{Promoter-like motif: enriched in Pezizales mtDNA, uninformative in \textit{Moeniiplasma}}
+\texttt{TTCTATAAGTAA} occurs 238 times in the 28 mitogenome records (4.29 expected under a first-order Markov model; 55.5-fold) and 211 times in the 23 distinct genomes (3.55 expected; 59.4-fold; 3.50 per 100 kb), with a copy in 18 of 23 genomes (median 12 among carriers, maximum 19). It occurs 24 times in 589.6 kb of \textit{Tuber} mtDNA (0.78 expected; the reference is \textit{T.\ calosporum} plus \textit{T.\ panzhihuanense}, not \textit{T.\ shii}) and once on each free circle (13,367 and 15,858 bp; 0.018 and 0.019 expected; Poisson $p=0.018$ and $0.019$, chosen after the fact and therefore indicative only). It does not occur in the two complete \textit{Moeniiplasma} chromosomes (1.26 Mb) or the \textit{T.\ shii} nuclear contigs (2.50 Mb), but under composition only 0.75 and 0.34 copies are expected there ($p=0.47$ and $0.71$): the earlier $p=5.11\times10^{-4}$ and $1.33\times10^{-4}$ came from no script and are withdrawn. Across the 14 genuine MRE assemblies (11.14 Mb) the motif occurs 9 times (7.09 expected; $p=0.282$), i.e.\ neither enriched nor depleted. The shorter core \texttt{TATAAGTA} is only 1.59-fold enriched in the distinct mitogenomes (813 vs.\ 512 expected), so the enrichment is specific to the full 12-mer. The conjecture page already reports one copy on the \textit{T.\ shii} circle (0.02 expected) and one on the \textit{Gyromitra} circle.
+
+\subsection{Raw reads}
+\textbf{\textit{Tirmania} PacBio.} Read \texttt{SRR8529727.23354} (7,900 bp) aligns over 1,650 bp to the start of \texttt{WHUY01000373.1} (6,156 bp) at 88.4\% identity and, in its remaining part, encodes mitochondrial \textit{nad4} (326-aa blastx alignment at read positions 663--1,630, 50.3\% identity to \textit{T.\ calosporum} NAD4, 196 bits, $E=1.65\times10^{-56}$): a mitochondrial gene and the phage block on one molecule. This is the strongest single piece of evidence here, because \texttt{WHUY01000373.1} otherwise has no BLASTN homology to any Pezizales mitogenome.
+\textbf{\textit{Tuber shii} Nanopore.} Reads on the 15.9-kb circle ($n=29$; median 750 bp, mean 1,062, 0.0\% $\ge10$ kb) do not differ detectably from \textit{Tuber} mtDNA reads ($n=453$; median 701 bp; $p=0.898$) and differ from the nuclear control ($n=214$; median 1,936.5 bp, 7.5\% $\ge10$ kb; $p=7.25\times10^{-7}$); with $n=29$ this is absence of evidence rather than equivalence, and the comparison is already on the conjecture page.
+\textbf{Composition.} The four fungal elements (GC 31.70, 31.56, 31.45, 33.31\%) have 256-mer cosine similarity 0.951--0.972 to \textit{Tuber} mtDNA and 0.971--0.979 to the \textit{Moeniiplasma} prophage island, against 0.806--0.828 for a 46.6\%-GC nuclear control.
+\textbf{\textit{Terfezia} RNA.} Computed ORF positions on \texttt{ML121749.1} (20,850 bp) are ATPase 1.88--3.83 kb, capsid 4.28--5.28, scaffold 6.03--7.12 and portal 7.14--8.07 (Figure~\ref{fig:fig3}C; two boxes in the first figure were misplaced). Thirty-eight Logan RNA-library contigs align at 100.0\% identity but cover 48.7\% of the whole contig at depth $\sim$1, with no enrichment on ORFs (ATPase 38.7\%, capsid 19.6\%, scaffold 53.8\%, portal 44.6\%, recombinase 52.0\%); DNA carry-over is not excluded. In the stranded read slice (205,173 reads) one read falls on any feature. We do not claim expression. Mitochondrial homology (1,786 bp in total) lies at the contig ends, not on the head-gene block.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_raw_sequencing_tetranucleotide_and_rna_coverage.pdf}
+\caption{\textbf{Raw-read and composition checks.} \textbf{(A)} Nanopore read lengths for the \textit{T.\ shii} circle, host mtDNA reference and nuclear control. \textbf{(B)} 256-mer cosine similarity. \textbf{(C)} ORF positions computed on \texttt{ML121749.1} with RNA-library contig depth, \textit{Moeniiplasma} protein homology and mitochondrial homology; coverage is not specific to the ORFs.}
+\label{fig:fig3}
+\end{figure}
+
+\section{Discussion}
+\subsection{What this work confirms and what it adds}\label{sec:changes}
+Confirms the conjecture or restates it: the free circles keep intact head-gene ORFs; the shared promoter-like motif; the Nanopore length comparison; the head-gene taxa and the four-branch topology; code-4 (\texttt{TGA}) usage. Extends it: the CDS-level census with both filters and window sensitivity; thirteen \textit{Morchella} loci with start-to-stop ORFs; AU tests on orthology-pruned Portal and Capsid panels, with the ATPase shown to be untestable; the saturation analysis; the Pfam role scan; the \textit{Tirmania} \textit{nad4} read. Withdrawn or restated from the first analysis: the \textit{Morchella} Win8 head genes; ATPase $\Delta\ln L=1004.70$ as evidence of transfers; the Capsid fungal--MRE median 0.140 and the two lowest ATPase $\omega$ values as evidence of purifying selection; the promoter $p$-values; the ``26 MRE genomes'' count (14 genuine); the claim of zero core hits (two, unfiltered); the \texttt{NZ\_LN828718.1} non-prophage $p$-value (corrected from $1.78\times10^{-6}$ to $4.30\times10^{-6}$); the typed conserved-column \texttt{TGA} fractions (14/15 and 15/18), which came from no script; the ``unbiased scan'' and ``a priori'' windows; and the RNA ``expression'' wording.
+
+\subsection{Interpretation}
+The mitochondrial hits are concentrated in mobile and accessory genes rather than core genes (Table~\ref{tab:enrichment}), which argues against indiscriminate capture of lysed-cell DNA, but the evidence is strong only for \texttt{CP125275.1} and the window boundaries were chosen from the hits. Two or more fungal lineages nest among MRE sequences in Portal and Capsid, consistent with more than one transfer, though unrooted and sampling-dependent. The \textit{Tirmania} read places the phage block in a mitochondrial molecule. Whether the head genes are tailed-phage portal and capsid genes is not tested here: the Pfam scan neither supports nor refutes it, because those families may be too diverged for the panel, and the ATPase is a generic AAA+ ATPase on present evidence.
+
+\subsection{Limitations}
+(1)~Trees are unrooted and rest on 9-taxon panels. (2)~Role labels and the 18-kb \textit{Morchella} insert come from the conjecture page and were not verified here. (3)~Pairwise $\omega$ is not interpretable; no codon model was run. (4)~The window-based enrichment depends on window choice. (5)~The \textit{Tirmania} locus is linked by one read, and no physical fractionation, DNase-protection or cryo-EM data exist for mitochondrial residency or capsid assembly. (6)~The \textit{Tuber} mtDNA reference is two other species. (7)~Poisson $p$-values on related mitogenomes overstate independence; fold-enrichment is the reportable quantity. (8)~The NCBI nr search output of the first analysis is empty, so the statement that no bacterial portal or capsid homologue is known outside the MRE rests on the UniProtKB searches alone.
+
+\section*{Data Availability and Reproducibility}
+Scripts, outputs, alignments, IQ-TREE files and tables are in the repository (\texttt{audit/fixer/} holds the revised analysis; \texttt{audit/manuscript\_numbers.tsv} maps each number in the text to its file and script). All accessions are public (NCBI, ENA, Logan v1.2).
+
+\section*{AI Assistance Disclosure}
+The original analysis was done with Google Antigravity (Gemini). The audit, reruns and revision were done with Anthropic Claude, under the direction of the author, who is responsible for the content.
+
+\begin{thebibliography}{9}
+\bibitem{ezawa2023} Ezawa, T., Silvestri, A., Maruyama, H., et al. (2023). Structurally distinct mitoviruses: are they an ancestral lineage of the Mitoviridae exclusive to arbuscular mycorrhizal fungi (Glomeromycotina)? \textit{mBio} 14(4):e0024023. \href{https://doi.org/10.1128/mbio.00240-23}{doi:10.1128/mbio.00240-23}
+\bibitem{longley2023} Longley, R., Robinson, A., Liber, J. A., et al. (2023). Comparative genomics of Mollicutes-related endobacteria supports a late invasion into Mucoromycota fungi. \textit{Commun.\ Biol.} 6:948. \href{https://doi.org/10.1038/s42003-023-05299-8}{doi:10.1038/s42003-023-05299-8}
+\bibitem{milner2021} Milner, D. S., Wideman, J. G., Stairs, C. W., Dunn, C. D., and Richards, T. A. (2021). A functional bacteria-derived restriction modification system in the mitochondrion of a heterotrophic protist. \textit{PLoS Biol.} 19(4):e3001126. \href{https://doi.org/10.1371/journal.pbio.3001126}{doi:10.1371/journal.pbio.3001126}
+\bibitem{sakuta2026} Sakuta, K., Krupovic, M., Hejna, O., et al. (2026). A single-stranded DNA virus replicates in the mitochondria of a marine oomycete. \textit{Virus Evol.} 12(1):veag047. \href{https://doi.org/10.1093/ve/veag047}{doi:10.1093/ve/veag047}
+\bibitem{zumkeller2023} Zumkeller, S., Polsakiewicz, M., and Knoop, V. (2023). Rickettsial DNA and a trans-splicing rRNA group I intron in the unorthodox mitogenome of the fern \textit{Haplopteris ensiformis}. \textit{Commun.\ Biol.} 6:296. \href{https://doi.org/10.1038/s42003-023-04659-8}{doi:10.1038/s42003-023-04659-8}
+\bibitem{zurcher2022} Z\"urcher, J. F., Robertson, W. E., Kappes, T., et al. (2022). Refactored genetic codes enable bidirectional genetic isolation. \textit{Science} 378:516--523. \href{https://doi.org/10.1126/science.add8943}{doi:10.1126/science.add8943}
+\end{thebibliography}
+
+\end{document}

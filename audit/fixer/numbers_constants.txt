@@ -1,0 +1,17 @@
+# Typed constants allowed in README/feedback prose that are not results: tool versions, sizes of public inputs, script ids.
+# Read by r9b_check_text_numbers.py. Result numbers must go in manuscript_numbers.tsv (via r9_numbers.py), not here.
+2.17	tool version: BLAST+ 2.17.0
+2.2	tool version: DIAMOND 2.2.9
+7.526	tool version: MAFFT 7.526
+3.14	tool version: Python 3.14
+4.0	license: CC BY 4.0
+482	size in MB of data/moeniiplasma/all_mre_ncbi (du)
+0.65	size in GB of re-downloaded inputs (du of data/logan, data/pdb, all_mre_ncbi)
+01	script id scripts/01
+03	script id scripts/03
+04	script id scripts/04
+200	the bitscore threshold the original Methods claimed (false); quoted in CHANGELOG
+658	size in MB of the Pfam-A download offered as a follow-up
+100.7	overfull hbox in pt in the original manuscript (pdflatex log)
+345	meta: number of numeric claims the second reader checked (CHANGELOG)
+1060	meta: 939 + 121 (arithmetic quoted in CHANGELOG)

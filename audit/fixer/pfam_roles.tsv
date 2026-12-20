@@ -1,0 +1,119 @@
+query	role	group	len_aa	pfam	pfam_name	category	seq_score	seq_evalue	best_score_terminase_or_packaging_ATPase	best_score_generic_P-loop_NTPase(CL0023)	best_score_phage_portal_or_connector	best_score_phage_capsid
+FUNGAL|Gyromitra_circle|Portal|INTACT|JBAMAC010000199.1	Portal	fungal_INTACT	306			no significant hit in panel (E<=1e-3)			0.0	12.1	0.0	0.0
+FUNGAL|Gyromitra_circle|Scaffold|INTACT|JBAMAC010000199.1	Scaffold	fungal_INTACT	287			no significant hit in panel (E<=1e-3)			0.0	10.8	0.0	0.0
+FUNGAL|Gyromitra_circle|Capsid|INTACT|JBAMAC010000199.1	Capsid	fungal_INTACT	375			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Gyromitra_circle|ATPase|INTACT|JBAMAC010000199.1	ATPase	fungal_INTACT	727	PF00004	AAA	generic_P-loop_NTPase(CL0023)	41.0	3.2e-10	0.0	41.0	0.0	0.0
+FUNGAL|Terfezia_boudieri|Portal|INTACT|ML121749.1	Portal	fungal_INTACT	308			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Terfezia_boudieri|Scaffold|INTACT|ML121749.1	Scaffold	fungal_INTACT	364	PF24568	CC_PcsB	generic_P-loop_NTPase(CL0023)	19.1	0.00089	0.0	19.1	0.0	0.0
+FUNGAL|Terfezia_boudieri|Capsid|INTACT|ML121749.1	Capsid	fungal_INTACT	334			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Terfezia_boudieri|ATPase|INTACT|ML121749.1	ATPase	fungal_INTACT	651	PF00004	AAA	generic_P-loop_NTPase(CL0023)	42.5	1.1e-10	0.0	42.5	0.0	0.0
+FUNGAL|Picoa_sp|Portal|INTACT|JBISWP010000003.1	Portal	fungal_INTACT	308			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Picoa_sp|Scaffold|INTACT|JBISWP010000003.1	Scaffold	fungal_INTACT	329			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Picoa_sp|Capsid|INTACT|JBISWP010000003.1	Capsid	fungal_INTACT	344			no significant hit in panel (E<=1e-3)			0.0	0.0	15.9	0.0
+FUNGAL|Picoa_sp|ATPase|INTACT|JBISWP010000003.1	ATPase	fungal_INTACT	467	PF00004	AAA	generic_P-loop_NTPase(CL0023)	21.1	0.00045	0.0	21.1	0.0	0.0
+FUNGAL|Tirmania_nivea|Portal|INTACT|WHUY01000373.1	Portal	fungal_INTACT	314			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Tirmania_nivea|Scaffold|TRUNC/DISRUPT(163aa)|WHUY01000373.1	Scaffold	fungal_TRUNC/DISRUPT(163aa)	163			no significant hit in panel (E<=1e-3)			0.0	11.1	0.0	0.0
+FUNGAL|Tirmania_nivea|Capsid|INTACT|WHUY01000373.1	Capsid	fungal_INTACT	242			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Tirmania_nivea|ATPase|TRUNC/DISRUPT(329aa)|WHUY01000373.1	ATPase	fungal_TRUNC/DISRUPT(329aa)	329			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Pseudorhizina_sp|Capsid|TRUNC/DISRUPT(154aa)|JBAMAG010000634.1	Capsid	fungal_TRUNC/DISRUPT(154aa)	154			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Tuber_shii_circle|Portal|INTACT|SRR41478672_8794	Portal	fungal_INTACT	303			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Tuber_shii_circle|Scaffold|INTACT|SRR41478672_8794	Scaffold	fungal_INTACT	258			no significant hit in panel (E<=1e-3)			0.0	12.1	0.0	0.0
+FUNGAL|Tuber_shii_circle|Capsid|INTACT|SRR41478672_4207	Capsid	fungal_INTACT	330			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Tuber_shii_circle|ATPase|INTACT|SRR41478672_4207	ATPase	fungal_INTACT	701	PF00004	AAA	generic_P-loop_NTPase(CL0023)	39.5	9.3e-10	0.0	39.5	0.0	0.0
+FUNGAL|Morchella_Win8|Portal|INTACT|SRR11908123_149	Portal	fungal_Win8_nonortholog	320			no significant hit in panel (E<=1e-3)			0.0	13.2	0.0	0.0
+FUNGAL|Morchella_Win8|Capsid|INTACT|SRR11908123_149	Capsid	fungal_Win8_nonortholog	306			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+FUNGAL|Morchella_Win8|ATPase|INTACT|SRR11908123_149	ATPase	fungal_Win8_nonortholog	751	PF00004	AAA	generic_P-loop_NTPase(CL0023)	34.3	3.9e-08	0.0	34.3	0.0	0.0
+SEED|Gyromitra|Portal	Portal	seed	306			no significant hit in panel (E<=1e-3)			0.0	12.1	0.0	0.0
+SEED|Gyromitra|Scaffold	Scaffold	seed	287			no significant hit in panel (E<=1e-3)			0.0	10.8	0.0	0.0
+SEED|Gyromitra|Capsid	Capsid	seed	375			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+SEED|Gyromitra|ATPase	ATPase	seed	727	PF00004	AAA	generic_P-loop_NTPase(CL0023)	41.0	3.2e-10	0.0	41.0	0.0	0.0
+SEED|Terfezia|Portal	Portal	seed	308			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+SEED|Terfezia|Scaffold	Scaffold	seed	364	PF24568	CC_PcsB	generic_P-loop_NTPase(CL0023)	19.1	0.00089	0.0	19.1	0.0	0.0
+SEED|Terfezia|Capsid	Capsid	seed	334			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+SEED|Terfezia|ATPase	ATPase	seed	651	PF00004	AAA	generic_P-loop_NTPase(CL0023)	42.5	1.1e-10	0.0	42.5	0.0	0.0
+PANEL|MRE_GCA_001017685_1_2188|Portal	Portal	MRE_panel_member	305			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_GCA_001017685_1_11431|Portal	Portal	MRE_panel_member	304			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_NUCC_CP125274_1_324239|Portal	Portal	MRE_panel_member	309			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_NUCC_CP125275_1_164055|Portal	Portal	MRE_panel_member	309			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_GCA_001017685_1_22865|Capsid	Capsid	MRE_panel_member	338			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_NUCC_CP125275_1_162092|Capsid	Capsid	MRE_panel_member	332			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_GCA_001017685_1_4590|Capsid	Capsid	MRE_panel_member	333			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_NUCC_CP125274_1_326008|Capsid	Capsid	MRE_panel_member	373			no significant hit in panel (E<=1e-3)			0.0	0.0	16.0	0.0
+PANEL|MRE_GCA_021409645_1_5707|Capsid	Capsid	MRE_panel_member	381			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_GCA_021409645_1_21544|Capsid	Capsid	MRE_panel_member	319			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_NUCC_LN828718_1_269361|Capsid	Capsid	MRE_panel_member	306			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_GCA_001017685_1_6182|Capsid	Capsid	MRE_panel_member	326			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+PANEL|MRE_GCA_001017685_1_6897|ATPase	ATPase	MRE_panel_member	653	PF00004	AAA	generic_P-loop_NTPase(CL0023)	54.5	2.1e-14	0.0	54.5	0.0	0.0
+PANEL|MRE_GCA_021409665_1_8891|ATPase	ATPase	MRE_panel_member	656	PF00004	AAA	generic_P-loop_NTPase(CL0023)	39.9	7.2e-10	0.0	39.9	0.0	0.0
+PANEL|MRE_NUCC_CP125274_1_327444|ATPase	ATPase	MRE_panel_member	662	PF00004	AAA	generic_P-loop_NTPase(CL0023)	47.6	3e-12	0.0	47.6	0.0	0.0
+PANEL|MRE_NUCC_LN828718_1_275332|ATPase	ATPase	MRE_panel_member	657	PF00004	AAA	generic_P-loop_NTPase(CL0023)	42.1	1.5e-10	0.0	42.1	0.0	0.0
+PANEL|MRE_GCA_021409665_1_70088|ATPase	ATPase	MRE_panel_member	382	PF00004	AAA	generic_P-loop_NTPase(CL0023)	39.6	9.1e-10	0.0	39.6	0.0	0.0
+PANEL|MRE_GCA_021409705_1_10776|ATPase	ATPase	MRE_panel_member	382	PF00004	AAA	generic_P-loop_NTPase(CL0023)	38.9	1.4e-09	0.0	38.9	0.0	0.0
+PANEL|MRE_GCA_001017685_1_19615|ATPase	ATPase	MRE_panel_member	656	PF00004	AAA	generic_P-loop_NTPase(CL0023)	50.9	2.9e-13	0.0	50.9	0.0	0.0
+PANEL|MRE_GCA_001017685_1_33978|ATPase	ATPase	MRE_panel_member	784	PF00004	AAA	generic_P-loop_NTPase(CL0023)	39.7	8.1e-10	0.0	39.7	0.0	0.0
+VERIFIED_CONTROL|HK97_gp5_major_capsid|P49861	Capsid	positive_control_verified	385	PF05065	Phage_capsid	phage_capsid	191.2	3.4e-56	0.0	12.3	0.0	191.2
+VERIFIED_CONTROL|lambda_gpE_major_capsid|P03713	Capsid	positive_control_verified	341	PF03864	Phage_cap_E	phage_capsid	243.0	5.5e-72	0.0	0.0	0.0	243.0
+VERIFIED_CONTROL|lambda_gpA_terminase_large|P03708	ATPase	positive_control_verified	641	PF20454	GpA_nuclease	terminase_or_packaging_ATPase	244.5	1.8e-72	244.5	0.0	0.0	0.0
+VERIFIED_CONTROL|phi29_gp16_packaging_ATPase|P11014	ATPase	positive_control_verified	332	PF05894	Podovirus_Gp16	terminase_or_packaging_ATPase	697.9	3e-210	697.9	19.0	0.0	0.0
+VERIFIED_CONTROL|phi29_gp10_portal|P04332	Portal	positive_control_verified	309	PF05352	Phage_connector	phage_portal_or_connector	509.7	2.9e-153	0.0	0.0	509.7	0.0
+CONTROL|PHI29_Capsid_gp8|Capsid	Capsid	positive_control_phi29_family	238			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+CONTROL|GA1_Capsid_gp8|Capsid	Capsid	positive_control_phi29_family	298			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+CONTROL|B103_Capsid_gp8|Capsid	Capsid	positive_control_phi29_family	293			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+CONTROL|PHI29_Portal_gp10|Portal	Portal	positive_control_phi29_family	309	PF05352	Phage_connector	phage_portal_or_connector	509.7	2.9e-153	0.0	0.0	509.7	0.0
+CONTROL|GA1_Portal_gp10|Portal	Portal	positive_control_phi29_family	101			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+CONTROL|B103_Portal_gp10|Portal	Portal	positive_control_phi29_family	365			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+CONTROL|CP1_Portal|Portal	Portal	positive_control_phi29_family	173	PF02463	SMC_N	generic_P-loop_NTPase(CL0023)	84.4	1e-23	0.0	84.4	0.0	0.0
+CONTROL|GA1_ATPase_gp16|ATPase	ATPase	positive_control_phi29_family	155			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+CONTROL|B103_ATPase_gp16|ATPase	ATPase	positive_control_phi29_family	298			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+CONTROL|CP1_ATPase|ATPase	ATPase	positive_control_phi29_family	230			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000183|154138|Cell_division_protein_FtsL	island_context	Moeniiplasma_island_CDS	95			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000184|154632|hypothetical_protein	island_context	Moeniiplasma_island_CDS	105			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000185|154915|Internalin_A	island_context	Moeniiplasma_island_CDS	178			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000186|156055|hypothetical_protein	island_context	Moeniiplasma_island_CDS	103			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000187|156490|hypothetical_protein	island_context	Moeniiplasma_island_CDS	34			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000188|156558|hypothetical_protein	island_context	Moeniiplasma_island_CDS	978			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000189|159498|Lon_protease	island_context	Moeniiplasma_island_CDS	156			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000190|160250|hypothetical_protein	island_context	Moeniiplasma_island_CDS	221			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000191|160872|hypothetical_protein	island_context	Moeniiplasma_island_CDS	186			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000192|161435|hypothetical_protein	island_context	Moeniiplasma_island_CDS	132			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000193|161823|Cell_division_coordinator_CpoB	island_context	Moeniiplasma_island_CDS	84			no significant hit in panel (E<=1e-3)			0.0	16.1	0.0	0.0
+ISLAND|CP125275|mread185_000194|162079|hypothetical_protein	island_context	Moeniiplasma_island_CDS	332			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000195|163091|hypothetical_protein	island_context	Moeniiplasma_island_CDS	64			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000196|163286|Chromosome_partition_protein_Smc	island_context	Moeniiplasma_island_CDS	251	PF27241	CLIP1	generic_P-loop_NTPase(CL0023)	23.2	8.2e-05	0.0	23.2	0.0	0.0
+ISLAND|CP125275|mread185_000197|164051|hypothetical_protein	island_context	Moeniiplasma_island_CDS	309			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000198|164983|hypothetical_protein	island_context	Moeniiplasma_island_CDS	112			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000199|165733|ATP-dependent_DNA_helicase_PcrA	island_context	Moeniiplasma_island_CDS	629	PF00580	UvrD-helicase	generic_P-loop_NTPase(CL0023)	248.0	1.8e-73	0.0	248.0	0.0	0.0
+ISLAND|CP125275|mread185_000255|208070|hypothetical_protein	island_context	Moeniiplasma_island_CDS	150			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000256|208515|hypothetical_protein	island_context	Moeniiplasma_island_CDS	182			no significant hit in panel (E<=1e-3)			0.0	13.3	0.0	0.0
+ISLAND|CP125275|mread185_000257|209423|hypothetical_protein	island_context	Moeniiplasma_island_CDS	64			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000258|209642|hypothetical_protein	island_context	Moeniiplasma_island_CDS	67			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000259|209748|hypothetical_protein	island_context	Moeniiplasma_island_CDS	170			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|CP125275|mread185_000260|210333|hypothetical_protein	island_context	Moeniiplasma_island_CDS	182			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01710|269228|hypothetical_protein	island_context	Moeniiplasma_island_CDS	306			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01715|270150|hypothetical_protein	island_context	Moeniiplasma_island_CDS	52			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01720|270314|leucine-rich_repeat_domain-containing_protein	island_context	Moeniiplasma_island_CDS	322	PF23598	LRR_14	generic_P-loop_NTPase(CL0023)	23.8	2.3e-05	0.0	23.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01725|271263|hypothetical_protein	island_context	Moeniiplasma_island_CDS	89			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01730|271535|hypothetical_protein	island_context	Moeniiplasma_island_CDS	119			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01735|271896|coiled-coil_domain-containing_protein	island_context	Moeniiplasma_island_CDS	529			no significant hit in panel (E<=1e-3)			0.0	12.6	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01740|273507|leucine-rich_repeat_domain-containing_protein	island_context	Moeniiplasma_island_CDS	225			no significant hit in panel (E<=1e-3)			0.0	17.3	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01745|274393|hypothetical_protein	island_context	Moeniiplasma_island_CDS	67			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01750|274616|hypothetical_protein	island_context	Moeniiplasma_island_CDS	114			no significant hit in panel (E<=1e-3)			0.0	13.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01755|274974|hypothetical_protein	island_context	Moeniiplasma_island_CDS	52			no significant hit in panel (E<=1e-3)			0.0	11.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01760|275132|hypothetical_protein	island_context	Moeniiplasma_island_CDS	60			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01765|275325|AAA_family_ATPase	island_context	Moeniiplasma_island_CDS	657	PF00004	AAA	generic_P-loop_NTPase(CL0023)	42.1	1.5e-10	0.0	42.1	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01770|277376|hypothetical_protein	island_context	Moeniiplasma_island_CDS	112			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01775|277720|hypothetical_protein	island_context	Moeniiplasma_island_CDS	93			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01780|278010|hypothetical_protein	island_context	Moeniiplasma_island_CDS	58			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01785|278203|hypothetical_protein	island_context	Moeniiplasma_island_CDS	240			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01790|279072|hypothetical_protein	island_context	Moeniiplasma_island_CDS	55			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01795|279274|hypothetical_protein	island_context	Moeniiplasma_island_CDS	930			no significant hit in panel (E<=1e-3)			0.0	13.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01800|282081|hypothetical_protein	island_context	Moeniiplasma_island_CDS	88	PF14712	Snapin_Pallidin	generic_P-loop_NTPase(CL0023)	21.0	0.00048	0.0	21.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01805|282347|hypothetical_protein	island_context	Moeniiplasma_island_CDS	90			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01810|282853|hypothetical_protein	island_context	Moeniiplasma_island_CDS	146			no significant hit in panel (E<=1e-3)			0.0	13.3	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01815|283294|hypothetical_protein	island_context	Moeniiplasma_island_CDS	370			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01820|284407|hypothetical_protein	island_context	Moeniiplasma_island_CDS	54			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01825|284552|hypothetical_protein	island_context	Moeniiplasma_island_CDS	50			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01830|284716|hypothetical_protein	island_context	Moeniiplasma_island_CDS	155			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01835|285327|hypothetical_protein	island_context	Moeniiplasma_island_CDS	220			no significant hit in panel (E<=1e-3)			0.0	14.8	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01840|285989|tyrosine-type_recombinase/integrase	island_context	Moeniiplasma_island_CDS	286			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
+ISLAND|LN828718|DHMRE_RS01845|286884|hypothetical_protein	island_context	Moeniiplasma_island_CDS	84			no significant hit in panel (E<=1e-3)			0.0	0.0	0.0	0.0
