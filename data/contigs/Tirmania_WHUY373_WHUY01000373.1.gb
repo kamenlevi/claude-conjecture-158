@@ -1,0 +1,180 @@
+LOCUS       WHUY01000373            6156 bp    DNA     linear   PLN 02-NOV-2020
+DEFINITION  Tirmania nivea strain G3 EV426scaffold_373, whole genome sequence.
+ACCESSION   WHUY01000373 WHUY01000000
+VERSION     WHUY01000373.1
+DBLINK      BioProject: PRJNA519903
+            BioSample: SAMN10865787
+KEYWORDS    WGS.
+SOURCE      Tirmania nivea
+  ORGANISM  Tirmania nivea
+            Eukaryota; Fungi; Dikarya; Ascomycota; Pezizomycotina;
+            Pezizomycetes; Pezizales; Pezizaceae; Tirmania.
+REFERENCE   1  (bases 1 to 6156)
+  AUTHORS   Miyauchi,S., Kiss,E., Kuo,A., Drula,E., Kohler,A.,
+            Sanchez-Garcia,M., Morin,E., Andreopoulos,B., Barry,K.W.,
+            Bonito,G., Buee,M., Carver,A., Chen,C., Cichocki,N., Clum,A.,
+            Culley,D., Crous,P.W., Fauchery,L., Girlanda,M., Hayes,R.D.,
+            Keri,Z., LaButti,K., Lipzen,A., Lombard,V., Magnuson,J.,
+            Maillard,F., Murat,C., Nolan,M., Ohm,R.A., Pangilinan,J.,
+            Pereira,M.F., Perotto,S., Peter,M., Pfister,S., Riley,R.,
+            Sitrit,Y., Stielow,J.B., Szollosi,G., Zifcakova,L., Stursova,M.,
+            Spatafora,J.W., Tedersoo,L., Vaario,L.M., Yamada,A., Yan,M.,
+            Wang,P., Xu,J., Bruns,T., Baldrian,P., Vilgalys,R., Dunand,C.,
+            Henrissat,B., Grigoriev,I.V., Hibbett,D., Nagy,L.G. and Martin,F.M.
+  TITLE     Large-scale genome sequencing of mycorrhizal fungi provides
+            insights into the early evolution of symbiotic traits
+  JOURNAL   Nat Commun 11 (1), 5125 (2020)
+   PUBMED   33046698
+REFERENCE   2  (bases 1 to 6156)
+  AUTHORS   Kuo,A., Miyauchi,S., Kiss,E., Drula,E., Kohler,A.,
+            Sanchez-Garcia,M., Andreopoulos,B., Barry,K.W., Bonito,G., Buee,M.,
+            Carver,A., Chen,C., Cichocki,N., Clum,A., Culley,D., Crous,P.W.,
+            Fauchery,L., Girlanda,M., Hayes,R., Keri,Z., LaButti,K., Lipzen,A.,
+            Lombard,V., Magnuson,J., Maillard,F., Morin,E., Murat,C., Nolan,M.,
+            Ohm,R., Pangilinan,J., Pereira,M., Perotto,S., Peter,M., Riley,R.,
+            Sitrit,Y., Stielow,B., Szollosi,G., Zifcakova,L., Stursova,M.,
+            Spatafora,J.W., Tedersoo,L., Vaario,L.-M., Yamada,A., Yan,M.,
+            Wang,P., Xu,J., Bruns,T., Baldrian,P., Vilgalys,R., Henrissat,B.,
+            Grigoriev,I.V., Hibbett,D., Nagy,L.G. and Martin,F.M.
+  CONSRTM   DOE Joint Genome Institute
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-OCT-2019) DOE Joint Genome Institute, 2800 Mitchell
+            Drive, Walnut Creek, CA 94598-1698, USA
+COMMENT     URL -- http://genome.jgi.doe.gov/Tirniv1
+            JGI Project ID: 1108979
+            The DNA was provided by Asuncion Morte (amorte@um.es)
+            The strain is available from Asuncion Morte
+            Contacts: Asuncion Morte (amorte@um.es)
+            Assembly and annotation done by JGI.
+            The JGI and collaborators endorse the principles for the
+            distribution and use of large scale sequencing data adopted by the
+            larger genome sequencing community and urge users of this data to
+            follow them. It is our intention to publish the work of this
+            project in a timely fashion and we welcome collaborative
+            interaction on the project and analysis.
+            (http://www.genome.gov/page.cfm?pageID=10506376).
+            
+            ##Metadata-START##
+            Organism Display Name :: Tirmania nivea G3 v1.0
+            GOLD Stamp ID         :: Gp0306176
+            ##Metadata-END##
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method       :: Falcon v. 1.8.8
+            Assembly Name         :: Tirniv1
+            Genome Coverage       :: 106.53x
+            Sequencing Technology :: PacBio
+            ##Genome-Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..6156
+                     /organism="Tirmania nivea"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="EV426scaffold_373"
+                     /strain="G3"
+                     /db_xref="taxon:160517"
+ORIGIN      
+        1 gtaggtttat tattaattaa gtcatcggct aaattcacca aatacttaca aaatttcctt
+       61 ttaaattctt cataacccag cacttcatcc attatcttat taaatttatc taaatcagga
+      121 ataattgttt tttgttctca gctttttatt aacccatcag caatttcttt ttgtttgtca
+      181 atcgccaaag ctgttaaaga accagtagga gcttttttct ttttctttac gggcacgata
+      241 tcttttaatg tattctaaat aataagattt agctacaggc ttgccatcgg ctttcatctg
+      301 cttgtattca gcttcagtaa tatcatcagt gtcatctttt ttcttgggtt ttggctgggg
+      361 cagtgcttct tcttcctctt gatattctaa accagctaat cattttctcc ttccactggg
+      421 agaaataaca aattctccta cgggtgaagc acaactgcga aataaaaaac cataagagcg
+      481 aatgatttca cttaaatcat aactaatgct ttctaaagca gctaatactc ggcttaatca
+      541 attcttatca ccaatagttt tagttttatc gtaagtatct ttgtattgaa tttggcctcc
+      601 ttcaaccatt actcgtcttc cagtagtttt ttttctgata atagtcttca aatcttgttt
+      661 tttggttttt aataattgag ctcggccata cgtttctgat aacatatctt ctccagttgt
+      721 gtaaggaata ttagtaaatt cggtgctttg aggattgatt tcagtaactt cgttttgttt
+      781 gctatggtca gtgttaactt caatggtaaa taaatctttg tctttaatct ttaattgctg
+      841 ataaatattt tggtaaagaa tttgtttttg gctaacctta atactgtcag cattaatttt
+      901 agcgaataat ttaccaaaaa aagctccttc ggttcctgta taacgggtgt ggcatcaaaa
+      961 gtagtatact ccgtgcgata ctgctacatg cataactcgc aaccctaaat ctttgtcttt
+     1021 atcataaaaa ttagcgcgat actctgttca aaaatcattg tattgagcaa atctgctagc
+     1081 tatttcttta gtcataatgg ttaatattct tcttctctgg atttaacaat atctacttta
+     1141 ttaatgcaaa aatcacaaat tttttgtaat ttattggggt ctattcctaa accatttact
+     1201 ctttctaaat gtaatttact gtatctttgt tgatcacaaa tattacaagt aaaaaggtaa
+     1261 gatttattgc tttggttatt ttcgttagtc ataaaatttt agttttcttc ttctatttcc
+     1321 tcaggttctc ttcctccctc acaatcatgt tcttcaccat cttctacatc ttctaattgc
+     1381 catccacatt cttcacaagt tataagttca ggacaaaaaa ttcttccatc acaatcttca
+     1441 tcttcgggct tttcttctgg ttcttctggt ggttcagttt catttggaca atcatgctca
+     1501 agagagtaaa acccttgaca gttaggacat attgtttctt ctctttcttc ttctagtatt
+     1561 tgttcttcgt ctttattttc tttcatattt ttttaatttc tgctgggaaa aactatcaat
+     1621 agttttccga gagcttgcta aaagctcttg ggaagcctga tgggcttctt gtaattcttt
+     1681 tacttgctct tttaatttat ctatttggcg ctgctcctga ccattctttt tttctaaaga
+     1741 aagggttctt ttatctaact ttaaattata gttcataaac atagccacta aaaaaagaat
+     1801 tagaccaatt aaggctaacg ctaaataaaa tcattcttta cagttttcca tcttatttct
+     1861 ttgcttcttg gctttcttga gcttgttgag aacttcgttc ttgaggttcc tcttcctttg
+     1921 cttggtgaga gccttgctct tcctctaaaa ctttttcttc tctttgctcg gggtgctgtt
+     1981 ccgtaagtaa gggtgttaat tcctaaacag cctcctttgc taacaaaatc tttaatactc
+     2041 ttttctcttt cccgtttttt atctctttct agggcaataa attgggcttc atttaactct
+     2101 atttcggggt tattctgtct ttcttctttt tcgtgagtgt tatgactaat tccataaagt
+     2161 tctttacact cacttagcaa ctttttgtaa tcttttcaca attgctcgcg ctcattaccc
+     2221 ttgccagcat ttaagaattc agtttttcta atggagtttg taatgctatc aggagcaatt
+     2281 ttggcaataa aacctttttc aaatccgtta ataattggtt cccaatcatc atcatcgggg
+     2341 tcattctcaa attcagttaa cacgattttt ttactagcgt attgatctca cttaatcttt
+     2401 tctttaattt ctcaaatatc atttaaataa atagtttcag catcttttaa gttaggttcg
+     2461 tgagcataat tattaaagaa taaaactatt tcttcttctt tgaggtaaat ttcttttttt
+     2521 tttttcttct ggttttcctc agccagaaat taaaactttt tccttttttc cttcctggga
+     2581 agatttttct ttcggttcag ttttcattac cttaccactt ttaaacttaa tctcaatatt
+     2641 ttcataagtt cctaaatcat tactgttata gttaattagg tctactacta ttcagttatc
+     2701 ttgggtgatt ttataaaaag cagcctttcc tttcttactt agtttagttt ctaaatcatt
+     2761 tcagttataa actaacgggc aattttcttc cgagcaagct aaatggctaa tgccaattaa
+     2821 agaattatgt aagtaagtta agatttgggc tagtcataaa tctttcgctg tggttatttt
+     2881 gttattattc ataaaaaatt attaagaggg attagtaaat aaagccgtta tttcttgctg
+     2941 tttttgttgt aaagtttcta atttttctac ttcttttcgc aattgagtag taggttttta
+     3001 gtagtagtgc gaatagtttc taattcgttt cttttttgct gtaaaaattc tgttactaat
+     3061 tgctgagttt caccagagat tttaactaga ttagttttta attctctccc cgaagggggg
+     3121 agtattttct cggacactta gtaaaaaggt ttgagttgat aattgctttt tagtttccgt
+     3181 tactgtttgg cttagttgtt gttttctttc agtgtagttt ttcttgtaaa ctactttttc
+     3241 tttagttagc ttttcttggt aatcttcact gacttttctt aattcttgct gatagtaaag
+     3301 attattagtt ctaatttctt ttttcaaatt aaaaactaat tcttcgctag cagtaatttt
+     3361 cttttctaat ttggtgattt ggctttcttt ttccgataat tgttcttgtt ggtgtttttc
+     3421 tttactttca gcttggcttt ttaaatcttc aagattttgc tcactagttt ttaaatcgct
+     3481 ttcactttct tttaatttct cttctaaggc taaataattt tgaacctcta aactatcatt
+     3541 agttagcaaa ttaagcctat tttcataggc tttttggctt ttttagttcg tttctgagta
+     3601 gagaagccgt tcagttcata atttagtctt taagcagaac taacgcgaga tttcccttta
+     3661 tctttttcca ctaaggctca ggagttagta aaaggaatca tgccacctac tacctcaata
+     3721 ttataagcaa actttttcat gccacctcct aaggtttcac tttccttaat accctcatca
+     3781 ttaataattc ggtaaacgac acttttttca tcatgaatag ttgccagaac tttattttct
+     3841 aactttttaa caattacttt tttaaagatt ttgtaagggt ttaaattact atctctggct
+     3901 acatcagcta aaaagtaaat ttctaaggca tctaaatttt ccgggttaat ggttaagact
+     3961 ttgctttggg gagtttcaca attagttaaa acttcatttc aagcagtggt gccaggtctt
+     4021 tgatagcctt tattataatc actgctcact tcatccattt cattagaagc tttttggatt
+     4081 aactttaaaa cattaatggc tttatcttgc gaatcaatta tagcttcctc ttggctaatt
+     4141 tcttgccaag ctgtctcttt gtaattttct ttatcagaaa taatagaaac cagcttttta
+     4201 tttaggataa tattagcttt ggttttcatg ctatcaacca atcggtcaat taaagctgct
+     4261 tcatgggctg gtgattggag ggcttgcctc attttctttt tattgaaaat ggtgtaaacg
+     4321 acatcatcaa caattactga aagtttagca ctaaaaacag ctggtaagtt ttttaaatct
+     4381 ttttcggtta aatctttatt tcactggact ccttctaagg gttggtcaga aatatattca
+     4441 tccgagtcac cataaaattc ggtggtgcct ttatcaaaaa cattaaaatc attagtggca
+     4501 taaatggatt tgatgggtaa attttggacc gttcggtttt gtaaattttc taaaatggga
+     4561 ttgttattgt tcatgtaggt ttaaatgtgt ttattaatta atgtggatgc cttttttttc
+     4621 ttggagtttg gctaactcac ttaaaaaatc agtttcctgt tgggttttct tttcagcttg
+     4681 ataagtcttt ctggtttggt gggcttcttt ttttcaatca tcccgttctt cttctaattt
+     4741 ttccaaagct ttactctttt ttagaatagt gtcttcattt ttaatcgcag cattttttca
+     4801 gtctagggct tgctgtttat agagttcaat ttccttttca tatttagctt ttaattcttc
+     4861 taaatcttgg ctgtttttca cagccgttat tttttcttta ttttcttcta gtttcccccc
+     4921 ccgaaggggg gaagcaaaga gcatggtgtt taaattttat tctttttctt taccttttaa
+     4981 aactattcca gccccagcaa ttaaacaggc taagccagcg aaaacacagg caccaattcc
+     5041 tcagtaatta gtttccttag cctcttttgg ttgcttagct agttcttggg ctaattcctt
+     5101 ggtgtctact tgggctttta cttctttttc actctggctt ttcacggttt ctaacagcgt
+     5161 ttttaattca gctagtttag tagcatcagt ttcacttttg gctaagtctt ctaatttttt
+     5221 tactaactct tcacttaaac gcttcttttc ctgagcaaga gcttcttggg cttcacgttt
+     5281 agctttttcc aattgggctt tttccgttag tcactggctt ttttcagcta agtggatgtc
+     5341 gcctaagtta ccaagcgctt ctaaatctct aatttcccca gtttgtaagt gttctaattt
+     5401 ggctcgtaat tgctggcgag cagtttgttc ttcattagta gtattaggaa gtaaatccca
+     5461 tagttcttct aactgagcaa ttattctatt aattttttct tgaaaattca taatttctgt
+     5521 ttattttttg tgcttagcac ctagcctcag aaaaagcaac tgggataaat taatgcaaag
+     5581 aaccagttgg aaaaacttct gagggctaga aactaaaatt catatagtct aattttggta
+     5641 acctatattt gtgttttaac accttatttt cttgggagat aagggcaaaa attggtatag
+     5701 aagataacta tagaagtagg ctataccaaa ttgaaaaagt taacaaaatt ttcttaaagt
+     5761 ctaacaaaaa tgaaaaaata tttccttggt tgtattaatt ttggttgtaa aatttgctgt
+     5821 ggttgtaaaa tttttgcaac tttctacaac tttttgggaa gagaatagct tttttttgct
+     5881 aattagctat aagccatgat atctttagta tctttgaata tatgaacgat agtgaatata
+     5941 tgaaaagcta aagtcatggt atcttatagt atctaattag tttttttata aagagatagg
+     6001 ctgctatggt gctttataag ctttaacttt taatttccta tctatctcta actattccta
+     6061 aaaagggttt tctttctctt ccttaggttc tttaagaaaa aaaattggag ccacccttcg
+     6121 gtgtgaaaaa aatgctaaaa aaataaagtc gtataa
+//
+

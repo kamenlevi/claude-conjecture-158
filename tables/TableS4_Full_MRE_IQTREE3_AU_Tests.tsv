@@ -1,0 +1,7 @@
+role	n_fungal	n_mre	logL_unconstrained	logL_monophyly	deltaL	bp_RELL	p_KH	p_SH	p_AU	panel
+Portal	6	4	-4211.619699	-4259.050525	47.431	0.0031	0.0075	0.0075	0.00316	Full_MRE_plus_6Fungal
+Capsid	6	8	-8433.059434	-8597.325857	164.27	0.0	0.0	0.0	5.72e-42	Full_MRE_plus_6Fungal
+ATPase	6	8	-15062.97585	-16067.71033	1004.7	0.0	0.0	0.0	5.43e-54	Full_MRE_plus_6Fungal
+Portal	5	4	-3389.961416	-3439.519151	49.558	0.0007	0.0014	0.0014	0.0018	Sensitivity_Excl_Morchella_Win8
+Capsid	5	8	-7666.002156	-7793.170726	127.17	0.0	0.0	0.0	1.5e-06	Sensitivity_Excl_Morchella_Win8
+ATPase	5	8	-13226.09406	-14130.93336	904.84	0.0	0.0	0.0	1.67e-41	Sensitivity_Excl_Morchella_Win8

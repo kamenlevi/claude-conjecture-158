@@ -1,0 +1,4 @@
+role	n_fungal	n_mre	logL_unconstrained	logL_monophyly	deltaL	bp_RELL	p_KH	p_SH	p_AU
+Portal	6	4	-4211.619699	-4259.050525	47.431	0.0031	0.0075	0.0075	0.00316
+Capsid	6	8	-8433.059434	-8597.325857	164.27	0.0	0.0	0.0	5.72e-42
+ATPase	6	8	-15062.97585	-16067.71033	1004.7	0.0	0.0	0.0	5.43e-54

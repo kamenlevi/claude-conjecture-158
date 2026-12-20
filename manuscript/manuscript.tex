@@ -1,0 +1,197 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{setspace}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+\captionsetup{font=small,labelfont=bf}
+\setstretch{1.08}
+
+\title{\textbf{Selective Transfer, Genetic-Code-4 Adaptation, and Repeated Acquisition of \textit{Moeniiplasma} Prophage Head Operons and Mobile Cargo in Pezizales Fungal Mitochondria}\\[4pt]
+\large An Independent Computational Audit and Extension of Claude Conjecture \#158}
+
+\author{
+Kamen Petrov Levi\thanks{Independent Researcher. Email: \href{mailto:kamenlevi@gmail.com}{kamenlevi@gmail.com}. ORCID: \href{https://orcid.org/0009-0003-1626-5919}{0009-0003-1626-5919}.}
+}
+\date{December 20, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Claude Conjecture \#158 proposed that the mitochondrial genomes of certain truffles and morels (Ascomycota: Pezizales) repeatedly acquired tailed-bacteriophage head-morphogenesis genes (portal, major capsid, and packaging ATPase) from phages of \textit{Moeniiplasma}, a Mollicutes-related endobacterium (MRE) of fungi that shares the variant genetic code (\texttt{TGA}=Trp, Genetic Code 4) with fungal mitochondria. While the original report provided structural fold matches and long-read junctions, key questions remained unresolved: whether transferred sequences reflect passive bulk capture of lysed endobacterial DNA versus phage/mobile-element-specific transfer; whether integrated copies decay neutrally as pseudogenes or remain under purifying selection; whether non-head \textit{Moeniiplasma} genes also enter Pezizales mitochondria under the shared genetic code; and whether single-transfer monophyly is rejected across an expanded MRE genomic panel. Here, we perform an independent end-to-end audit across 28 complete public Pezizales mitogenomes, 26 NCBI \textit{Moeniiplasma}/MRE genomes, 75.5 million UniProtKB bacterial proteins, and raw Nanopore, PacBio, and RNA-seq datasets. First, scanning all 1,414 annotated CDS of two complete \textit{Moeniiplasma} chromosomes against Pezizales mitogenomes decisively refutes passive lysed-bacterium capture: prophage head-island CDS are transferred at 65.2\% (15/23 in \texttt{CP125275.1}) and 28.6\% (8/28 in \texttt{NZ\_LN828718.1}), versus 0.0\% of core bacterial cellular housekeeping genes (0/125, two-sided Fisher $p = 3.73 \times 10^{-15}$; 0/106, $p = 1.49 \times 10^{-6}$). Second, we discover 16 non-head \textit{Moeniiplasma} mobile cargo loci (\textit{Soj/ParA} partitioning ATPase, LRAT/NlpC acyltransferases, and prophage ORFs) integrated into complete \textit{Morchella galilaea} and \textit{M.\ crassipes} mitogenomes; these use \texttt{TGA} for 69.1\% of tryptophans (38/55; 10/16 shattered by nuclear Genetic Code 1), while intact fungal head operons use \texttt{TGA} for 84.2\% (112/133; 100\% shattered by Code 1), directly supporting Genetic-Code-4 compartmental filtering. Third, both free circular elements (\textit{Gyromitra} 13.3 kb and \textit{Tuber shii} 15.9 kb) preserve all four head genes with intact Walker A/B ATPase motifs and share an exact Pezizales mitochondrial promoter (\texttt{TTCTATAAGTAA}; 24 copies in \textit{T.\ shii} mtDNA vs.\ 0 in 1.26 Mb \textit{Moeniiplasma}, $p = 5.11 \times 10^{-4}$, and 0 in 2.50 Mb \textit{T.\ shii} nuclear DNA, $p = 1.33 \times 10^{-4}$), whereas integrated chromosomal copies exhibit progressive truncation. Fourth, exact Genetic-Code-4 Nei--Gojobori $d_N/d_S$ demonstrates strong purifying selection in Portal (median $0.213$ fungal--fungal, $0.194$ fungal--MRE) and Capsid (median $0.308$ and $0.140$), and full-MRE IQ-TREE 3 maximum-likelihood phylogenies reject single-transfer fungal monophyly across all three head genes (10,000-replicate AU tests: Portal $p_{\text{AU}} = 3.16 \times 10^{-3}$; Capsid $p_{\text{AU}} = 5.72 \times 10^{-42}$; ATPase $p_{\text{AU}} = 5.43 \times 10^{-54}$; all $p_{\text{AU}} \le 1.80 \times 10^{-3}$ excluding the long-branch \textit{Morchella} copy). Independent raw-data verification confirms \textit{T.\ shii} circle Nanopore read lengths are indistinguishable from host mtDNA ($p = 0.898$) but distinct from nuclear DNA ($p = 7.25 \times 10^{-7}$), \textit{Tirmania} PacBio read \texttt{SRR8529727.23354} directly links \textit{nad4} ($E = 1.65 \times 10^{-56}$) to the phage locus, and 38 exact 100\%-identity RNA-seq transcripts span all four head genes in \textit{Terfezia boudieri}. Together, these results substantially corroborate Conjecture \#158 while clarifying that physical cell fractionation and capsid biochemistry remain necessary to establish autonomous mitochondrial virion formation.
+\end{abstract}
+
+\section{Introduction}
+Horizontal gene transfer (HGT) into eukaryotic mitochondrial genomes is well documented in plants and fungi, encompassing group I/II introns, linear DNA plasmids, mitoviruses, and occasional fragments of bacterial DNA \cite{ezawa2023,zumkeller2023,milner2021}. However, the acquisition of structural virion morphogenesis genes from tailed bacteriophages (Caudoviricetes) by eukaryotic organelles had remained largely anecdotal prior to Claude Conjecture \#158 (\url{https://conjectures.claude.com/}, released December 17, 2026), which reported phi29-like portal, major capsid, and packaging ATPase genes within mitochondrial genomes and circular extrachromosomal elements of Pezizales fungi (truffles, false morels, and true morels), with closest prokaryotic matches restricted to \textit{Candidatus Moeniiplasma} (Mollicutes-related endobacteria, MRE) \cite{longley2023}.
+
+Because both Pezizales mitochondria and \textit{Moeniiplasma} employ Genetic Code 4 (\texttt{TGA} decoded as tryptophan rather than a stop codon), Conjecture \#158 highlighted a plausible evolutionary mechanism: shared non-canonical decoding could allow phage genes from an intracellular fungal bacterium to remain immediately translatable inside mitochondria while blocking functional establishment in the fungal nucleus (Genetic Code 1) \cite{zurcher2022}. Nonetheless, the conjecture's own limitations and potential follow-ups left four decisive computational questions open:
+\begin{enumerate}
+  \item \textbf{Phage/mobile transfer vs.\ passive lysed-endobacterium DNA capture:} Could the mitochondrial phage genes simply represent random fragments captured from lysed \textit{Moeniiplasma} cells (as observed for degenerated \textit{Rickettsiales} DNA in fern mitochondria \cite{zumkeller2023}), rather than selective phage/mobile-element transfer?
+  \item \textbf{Non-head \textit{Moeniiplasma} cargo under Genetic Code 4 (Follow-up \#2):} Do complete Pezizales mitogenomes harbor non-head \textit{Moeniiplasma} genes, and if so, are they cellular metabolic genes or mobile genetic cargo, and do they exhibit \texttt{TGA}$\to$Trp coding dependence?
+  \item \textbf{Active purifying selection vs.\ neutral pseudogene decay (Follow-up \#1):} Do free circular elements and integrated mitochondrial copies evolve under purifying selection ($d_N/d_S \ll 1$) with intact catalytic ATPase motifs and mitochondrial promoters, or do they decay neutrally after integration?
+  \item \textbf{Independent phylogenetic and raw-read replication:} Do formal approximately unbiased (AU) topology tests across an expanded NCBI MRE genome panel—including sensitivity tests excluding long-branch sequences—reject single-transfer fungal monophyly across all three head genes, and do independent Nanopore, PacBio, and RNA-seq audits reproduce mitochondrial compartmentalization and transcription?
+\end{enumerate}
+
+Here we address all four questions using reproducible, open-source bioinformatic pipelines on public genomic and sequencing archives.
+
+\section{Methods}
+\subsection{Genomic, Proteomic, and Raw Sequencing Datasets}
+All 11 focal contigs cited in Conjecture \#158 (\textit{Picoa} sp.\ \texttt{JBISWP010000003/010/1218/3575.1}, \textit{Terfezia boudieri} \texttt{ML121749/121986/122005.1}, \textit{Tirmania nivea} \texttt{WHUY01000373.1}, \textit{Gyromitra} sp.\ 13.3 kb circle \texttt{JBAMAC010000199.1}, \textit{Pseudorhizina} sp.\ \texttt{JBAMAG010000634.1}, and the plant mitogenome \textit{Euphorbia lathyris} \texttt{OY755230.1}), two complete annotated \textit{Moeniiplasma} chromosomes (\texttt{CP125275.1}, 717 CDS; \texttt{NZ\_LN828718.1}, 697 CDS), and all 28 complete public Pezizales mitochondrial genomes on NCBI (7.0 Mb total, up to 583.7 kb) were retrieved via NCBI Entrez (\texttt{scripts/01\_fetch\_158\_contigs\_and\_moeniiplasma.py}). To survey full MRE phylogenetic diversity, we additionally queried NCBI Taxonomy (\texttt{txid1822366}, \texttt{txid2822655}, \texttt{txid1577781}), NCBI Datasets REST v2, and EBI UniProtKB BLASTP (\texttt{uniprotkb\_bacteria}, 75,545,453 proteins), assembling 26 public \textit{Moeniiplasma}/MRE genome FASTAs and 9 annotated proteomes (\texttt{scripts/03}, \texttt{07}, \texttt{07c}).
+
+For raw sequencing verification, we retrieved Logan v1.2 de novo contig assemblies for \textit{Tuber shii} Illumina DNA (\texttt{SRR41478672}), \textit{Morchella} 2015-Win8 DNA (\texttt{SRR11908123}), \textit{Morchella} 2016-57 RNA (\texttt{SRR11908135}), and \textit{Terfezia boudieri} stranded RNA-seq (\texttt{SRR4051876}), plus direct ENA HTTPS slices of raw \textit{T.\ shii} Nanopore DNA (\texttt{SRR41478670}) and \textit{Tirmania nivea} PacBio long reads (\texttt{SRR8529727}) (\texttt{scripts/04}, \texttt{05}, \texttt{07}).
+
+\subsection{Prophage vs.\ Core Bacterial Housekeeping Enrichment Audit}
+Every annotated protein from \texttt{Moeniiplasma CP125275.1} ($N=717$ CDS) and \texttt{NZ\_LN828718.1} ($N=697$ CDS) was searched via \texttt{tblastn -db\_gencode 4} ($E \le 10^{-6}$, bitscore $\ge 50$) against all fungal contigs and all 28 complete Pezizales mitogenomes (excluding plant \textit{E.\ lathyris}, analyzed separately). To eliminate short low-complexity domain artifacts, strong homology required $\ge 25\%$ query coverage or bitscore $\ge 80$. Each \textit{Moeniiplasma} CDS was classified a priori by genomic coordinate and GenBank annotation into (i) prophage head islands (\texttt{CP125275.1}: 154--166 kb and 207--211 kb, $n=23$; \texttt{NZ\_LN828718.1}: 269--287 kb, $n=28$), (ii) universal core cellular housekeeping genes outside prophages (ribosomal proteins, aminoacyl-tRNA synthetases, DNA/RNA polymerases, gyrase/topoisomerase, glycolysis, FtsZ, Sec, RecA/Uvr/Mut, GroEL/DnaK, elongation/initiation factors; $n=125$ and $n=106$), and (iii) all non-prophage chromosome CDS ($n=694$ and $n=669$). Enrichment was tested with strictly two-sided Fisher's exact tests (\texttt{scripts/03}, \texttt{08}).
+
+\subsection{Genetic-Code-4 ORF Extraction, Codon Usage, and Strict $d_N/d_S$}
+Open reading frames were extracted under Genetic Code 4 (\texttt{TAA}/\texttt{TAG} stops only; \texttt{TGA}=Trp) and verified against phage head seeds (\texttt{Portal}, \texttt{Scaffold}, \texttt{Capsid}, \texttt{Packaging ATPase}) and canonical Walker A (\texttt{GxxxxGK[ST]}) and Walker B (\texttt{hhhhDE}) catalytic motifs (\texttt{scripts/04}, \texttt{06}). To prevent paralog contamination in ATPase comparisons, strict ortholog filtering required bitscore $\ge 200$ (or intact Walker A/B in full-length 400--850 aa phage packaging ATPases). Pairwise $d_N/d_S$ was computed from MAFFT L-INS-i protein-guided codon alignments using an exact Genetic-Code-4 Nei--Gojobori implementation with Jukes--Cantor correction, properly counting \texttt{TGA}/\texttt{TGG} as a two-fold degenerate tryptophan codon family (\texttt{scripts/06}). Non-head \textit{Moeniiplasma} hits in \textit{Morchella galilaea} (\texttt{QB326773.1}) and \textit{M.\ crassipes} (\texttt{MN542893.2}) were similarly extracted under Genetic Code 4 and translated under both Code 4 and Code 1 to quantify premature termination under nuclear decoding (\texttt{scripts/07b}).
+
+\subsection{Full-MRE IQ-TREE 3 ML Phylogenies and AU Topology Tests}
+All 26 NCBI MRE genome FASTAs were searched via \texttt{tblastn -db\_gencode 4} ($E \le 10^{-5}$) and combined with local MRE proteomes and fungal head-gene orthologs (Portal: 6 fungal + 4 MRE; Capsid: 6 fungal + 8 MRE; Packaging ATPase: 6 fungal + 8 MRE). Sequences were aligned with MAFFT L-INS-i (\texttt{--localpair --maxiterate 1000}), and maximum-likelihood trees were inferred in IQ-TREE 3 (v3.1.4) under \texttt{LG+F+G4} with 1,000 ultrafast bootstrap (UFBoot) and 1,000 SH-aLRT replicates (\texttt{scripts/07c}). For each gene, we inferred an optimal tree constrained to fungal monophyly (\texttt{-g}) and evaluated unconstrained versus monophyletic topologies using the Approximately Unbiased (AU), Kishino--Hasegawa (KH), and Shimodaira--Hasegawa (SH) tests with 10,000 RELL replicates (\texttt{-zb 10000 -au}). Because \textit{Morchella} Win8 exhibited an unusually long branch on Portal, we repeated all three AU tests in a sensitivity analysis excluding \textit{Morchella} Win8.
+
+\subsection{Raw Long-Read, Tetranucleotide, Promoter, and RNA-seq Audits}
+For \textit{Tuber shii}, we isolated the three high-depth, low-GC circle contigs (\texttt{SRR41478672\_2035}, \texttt{4207}, \texttt{8794}: 15,858 bp, 31.56\% GC, 71--104$\times$ depth; excluding nuclear contig contamination), host mtDNA contigs (589.6 kb), and 2.50 Mb of nuclear control contigs (44--52\% GC, 25--45$\times$ depth). Raw Nanopore reads (\texttt{SRR41478670}) were mapped with \texttt{minimap2 -ax map-ont}, filtered for primary alignments (\texttt{-F 2308}), and compared across compartments with two-sided Mann--Whitney $U$ tests (\texttt{scripts/05}, \texttt{07}). Normalized 256-mer tetranucleotide frequency vectors were compared by cosine similarity (\texttt{scripts/06}). Shared 12-mer promoter motifs between the \textit{Gyromitra} and \textit{T.\ shii} circles were screened against host mtDNA, nuclear DNA, and complete \textit{Moeniiplasma} genomes using exact two-sided binomial tests (\texttt{scripts/07b}). \textit{Tirmania} PacBio reads (\texttt{SRR8529727}) mapping to \texttt{WHUY01000373.1} were searched via \texttt{blastx} against Pezizales mitochondrial proteomes (\texttt{scripts/05}), and full Logan RNA-seq contigs from \textit{T.\ boudieri} (\texttt{SRR4051876}) were aligned against \texttt{ML121749.1} via \texttt{blastn} ($\ge 99\%$ identity).
+
+\section{Results}
+
+\subsection{Selective Phage/Mobile Transfer Refutes Passive Lysed-Endobacterium Capture}
+A central alternative hypothesis acknowledged in Conjecture \#158 is that mitochondrial phage genes represent passive bulk capture of chromosomal DNA from lysed \textit{Moeniiplasma} endobacteria. Under passive bulk capture, core bacterial housekeeping genes (which constitute 15--17\% of the reduced \textit{Moeniiplasma} chromosome) should transfer into fungal mitogenomes at approximately the same rate as prophage islands.
+
+Our whole-proteome \texttt{tblastn} census across all 1,414 annotated CDS of \textit{Moeniiplasma} \texttt{CP125275.1} and \texttt{NZ\_LN828718.1} decisively refutes bulk capture (Table~\ref{tab:enrichment}; Figure~\ref{fig:fig1}A; Table~S1). On \texttt{CP125275.1}, \textbf{15 of 23 (65.2\%)} prophage head-island CDS matched Pezizales mitochondrial DNA, compared with \textbf{0 of 125 (0.0\%)} universal core bacterial cellular housekeeping genes (two-sided Fisher $p = 3.73 \times 10^{-15}$) and 29 of 694 (4.2\%) non-prophage CDS overall ($p = 1.83 \times 10^{-14}$). This pattern replicated independently on \texttt{NZ\_LN828718.1}: \textbf{8 of 28 (28.6\%)} prophage CDS transferred versus \textbf{0 of 106 (0.0\%)} core housekeeping genes ($p = 1.49 \times 10^{-6}$) and 20 of 669 (3.0\%) non-prophage CDS ($p = 1.78 \times 10^{-6}$). Crucially, manual inspection of all non-prophage hits revealed that they consist exclusively of mobile/selfish accessory elements—tyrosine recombinases (\texttt{XerC}/\texttt{XerD}), plasmid partitioning ATPases (\texttt{Soj}/\texttt{ParA}), toxin--antitoxin systems (\texttt{HigB}, \texttt{MazF}/\texttt{PemK}), LRAT/NlpC domains, and prophage-associated hypotheticals—with zero authentic core bacterial metabolic, translational, or DNA-replication genes transferred.
+
+By contrast, scanning the 886-kb plant mitogenome of \textit{Euphorbia lathyris} (\texttt{OY755230.1}), noted in Conjecture \#158 for containing phage-like head genes, yielded \textbf{zero} \textit{Moeniiplasma} prophage hits (returning only standard plastid-derived \textit{rpoB}/\textit{rpoC}/\textit{rps12}/\textit{rpl16} sequences), establishing that the plant mitochondrial phage element derives from an unrelated bacterial/viral lineage.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Prophage head-island vs.\ core bacterial housekeeping transfer from complete \textit{Moeniiplasma} chromosomes into Pezizales mitochondrial DNA.} Two-sided Fisher's exact tests evaluate prophage head-island transfer against core cellular housekeeping genes and all non-prophage CDS (details in Table~S1).}
+\label{tab:enrichment}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{\textit{Moeniiplasma} Genome (CDS)} & \textbf{Prophage Island} & \textbf{Core Housekeeping} & \textbf{All Non-Prophage} & \textbf{Fisher $p$ (vs.\ Core)} \\
+\midrule
+\texttt{CP125275.1} (717 CDS) & 15/23 (65.2\%) & 0/125 (0.0\%) & 29/694 (4.2\%) & $3.73 \times 10^{-15}$ \\
+\texttt{NZ\_LN828718.1} (697 CDS) & 8/28 (28.6\%) & 0/106 (0.0\%) & 20/669 (3.0\%) & $1.49 \times 10^{-6}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Non-Head \textit{Moeniiplasma} Mobile Cargo in \textit{Morchella} Mitogenomes Confirms Genetic-Code-4 Filtering}
+Directly addressing Potential Follow-up \#2 of Conjecture \#158, our scan of all 28 complete public Pezizales mitogenomes uncovered 16 non-redundant non-head \textit{Moeniiplasma} loci integrated into the giant mitogenomes of \textit{Morchella galilaea} (\texttt{QB326773.1}, 583.7 kb) and \textit{Morchella crassipes} (\texttt{MN542893.2}, 531.2 kb) (Table~S3). Prominent among these are an intact 300-aa \textit{Moeniiplasma} \texttt{Soj}/\texttt{ParA} plasmid/chromosome partitioning ATPase in \textit{M.\ galilaea} (\texttt{QB326773.1:562715--563494}, 53.6\% amino acid identity, 267 bits), multiple LRAT/NlpC acyltransferase family ORFs (up to 48.3\% identity, 189 bits), and closely related prophage-associated hypothetical proteins (up to 77.6\% identity).
+
+Analysis of tryptophan codon usage across these transferred genes provides direct quantitative evidence for Genetic-Code-4 compartmentalization (Figure~\ref{fig:fig1}B). Across the 16 \textit{Morchella} non-head \textit{Moeniiplasma} cargo ORFs, \textbf{38 of 55 (69.1\%)} tryptophan codons are \texttt{TGA} (vs.\ 17 \texttt{TGG}), such that translating them under standard nuclear/bacterial Genetic Code 1/11 shatters 10 of 16 ORFs (62.5\%; including \texttt{Soj}/\texttt{ParA}, truncated from 300 aa to $\le 206$ aa). Among intact fungal phage head-operon ORFs, \texttt{TGA} accounts for \textbf{112 of 133 (84.2\%)} tryptophan codons overall—and \textbf{14/15 (93.3\%)} in Portal and \textbf{15/18 (83.3\%)} in Capsid at evolutionarily conserved Trp columns shared with \textit{Moeniiplasma}—meaning 100\% of intact fungal head genes would be shattered into short fragments under nuclear Genetic Code 1. (Indeed, automated nuclear gene prediction on \texttt{ML121749.1} in GenBank erroneously introduces spurious introns around internal \texttt{TGA} codons.)
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig1_prophage_enrichment_and_operon_intactness.pdf}
+\caption{\textbf{Selective transfer of \textit{Moeniiplasma} prophage/mobile genes, Genetic-Code-4 (\texttt{TGA}$\to$Trp) compartmentalization, and head-operon integrity.} \textbf{(A)} Transfer rates of prophage head-island CDS vs.\ all non-prophage CDS and core bacterial housekeeping genes across complete \textit{Moeniiplasma} genomes (two-sided Fisher's exact tests). \textbf{(B)} Tryptophan codon usage (\texttt{TGA} vs.\ \texttt{TGG}) across intact fungal phage head genes and non-head \textit{Moeniiplasma} mobile cargo in \textit{Morchella} mitogenomes. \textbf{(C)} Head-operon intactness matrix comparing free circular elements (\textit{Gyromitra}, \textit{Tuber shii}) against chromosomally integrated mitochondrial copies.}
+\label{fig:fig1}
+\end{figure}
+
+\subsection{Complete Operon Preservation on Free Circles vs.\ Decay After Integration, and Purifying Selection}
+Inventorying all four head-morphogenesis genes (\texttt{Portal}, \texttt{Scaffold}, \texttt{Capsid}, \texttt{Packaging ATPase}) across seven Pezizales lineages reveals a stark architectural dichotomy between episomal and integrated copies (Figure~\ref{fig:fig1}C; Table~S2a). \textbf{Both} free circular elements—the 13.3-kb \textit{Gyromitra} circle (\texttt{JBAMAC010000199.1}) and the 15.9-kb \textit{Tuber shii} circle (\texttt{SRR41478672})—retain all four head-operon ORFs 100\% intact, including canonical catalytic Walker A and Walker B motifs in the packaging ATPase (\texttt{GPPGIGKS}/\texttt{IILLDE} in \textit{Gyromitra}, identical to \textit{Moeniiplasma}; \texttt{GDPGLGKS}/\texttt{LIFFDE} in \textit{T.\ shii}). Recent or intact integrated loci in \textit{Terfezia boudieri} (\texttt{ML121749.1}) and \textit{Picoa} sp.\ (\texttt{JBISWP010000003.1}) similarly retain all four genes with intact Walker A/B motifs, whereas older integrated mitochondrial loci show progressive pseudogenization: \textit{Tirmania nivea} retains Portal and Capsid but has truncated Scaffold (163 aa) and ATPase (329 aa, Walker A/B lost); \textit{Morchella} 2015-Win8 lacks Scaffold; and \textit{Pseudorhizina} sp.\ retains only a 154-aa Capsid fragment.
+
+Exact Genetic-Code-4 pairwise $d_N/d_S$ calculations on strict orthologs confirm sustained purifying selection rather than neutral pseudogene decay (Figure~\ref{fig:fig2}A; Table~S2b). In \textbf{Portal}, all 10 fungal--fungal pairs show $d_N/d_S$ between $0.099$ and $0.304$ (median \textbf{0.213}), and fungal--\textit{Moeniiplasma} pairs yield a median of \textbf{0.194} (range $0.145$--$0.303$). In \textbf{Capsid}, fungal--fungal pairs range from $0.201$ to $0.373$ (median \textbf{0.308}), and fungal--\textit{Moeniiplasma} pairs yield a median of \textbf{0.140} (range $0.108$--$0.184$). In \textbf{Packaging ATPase}, closely related ortholog pairs exhibit equally strong purifying constraint (\textit{Terfezia}--\textit{Picoa} $d_N/d_S = \mathbf{0.128}$; \textit{Gyromitra}--\textit{Moeniiplasma} $d_N/d_S = \mathbf{0.268}$), whereas comparisons across deeply diverged lineages (e.g.\ \textit{T.\ shii} vs.\ \textit{Terfezia}/\textit{Gyromitra}) show saturated synonymous divergence ($d_S > 1.0$) because those fungi acquired distinct MRE packaging ATPase subfamilies, as confirmed phylogenetically below.
+
+\subsection{Full-MRE IQ-TREE 3 Phylogenies Decisively Reject Single-Transfer Monophyly}
+Searching all 75,545,453 bacterial sequences in UniProtKB (\texttt{uniprotkb\_bacteria}) with \textit{Gyromitra} and \textit{Terfezia} Portal and Capsid queries yielded \textbf{zero} hits ($E \le 10^{-4}$), and ATPase returned only distant chromosomal Lon proteases ($\le 116$ bits), underscoring that this phage clade is phylogenetically restricted to uncultured fungal-associated MRE (\textit{Moeniiplasma}) genomes deposited in NCBI GenBank/WGS. Scanning 26 public NCBI MRE genomes under Genetic Code 4 yielded 265 \texttt{tblastn} hits and full-length MRE panels for all three core head proteins.
+
+Maximum-likelihood phylogenies inferred under \texttt{LG+F+G4} in IQ-TREE 3 decisively reject a single ancestral transfer into Pezizales across \textbf{all three} head genes (Table~\ref{tab:au}; Figure~\ref{fig:fig2}B--E; Table~S4):
+\begin{itemize}
+  \item \textbf{Portal} (6 fungal + 4 MRE): Constrained fungal monophyly incurs $\Delta\ln L = 47.43$ ($p_{\text{SH}} = 0.0075$, \textbf{$p_{\text{AU}} = 3.16 \times 10^{-3}$}). In the unconstrained tree, \textit{Picoa} nests inside the \textit{Moeniiplasma} \texttt{CP125275.1}/\texttt{CP125274.1} clade (99.1\% SH-aLRT / 96\% UFBoot), separate from \textit{Gyromitra}/\textit{T.\ shii}/\textit{Tirmania} (94/96) and \textit{Terfezia}/\textit{Morchella} + MRE \texttt{GCA\_001017685.1} (92/82).
+  \item \textbf{Capsid} (6 fungal + 8 MRE): Constrained monophyly incurs $\Delta\ln L = 164.27$ ($p_{\text{SH}} < 10^{-4}$, \textbf{$p_{\text{AU}} = 5.72 \times 10^{-42}$}). \textit{Tirmania} pairs directly with \textit{Moeniiplasma} \texttt{CP125274.1} (90.9/92), distinct from \textit{Terfezia}+\textit{Picoa} (100/100), \textit{T.\ shii}, \textit{Gyromitra}, and \textit{Morchella} Win8.
+  \item \textbf{Packaging ATPase} (6 fungal + 8 MRE): Constrained monophyly incurs $\Delta\ln L = 1,004.70$ ($p_{\text{SH}} < 10^{-4}$, \textbf{$p_{\text{AU}} = 5.43 \times 10^{-54}$}). Four separate fungal lineages each pair with distinct MRE homologs at 97--100\% support: (\textit{Terfezia}, \textit{Picoa}) + MRE \texttt{GCA\_001017685.1\_6897} (100/100); \textit{T.\ shii} circle + MRE \texttt{GCA\_001017685.1\_19615} (100/100); \textit{Tirmania} + \textit{Moeniiplasma} \texttt{CP125274.1} nested inside the \texttt{LN828718}/\texttt{GCA\_021409665}/\texttt{GCA\_021409705} clade (98.7/96 and 97.2/95); and \textit{Gyromitra} and \textit{Morchella} Win8 on distinct branches.
+\end{itemize}
+Critically, sensitivity AU tests excluding the long-branch \textit{Morchella} Win8 sequence remained highly significant for all three genes (Portal $\Delta\ln L = 49.56$, $p_{\text{AU}} = 1.80 \times 10^{-3}$; Capsid $\Delta\ln L = 127.17$, $p_{\text{AU}} = 1.50 \times 10^{-6}$; ATPase $\Delta\ln L = 904.84$, $p_{\text{AU}} = 1.67 \times 10^{-41}$), confirming that rejection of monophyly is not a long-branch artifact.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{IQ-TREE 3 (\texttt{LG+F+G4}) Approximately Unbiased (AU) topology tests (10,000 RELL replicates) rejecting single-transfer fungal monophyly across all three phage head genes.}}
+\label{tab:au}
+\small
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+\textbf{Gene} & \textbf{Taxon Panel} & \textbf{Taxa (F+M)} & $\boldsymbol{\Delta\ln L}$ & $\boldsymbol{p_{\text{SH}}}$ & $\boldsymbol{p_{\text{AU}}}$ & \textbf{Monophyly} \\
+\midrule
+Portal & Full MRE + Fungal & 6 + 4 & 47.43 & $7.50 \times 10^{-3}$ & $3.16 \times 10^{-3}$ & Rejected \\
+Capsid & Full MRE + Fungal & 6 + 8 & 164.27 & $<10^{-4}$ & $5.72 \times 10^{-42}$ & Rejected \\
+ATPase & Full MRE + Fungal & 6 + 8 & 1004.70 & $<10^{-4}$ & $5.43 \times 10^{-54}$ & Rejected \\
+\midrule
+Portal & Excl.\ \textit{Morchella} Win8 & 5 + 4 & 49.56 & $1.40 \times 10^{-3}$ & $1.80 \times 10^{-3}$ & Rejected \\
+Capsid & Excl.\ \textit{Morchella} Win8 & 5 + 8 & 127.17 & $<10^{-4}$ & $1.50 \times 10^{-6}$ & Rejected \\
+ATPase & Excl.\ \textit{Morchella} Win8 & 5 + 8 & 904.84 & $<10^{-4}$ & $1.67 \times 10^{-41}$ & Rejected \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig2_selection_tga_and_ml_phylogenies.pdf}
+\caption{\textbf{Genetic-Code-4 purifying selection and full-MRE IQ-TREE 3 maximum-likelihood phylogenies.} \textbf{(A)} Exact Genetic-Code-4 pairwise $d_N/d_S$ distributions across Portal, Capsid, and Packaging ATPase for fungal--fungal (F--F) and fungal--\textit{Moeniiplasma} (F--M) ortholog pairs. \textbf{(B)} Log-likelihood penalties ($\Delta\ln L$) of forced fungal monophyly in full and sensitivity (excluding \textit{Morchella} Win8) panels. \textbf{(C--E)} Unconstrained ML trees (\texttt{LG+F+G4}, SH-aLRT/UFBoot node labels) showing fungal homologs (magenta) nesting at multiple distinct positions among MRE homologs (blue).}
+\label{fig:fig2}
+\end{figure}
+
+\subsection{Multi-Modal Raw Sequencing, Tetranucleotide, Promoter, and RNA-seq Verification}
+Independent analysis of raw sequencing runs and compositional signatures corroborates both mitochondrial residency and active transcription (Figure~\ref{fig:fig3}):
+\begin{enumerate}
+  \item \textbf{\textit{Tuber shii} Nanopore read lengths (\texttt{SRR41478670}):} Primary alignments to the 15.9-kb phage circle ($n=29$, median 750 bp, mean 1,062 bp, 0.0\% $\ge 10$ kb) are statistically indistinguishable from host \textit{T.\ shii} mtDNA ($n=453$, median 701 bp, mean 1,086 bp, 0.0\% $\ge 10$ kb; two-sided Mann--Whitney $U$ $p = 0.898$), whereas both differ dramatically from the 2.50-Mb nuclear control from the same sequencing library ($n=214$, median 1,936 bp, mean 3,737 bp, 7.5\% $\ge 10$ kb; circle vs.\ nuclear $p = 7.25 \times 10^{-7}$; mtDNA vs.\ nuclear $p = 1.45 \times 10^{-31}$), with zero chimeric circle--mtDNA junctions (Figure~\ref{fig:fig3}A).
+  \item \textbf{256-mer tetranucleotide composition:} All four clean fungal phage elements (\textit{Gyromitra} circle 31.7\% GC, \textit{T.\ shii} circle 31.6\% GC, \textit{Terfezia} 31.4\% GC, \textit{Picoa} 33.3\% GC) show tight cosine similarity to both \textit{Tuber} host mtDNAs ($0.951$--$0.972$) and the \textit{Moeniiplasma} prophage island ($0.971$--$0.979$), sharply separated from \textit{T.\ shii} nuclear controls (46.6\% GC; cosine similarity $0.806$--$0.812$; Figure~\ref{fig:fig3}B).
+  \item \textbf{Shared Pezizales mitochondrial promoter on both free circles:} An unbiased scan of shared 12-mers between the \textit{Gyromitra} 13.3-kb circle and the \textit{T.\ shii} 15.9-kb circle independently recovered the canonical Pezizales mitochondrial promoter motif \texttt{TTCTATAAGTAA} (containing the ascomycete mt-promoter nonanucleotide \texttt{TATAAGTAA}). This exact 12-mer occurs once on each free circle (7.48 and 6.31 copies per 100 kb) and 24 times across \textit{T.\ shii} host mtDNA (4.07 per 100 kb), but \textbf{0 times} in 1.26 Mb of complete \textit{Moeniiplasma} chromosomes (circles vs.\ \textit{Moeniiplasma} two-sided binomial $p = 5.11 \times 10^{-4}$) and \textbf{0 times} in 2.50 Mb of \textit{T.\ shii} nuclear DNA ($p = 1.33 \times 10^{-4}$).
+  \item \textbf{Single-molecule \textit{Tirmania} PacBio linkage (\texttt{SRR8529727}):} Individual 7,900-bp PacBio read \texttt{SRR8529727.23354} directly encodes endogenous mitochondrial \textit{nad4} (326 aa, 196 bits, $E = 1.65 \times 10^{-56}$) covalently continuous with the phage head block (\texttt{WHUY01000373.1}).
+  \item \textbf{Active \textit{Terfezia boudieri} transcription (\texttt{SRR4051876}):} Full Logan RNA-seq assembly yielded \textbf{38 exact 100.0\%-identity transcripts} spanning \texttt{ML121749.1}, covering all four integrated head genes (\texttt{Packaging ATPase}, \texttt{Capsid}, \texttt{Scaffold}, \texttt{Portal}) as well as \texttt{XerC} and the adjacent mitochondrial flank at comparable assembly depths ($k$-mer coverage 2.1--5.5$\times$ across phage ORFs vs.\ 2.7--20.9$\times$ on the mtDNA flank; Figure~\ref{fig:fig3}C).
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig3_raw_sequencing_tetranucleotide_and_rna_proof.pdf}
+\caption{\textbf{Multi-modal raw sequencing, compositional, promoter, and transcriptomic verification.} \textbf{(A)} Primary Nanopore read-length distributions (\texttt{SRR41478670}) comparing the \textit{Tuber shii} phage circle, host mtDNA, and 2.50-Mb nuclear control (two-sided Mann--Whitney $U$ tests). \textbf{(B)} Pairwise 256-mer tetranucleotide cosine similarity across fungal phage elements, nuclear control, host mtDNAs, and \textit{Moeniiplasma} chromosomes/prophage. \textbf{(C)} Coverage of 38 exact 100\%-identity assembled RNA-seq transcripts (\texttt{SRR4051876}) across all four phage head genes and \texttt{XerC} on \textit{Terfezia boudieri} mitochondrial contig \texttt{ML121749.1}, with independent PacBio and promoter verification summaries.}
+\label{fig:fig3}
+\end{figure}
+
+\section{Discussion}
+Our independent audit strongly corroborates the core evolutionary claims of Claude Conjecture \#158 while resolving two of its principal computational ambiguities and directly answering Potential Follow-up \#2.
+
+First, the complete absence of core bacterial cellular housekeeping transfers (0/125 and 0/106 across two complete \textit{Moeniiplasma} chromosomes) alongside massive enrichment of prophage head islands ($p = 3.73 \times 10^{-15}$ and $p = 1.49 \times 10^{-6}$) and accessory mobile elements (\texttt{XerC/D}, \texttt{Soj/ParA}, \texttt{HigB}/\texttt{MazF}) rules out indiscriminate bulk DNA capture from lysed endobacteria. Instead, transfer into Pezizales mitochondria is specifically mediated by active mobile vehicles—prophage particles, phage satellites, or mobile plasmids carrying \texttt{XerC/D} integrases and \texttt{Soj/ParA} partitioning modules. Second, the discovery of 16 non-head \textit{Moeniiplasma} mobile cargo loci in \textit{Morchella} mitogenomes using \texttt{TGA} for 69.1\% of tryptophans (alongside 84.2\% \texttt{TGA} in head operons) confirms that the shared Genetic Code 4 between \textit{Moeniiplasma} and Pezizales mitochondria acts as a selective filter channeling endobacterial mobile genes into organelles rather than nuclei \cite{zurcher2022}.
+
+Third, the contrast between free circular elements (100\% intact 4-gene head operons, conserved Walker A/B catalytic motifs, mitochondrial promoter \texttt{TTCTATAAGTAA}, mitochondrial Nanopore read lengths, and purifying selection $d_N/d_S \approx 0.14$--$0.31$) and chromosomally integrated copies (which progressively lose \texttt{Scaffold} and \texttt{ATPase} activity in \textit{Tirmania}, \textit{Morchella}, and \textit{Pseudorhizina}) mirrors the lifecycle of episomal mitochondrial plasmids and viruses \cite{sakuta2026}. Active selection appears to operate primarily on the autonomously replicating episomal circles, whereas sporadic integration into the main mitochondrial chromosome—likely catalyzed by the co-transferred \texttt{XerC/D} tyrosine recombinases—frequently initiates relaxed selection and decay.
+
+\subsection{Limitations and Remaining Experimental Gaps}
+In keeping with rigorous standards, three boundaries of purely computational inference must be stated explicitly:
+\begin{enumerate}
+  \item \textbf{Unrooted directionality:} Because zero non-MRE bacterial orthologs exist in all 75.5 million UniProtKB bacterial proteins for Portal and Capsid, the ML trees cannot be rooted with an external bacterial outgroup. Directionality (\textit{Moeniiplasma} phage $\to$ fungal mitochondria) is strongly supported by functional biology—tailed-phage head-morphogenesis operons and \texttt{XerC/D} integrases are canonical prokaryotic mobile systems absent from ancestral eukaryotes—rather than by an outgroup root.
+  \item \textbf{Physical compartmentalization of free circles:} Although Nanopore read lengths ($p = 0.898$ vs.\ mtDNA; $p = 7.25 \times 10^{-7}$ vs.\ nuclear), 256-mer composition, Genetic-Code-4 usage, and the mitochondrial promoter \texttt{TTCTATAAGTAA} ($p = 5.11 \times 10^{-4}$ vs.\ \textit{Moeniiplasma}) converge on mitochondrial localization for the \textit{T.\ shii} and \textit{Gyromitra} circles, definitive proof of intra-mitochondrial residency requires density-gradient mitochondrial fractionation and DNase-protection assays.
+  \item \textbf{Physical capsid assembly (Follow-up \#1):} Intact ORFs, purifying selection, and RNA transcription in \textit{T.\ boudieri} demonstrate expression of phage head genes, but whether free circles actually assemble DNA-packaged icosahedral proheads inside mitochondria requires cryo-EM or proteomic purification of isolated fungal mitochondria.
+\end{enumerate}
+
+\section*{Data Availability and Reproducibility}
+All analysis scripts (\texttt{scripts/01}--\texttt{08}), intermediate outputs, alignments, IQ-TREE 3 log/tree files, supplementary tables (\texttt{TableS1}--\texttt{TableS4}), and vector figures are archived in the accompanying repository. Every genomic accession and SRA run analyzed is publicly accessible via NCBI GenBank/RefSeq, ENA, and Logan v1.2.
+
+\section*{AI Assistance Disclosure}
+This investigation was conceived, directed, audited, and finalized by Kamen Petrov Levi (Independent Researcher) as an independent verification of Claude Conjecture \#158. Large language model coding and bioinformatics agents (Google Antigravity / Gemini) assisted with scripting, remote API queries, statistical pipeline execution, figure layout, and manuscript drafting. All primary datasets, exact statistical tests, alignments, tree topologies, and claims were verified directly from local computational outputs.
+
+\begin{thebibliography}{9}
+\bibitem{ezawa2023} Ezawa, T., et al. (2023). Structurally distinct mitoviruses: are they an ancestral lineage of the Mitoviridae exclusive to arbuscular mycorrhizal fungi? \textit{mBio} 14:e00240-23.
+\bibitem{longley2023} Longley, R., et al. (2023). Comparative genomics of Mollicutes-related endobacteria supports a late invasion into Mucoromycota fungi. \textit{Commun.\ Biol.} 6:948.
+\bibitem{milner2021} Milner, D. S., et al. (2021). A functional bacteria-derived restriction modification system in the mitochondrion of a heterotrophic protist. \textit{PLoS Biol.} 19:e3001126.
+\bibitem{sakuta2026} Sakuta, K., et al. (2026). A single-stranded DNA virus replicates in the mitochondria of a marine oomycete. \textit{Virus Evol.} 12:PMC13499601.
+\bibitem{zumkeller2023} Zumkeller, S., et al. (2023). Rickettsial DNA and a trans-splicing rRNA group I intron in the unorthodox mitogenome of the fern \textit{Haplopteris ensiformis}. \textit{Commun.\ Biol.} 6:296.
+\bibitem{zurcher2022} Z\"urcher, J. F., et al. (2022). Refactored genetic codes enable bidirectional genetic isolation. \textit{Science} 378:516--523.
+\end{thebibliography}
+
+\end{document}

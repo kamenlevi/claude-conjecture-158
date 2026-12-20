@@ -1,0 +1,6 @@
+element	len_bp	gc_pct	Host_mt_Tuber_calosporum	Host_mt_Tuber_panzhihuan	Host_mt_Morchella_import	Moen_CP125275_chrom	Moen_CP125275_prophage	Moen_LN828718_chrom
+Gyromitra_13kb_circle	13367	31.7	0.9696	0.9701	0.9237	0.9594	0.9707	0.948
+Tuber_shii_16kb_circle	15858	31.56	0.9508	0.9514	0.909	0.9581	0.9735	0.9433
+Terfezia_phage_20kb	20850	31.45	0.9644	0.9649	0.9185	0.9642	0.9768	0.9522
+Picoa_phage_30kb	30737	33.31	0.9711	0.9717	0.9415	0.9651	0.9789	0.959
+Tuber_shii_nuclear_ctrl	23681	46.61	0.806	0.812	0.9081	0.7864	0.8278	0.8343

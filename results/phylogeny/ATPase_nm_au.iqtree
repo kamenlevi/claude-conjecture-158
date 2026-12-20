@@ -1,0 +1,156 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Input file name: /Users/kamen/.gemini/antigravity/scratch/conjecture-158/results/phylogeny/ATPase_nomorch.aln.faa
+Type of analysis: tree reconstruction
+Random seed number: 909159
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 13 sequences with 987 amino-acid sites
+Number of constant sites: 282 (= 28.5714% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 282 (= 28.5714% of all sites)
+Number of parsimony informative sites: 522
+Number of distinct site patterns: 821
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0513
+  pi(R) = 0.0478
+  pi(N) = 0.0540
+  pi(D) = 0.0596
+  pi(C) = 0.0092
+  pi(Q) = 0.0370
+  pi(E) = 0.0881
+  pi(G) = 0.0531
+  pi(H) = 0.0100
+  pi(I) = 0.0743
+  pi(L) = 0.0852
+  pi(K) = 0.1036
+  pi(M) = 0.0124
+  pi(F) = 0.0470
+  pi(P) = 0.0357
+  pi(S) = 0.0498
+  pi(T) = 0.0684
+  pi(W) = 0.0183
+  pi(Y) = 0.0481
+  pi(V) = 0.0472
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 2.4044
+
+ Category  Relative_rate  Proportion
+  1         0.3372         0.2500
+  2         0.6921         0.2500
+  3         1.0775         0.2500
+  4         1.8932         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -13226.0941 (s.e. 264.3911)
+Unconstrained log-likelihood (without tree): -6434.0298
+Number of free parameters (#branches + #model parameters): 43
+Akaike information criterion (AIC) score: 26538.1883
+Corrected Akaike information criterion (AICc) score: 26542.2010
+Bayesian information criterion (BIC) score: 26748.6591
+
+Total tree length (sum of branch lengths): 7.5971
+Sum of internal branch lengths: 3.7040 (48.7560% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'FUNGAL_Gyromitra_circle' is drawn at root
+
++---------FUNGAL_Gyromitra_circle
+|
+|                                               +--FUNGAL_Terfezia_boudieri
+|                                        +------|
+|                                        |      +--FUNGAL_Picoa_sp
+|                           +------------|
+|                           |            +------MRE_GCA_001017685_1_6897
+|           +---------------|
+|           |               |                   +---------FUNGAL_Tuber_shii_circle
+|           |               +-------------------|
+|           |                                   +------MRE_GCA_001017685_1_19615
++-----------|
+|           +--------------------------------MRE_GCA_001017685_1_33978
+|
+|       +---------FUNGAL_Tirmania_nivea
+|   +---|
+|   |   +--MRE_NUCC_CP125274_1_327444
++---|
+    |   +--MRE_GCA_021409665_1_8891
+    +---|
+        |  +--MRE_NUCC_LN828718_1_275332
+        +--|
+           |  +--MRE_GCA_021409665_1_70088
+           +--|
+              +--MRE_GCA_021409705_1_10776
+
+Tree in newick format:
+
+(FUNGAL_Gyromitra_circle:0.4411006054,((((FUNGAL_Terfezia_boudieri:0.0687895272,FUNGAL_Picoa_sp:0.0493454403):0.3006255059,MRE_GCA_001017685_1_6897:0.3282507638):0.5832278211,(FUNGAL_Tuber_shii_circle:0.4499079977,MRE_GCA_001017685_1_19615:0.3172423317):0.8799577888):0.6835194600,MRE_GCA_001017685_1_33978:1.4079030465):0.5432654298,((FUNGAL_Tirmania_nivea:0.4345692578,MRE_NUCC_CP125274_1_327444:0.1498927636):0.1749604140,(MRE_GCA_021409665_1_8891:0.1006238145,(MRE_NUCC_LN828718_1_275332:0.1226524911,(MRE_GCA_021409665_1_70088:0.0030691897,MRE_GCA_021409705_1_10776:0.0197105640):0.0998452698):0.0374600088):0.2043862999):0.1967875008);
+
+
+USER TREES
+----------
+
+See /Users/kamen/.gemini/antigravity/scratch/conjecture-158/results/phylogeny/ATPase_nm_au.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -13226.09406       0       1 +      1 +      1 +         1 +        1 + 
+  2 -14130.93336  904.84       0 -      0 -      0 - 2.92e-313 - 1.67e-41 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/kamen/.gemini/antigravity/scratch/conjecture-158/results/phylogeny/ATPase_nm_au.treefile -m "LG+F+G4{2.40441}" --length 987
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-158/results/phylogeny/ATPase_nomorch.aln.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-158/results/phylogeny/ATPase_nomorch.aln.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 20 16:32:08 2026
+Total CPU time used: 1.02 seconds (0h:0m:1s)
+Total wall-clock time used: 1.98 seconds (0h:0m:1s)
+

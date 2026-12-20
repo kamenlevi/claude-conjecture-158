@@ -1,0 +1,29 @@
+species	kind	role	status	len_aa	n_tga	n_tgg	tga_frac	gc_pct	gc3_pct	bitscore	walker_a	contig	oid
+Gyromitra_circle	Free_Circle	Portal	INTACT	306	4	0	1.0	33.9	26.8	604.0	False	JBAMAC010000199.1	Gyromitra_circle__4
+Gyromitra_circle	Free_Circle	Scaffold	INTACT	287	3	0	1.0	34.5	22.0	517.0	False	JBAMAC010000199.1	Gyromitra_circle__5
+Gyromitra_circle	Free_Circle	Capsid	INTACT	375	5	0	1.0	32.8	26.1	729.0	False	JBAMAC010000199.1	Gyromitra_circle__6
+Gyromitra_circle	Free_Circle	ATPase	INTACT	727	15	0	1.0	33.6	24.8	1445.0	True	JBAMAC010000199.1	Gyromitra_circle__2
+Terfezia_boudieri	Integrated_mtDNA	Portal	INTACT	308	4	1	0.8	34.4	28.2	613.0	False	ML121749.1	Terfezia_boudieri__31
+Terfezia_boudieri	Integrated_mtDNA	Scaffold	INTACT	364	3	0	1.0	30.4	20.6	592.0	False	ML121749.1	Terfezia_boudieri__26
+Terfezia_boudieri	Integrated_mtDNA	Capsid	INTACT	334	5	1	0.833	32.8	23.7	655.0	False	ML121749.1	Terfezia_boudieri__27
+Terfezia_boudieri	Integrated_mtDNA	ATPase	INTACT	651	9	2	0.818	31.5	21.0	1297.0	True	ML121749.1	Terfezia_boudieri__28
+Picoa_sp	Integrated_mtDNA	Portal	INTACT	308	5	0	1.0	33.2	26.0	417.0	False	JBISWP010000003.1	Picoa_sp__55
+Picoa_sp	Integrated_mtDNA	Scaffold	INTACT	329	1	1	0.5	36.0	27.7	135.0	False	JBISWP010000003.1	Picoa_sp__45
+Picoa_sp	Integrated_mtDNA	Capsid	INTACT	344	4	2	0.667	33.5	25.3	411.0	False	JBISWP010000003.1	Picoa_sp__30
+Picoa_sp	Integrated_mtDNA	ATPase	INTACT	467	6	1	0.857	32.9	22.1	803.0	True	JBISWP010000003.1	Picoa_sp__31
+Tirmania_nivea	Integrated_mtDNA	Portal	INTACT	314	3	1	0.75	33.2	27.4	489.0	False	WHUY01000373.1	Tirmania_nivea__7
+Tirmania_nivea	Integrated_mtDNA	Scaffold	TRUNC/DISRUPT(163aa)	163	0	0		29.9	23.3	65.9	False	WHUY01000373.1	Tirmania_nivea__3
+Tirmania_nivea	Integrated_mtDNA	Capsid	INTACT	242	3	2	0.6	33.5	26.4	180.0	False	WHUY01000373.1	Tirmania_nivea__8
+Tirmania_nivea	Integrated_mtDNA	ATPase	TRUNC/DISRUPT(329aa)	329	7	2	0.778	33.8	25.5	215.0	False	WHUY01000373.1	Tirmania_nivea__6
+Pseudorhizina_sp	Integrated_mtDNA	Portal	ABSENT	0	0	0				0.0	False		
+Pseudorhizina_sp	Integrated_mtDNA	Scaffold	ABSENT	0	0	0				0.0	False		
+Pseudorhizina_sp	Integrated_mtDNA	Capsid	TRUNC/DISRUPT(154aa)	154	2	0	1.0	38.5	32.5	60.1	False	JBAMAG010000634.1	Pseudorhizina_sp__0
+Pseudorhizina_sp	Integrated_mtDNA	ATPase	ABSENT	0	0	0				0.0	False		
+Tuber_shii_circle	Free_Circle	Portal	INTACT	303	4	0	1.0	34.1	27.4	546.0	False	SRR41478672_8794	Tuber_shii_circle__132
+Tuber_shii_circle	Free_Circle	Scaffold	INTACT	258	1	0	1.0	35.0	27.5	80.5	False	SRR41478672_8794	Tuber_shii_circle__133
+Tuber_shii_circle	Free_Circle	Capsid	INTACT	330	3	2	0.6	31.8	23.9	426.0	False	SRR41478672_4207	Tuber_shii_circle__80
+Tuber_shii_circle	Free_Circle	ATPase	INTACT	701	9	1	0.9	32.5	19.3	200.0	True	SRR41478672_4207	Tuber_shii_circle__81
+Morchella_Win8	Integrated_mtDNA	Portal	INTACT	320	3	2	0.6	31.5	26.2	73.6	False	SRR11908123_149	Morchella_Win8__21
+Morchella_Win8	Integrated_mtDNA	Scaffold	ABSENT	0	0	0				0.0	False		
+Morchella_Win8	Integrated_mtDNA	Capsid	INTACT	306	4	0	1.0	31.4	22.2	44.3	False	SRR11908123_149	Morchella_Win8__16
+Morchella_Win8	Integrated_mtDNA	ATPase	INTACT	751	18	5	0.783	32.5	21.3	181.0	True	SRR11908123_149	Morchella_Win8__14

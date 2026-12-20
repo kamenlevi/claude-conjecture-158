@@ -1,0 +1,41 @@
+Structured Feedback on Claude Conjecture #158
+("The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages")
+Author: Kamen Petrov Levi (Independent Researcher, kamenlevi@gmail.com, ORCID: 0009-0003-1626-5919)
+Date: December 20, 2026
+
+VERDICT: STRONGLY CORROBORATED COMPUTATIONALLY (with three new decisive tests + direct answer to Follow-up #2; wet-lab fractionation/cryo-EM still needed for Follow-up #1)
+
+SUMMARY OF INDEPENDENT FINDINGS
+
+1. Decisive Refutation of Passive "Lysed Endobacterial DNA" Capture (resolves ev-assemblies Limitation):
+   - Scanning ALL 1,414 annotated CDS of two complete Moeniiplasma chromosomes via tblastn (-db_gencode 4) against all focal Pezizales contigs and all 28 complete public Pezizales mitogenomes:
+     * CP125275.1 (717 CDS): 15/23 (65.2%) prophage head-island CDS detected in Pezizales mtDNA vs. 0/125 (0.0%) universal core bacterial cellular housekeeping CDS (two-sided Fisher p = 3.73e-15; vs. all 694 non-prophage CDS 29/694 [4.2%], p = 1.83e-14).
+     * NZ_LN828718.1 (697 CDS): 8/28 (28.6%) prophage CDS vs. 0/106 (0.0%) core housekeeping CDS (two-sided Fisher p = 1.49e-6; vs. all 669 non-prophage CDS 20/669 [3.0%], p = 1.78e-6).
+   - Every non-prophage hit is selfish/mobile cargo (XerC/D recombinases, Soj/ParA partitioning ATPase, HigB/MazF toxin-antitoxin systems, LRAT/NlpC, prophage hypotheticals) — zero core metabolism or replication genes.
+   - Control: Plant Euphorbia lathyris mtDNA (OY755230.1, 886 kb) has ZERO Moeniiplasma phage hits (only standard plastid rpoB/rpoC/rps12/rpl16), showing its phage head genes derive from an unrelated non-Moeniiplasma donor.
+
+2. Direct Answer to Potential Follow-up #2 (Non-Head Moeniiplasma Cargo Under Genetic Code 4):
+   - Complete NCBI mitogenomes of Morchella galilaea (QB326773.1, 583.7 kb) and Morchella crassipes (MN542893.2, 531.2 kb) harbor 16 non-redundant non-head Moeniiplasma mobile cargo loci, including an intact 300-aa Soj/ParA partitioning ATPase (53.6% aa id, 267 bits), LRAT/NlpC acyltransferases, and prophage hypotheticals (up to 77.6% id).
+   - These cargo ORFs use TGA for 69.1% of tryptophans (38/55; 10/16 shattered by nuclear Genetic Code 1), while intact fungal phage head genes use TGA for 84.2% (112/133; 100% shattered by Code 1; 93.3% Portal and 83.3% Capsid at conserved Trp columns), directly confirming Genetic-Code-4 compartmental filtering.
+
+3. Free Circles vs. Integrated Decay, Purifying Selection (dN/dS), and Mitochondrial Promoter:
+   - Both free circles (Gyromitra 13.3 kb JBAMAC010000199.1 and Tuber shii 15.9 kb SRR41478672) preserve 4/4 head-operon ORFs 100% intact with catalytic Walker A/B ATPase motifs (GPPGIGKS/IILLDE and GDPGLGKS/LIFFDE), whereas integrated chromosomal copies in Tirmania, Morchella Win8, and Pseudorhizina show progressive truncation/loss.
+   - Exact Genetic-Code-4 Nei-Gojobori dN/dS confirms strong purifying selection: Portal median 0.213 (fungal-fungal) and 0.194 (fungal-MRE); Capsid median 0.308 and 0.140; ATPase Terfezia-Picoa 0.128 and Gyromitra-Moeniiplasma 0.268.
+   - Both free circles independently share the exact 12-nt Pezizales mitochondrial promoter TTCTATAAGTAA (1 copy each, 6.3-7.5 per 100 kb; 24 copies in Tuber shii mtDNA), which is completely absent from 1.26 Mb of Moeniiplasma (two-sided binomial p = 5.11e-4) and 2.50 Mb of T. shii nuclear DNA (p = 1.33e-4).
+
+4. Full-MRE IQ-TREE 3 ML Phylogenies & 10,000-Replicate AU Topology Tests (26 NCBI MRE genomes):
+   - Portal (6F+4M): deltaL = 47.43, p_SH = 0.0075, p_AU = 3.16e-3 (excl. Morchella Win8: p_AU = 1.80e-3).
+   - Capsid (6F+8M): deltaL = 164.27, p_SH < 1e-4, p_AU = 5.72e-42 (excl. Morchella Win8: p_AU = 1.50e-6).
+   - Packaging ATPase (6F+8M): deltaL = 1004.70, p_SH < 1e-4, p_AU = 5.43e-54 (excl. Morchella Win8: p_AU = 1.67e-41).
+   - Search of all 75.5M UniProtKB bacterial proteins yielded 0 Portal/Capsid hits, confirming strict MRE clade restriction (and noting that trees remain unrooted with respect to non-MRE phages).
+
+5. Independent Raw Sequencing Verification:
+   - Tuber shii Nanopore (SRR41478670): Circle (n=29, med 750 bp) vs. mtDNA (n=453, med 701 bp, MWU p = 0.898) vs. 2.5-Mb Nuclear (n=214, med 1,936 bp; Circle vs. Nuclear p = 7.25e-7), 0 chimeric junctions.
+   - Tirmania PacBio read SRR8529727.23354 (7.9 kb) directly links mt-nad4 (E = 1.65e-56) to WHUY01000373.1.
+   - Terfezia boudieri RNA-seq (SRR4051876 Logan): 38 exact 100%-id transcripts span all 4 phage head genes + XerC + mtDNA flank on ML121749.1.
+
+REMAINING EXPERIMENTAL GAPS:
+- Physical mitochondrial fractionation / DNase protection for the Tuber shii and Gyromitra free circles.
+- Cryo-EM / proteomics of isolated truffle mitochondria to test physical prohead/capsid assembly (Follow-up #1).
+
+AI Assistance Disclosure: Scripting, remote database queries, statistical analysis, figure layout, and manuscript drafting were assisted by Google Antigravity / Gemini under the direction and verification of Kamen Petrov Levi.

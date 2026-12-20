@@ -1,0 +1,3 @@
+genome	total_cds	prophage_hits	prophage_total	prophage_pct	core_housekeeping_hits	core_housekeeping_total	core_housekeeping_pct	all_nonprophage_hits	all_nonprophage_total	all_nonprophage_pct	fisher_p_vs_core	fisher_p_vs_nonprophage
+Moeniiplasma sp. (CP125275.1)	717	15	23	65.2	0	125	0.0	29	694	4.2	3.730336807857732e-15	1.8279652086565533e-14
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	697	8	28	28.6	0	106	0.0	20	669	3.0	1.4916529317286987e-06	4.29518025626773e-06

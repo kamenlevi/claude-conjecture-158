@@ -1,0 +1,8 @@
+feature	start	end	coding_strand	len_bp	reads_plus	reads_minus	total_reads	frac_plus	rpkm_proxy	binom_strand_p
+Phage_ATPase	1875	3828	-	1954	1	0	1	1.0	2.49	1.0
+Phage_Capsid	4281	5283	-	1003	0	0	0		0.0	1.0
+Phage_Scaffold	6033	7125	-	1093	0	0	0		0.0	1.0
+Phage_Portal	7142	8066	-	925	0	0	0		0.0	1.0
+Phage_ORF15	13525	16726	+	3202	0	0	0		0.0	1.0
+Endog_mt_flank	18262	20850	-	2589	0	0	0		0.0	1.0
+Intergenic_ctrl	3829	4280	.	452	0	0	0		0.0	1.0

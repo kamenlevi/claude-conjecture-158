@@ -1,0 +1,99 @@
+LOCUS       JBISWP010001218         3427 bp    DNA     linear   PLN 29-JAN-2025
+DEFINITION  Picoa sp. TKM-2024a NODE_1255_length_3427_cov_193.000597, whole
+            genome sequence.
+ACCESSION   JBISWP010001218 JBISWP010000000
+VERSION     JBISWP010001218.1
+DBLINK      BioProject: PRJNA1177197
+            BioSample: SAMN44413833
+KEYWORDS    WGS.
+SOURCE      Picoa sp. TKM-2024a
+  ORGANISM  Picoa sp. TKM-2024a
+            Eukaryota; Fungi; Dikarya; Ascomycota; Pezizomycotina;
+            Pezizomycetes; Pezizales; Pyronemataceae; Picoa.
+REFERENCE   1  (bases 1 to 3427)
+  AUTHORS   Mohanta,T.K. and Aal-Thani,G.S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-OCT-2024) Natural and Medical Sciences Research
+            Center, University of Nizwa, Birkat Al Mouz, Nizwa, Al Dakhilya
+            616, Oman
+COMMENT     ##Genome-Assembly-Data-START##
+            Assembly Method        :: SPAdes v. 3.15.4
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 172.98x
+            Sequencing Technology  :: Illumina
+            ##Genome-Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..3427
+                     /organism="Picoa sp. TKM-2024a"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="NODE_1255_length_3427_cov_193.000597"
+                     /strain="TKM-2024a"
+                     /isolation_source="soil"
+                     /db_xref="taxon:3376679"
+                     /ecotype="Jebelakdar"
+                     /geo_loc_name="Oman: Jebel Akhdar"
+                     /lat_lon="23.06 N 57.24 E"
+                     /altitude="3018 m"
+                     /collection_date="2022-10-22"
+ORIGIN      
+        1 aattaaaaat agcaacagaa agcctaatac tcctaaaacg ataaacacgg aagaaaatat
+       61 tcaaaatagt ccttgtctaa aaaacaacgc taaggttaac ctgggtcctg attacaatac
+      121 tcttaaacct attcaacaag aaggaagaca aaagacacaa gctagttgag ctaataagaa
+      181 acagacttct tttattcatt tagaatgtga taaactattt gcttttgata ctactattga
+      241 aagttattat gaagctagag aaaaagccaa aagagaatta agagctcata aaggtacttg
+      301 tcaaaagaac aatactcaaa ataattgaga aaaagaaaga aaagctaaag gtaatatcat
+      361 ttatacttgt caaaaatgtt gaggtaaaat aagatgagat aaaactatta gtgattatca
+      421 aacagctaaa caacaagctt tatcagactt aaaatatcat caagagcagg agtgtcattt
+      481 agagcctact caaagaacta ttgcgattta tcattcgcct aatcaaggag ataatcaaca
+      541 tgctcccctg gataattctt taatggatga ggatgctttc ttacagcgag aagaccaagg
+      601 attaagctct aactgaaaac gtcctctaat tttgggtgga atagtagtta gtgctttatc
+      661 cataattggc ttaattgctt atctattgct aagaaataag aataaagaag aataatcatg
+      721 acttgaaata agtttttaat aggcatggtg gctgggattt ccactagttc tttttattat
+      781 aaaagccaaa taactaaaga gagaaagatg gtgctggaat gccaaacagc ttgagagaag
+      841 tatcattctt taaataatca gtctagtcag gtaatgcaag ccatataccc taatcaaggc
+      901 ttttggcaaa cagcacttaa tggagtttta aaaatagctc aaactaaagt tcaagagttt
+      961 aatcagcctt ttactaatga gcaagagaag tatctagttt accattatga agttttgcct
+     1021 aaatgccaaa gacttaaaga ttgagaaaga cacatgcaaa ctttaagcca gaatatctaa
+     1081 aacctaaaaa atggctaaaa gaaaattaaa atatgcttaa attaatactt aaaacttctt
+     1141 tagttttttg cttaactagc ctttctactt ctcctagcac tttttctctt tttagacatt
+     1201 attctactgc acagtccact cagaaaatcc tgagtagttt aaagccaata aagatttata
+     1261 gttctcttca tcatccaact aaaaaagcca agatgctcaa tgaattagct aatcaaggag
+     1321 gcatcgttct ttttttagct aagaattctt ctctttatgc aattgaagga agtaataatc
+     1381 taactgatta cttaaaagac ctttttaata aagaaatgct gacattacta gccgatataa
+     1441 aggtccctaa aactatacag aaaaaaacta aaattcaact taaaactcat tatcaagaat
+     1501 tattacacca aggctgaaaa gattatgact tatatctttt agaggcctga gatattaata
+     1561 aagcttcttc tactgaagag agattagctt attatcacac caaatatcag ccaaaattaa
+     1621 atttgtttcg ctatgtggct ttagctgatg gaaaaataga aacggtttat caatggaacc
+     1681 agtttagaac agaaaagcaa atattagcca aaactcaaaa gaaagctacc accaagcctc
+     1741 tactaatcta tcggattgat gataaatccc ctctagataa attaaaaggt aaggtctgac
+     1801 acgaaaataa gcataaaact ggtatttatc gctgagttaa tcgcctaact aaacaatctt
+     1861 atatcggaag ttcgcttaat ttaggtagca ttctctattc tttacaactg gataaaagta
+     1921 accatctgtt aaatcaagct tttcaagaac acggtctaac taactttaac ttacaaatat
+     1981 tggcttattg ttctcctgaa gaattagctg aaaaagaagc gtattacctc actctttata
+     2041 aagaagcttt gatggtaggg caaatatcaa cccctaactt aactactgtt gctgatatta
+     2101 gcgctccgac ccctttatta accacagact tagttttatt ccggcctgct aatcaatcct
+     2161 taatgactag taatccttct cctggtttat ctttaatacc ttgagaaatt aaacctgttc
+     2221 atctgttgat tagagaagat ttatccccaa taactaaaac taaaaaaact tgaactcttt
+     2281 cggaatctac tcgcttaaaa caaagtctag ctcgtcggca aagagaacaa caacctaaac
+     2341 ccggttcttt agttaaagtt caagatttag tcgaaaacag aactattatc tattccagtt
+     2401 atcaggaagc agctcaaagt ttaaatattc ggttacaagc tatttttaat tatcttagta
+     2461 ataaacaaac caaaccctat aaaaaaagat atatttttac taaagtataa tcaaggaaaa
+     2521 aagttctaaa gtactaaaaa ttagaatggc gctttatctc gaacacttaa ttttattgtt
+     2581 gattcagacg aggttcaagt ctgagtgctt taattactat aagtaaataa acaataggca
+     2641 aaagacctcc tctcctacgg ttttttaact taattggtaa agtgtatttt tgataagaat
+     2701 atgtttcaag ttcaagtctt gaaagaacca tgttagtctc attatagaaa ggttgggtaa
+     2761 attttagttt ttaataatat aatatattat atattatata ttaaaaacgt aggccgtaat
+     2821 ggctgcggag ccctaaacaa aataacttat taaagagcga accgccttaa ttggttgcta
+     2881 tatttttttt gggcggagcc caagaaaaga gaattggctg agtctggtct aaggcgataa
+     2941 gcttgagtct tatttgacta ataatatagt cacatccgtt caaatcggat attctctgta
+     3001 aactaataaa atacatcggc gcgcgcgcag ttatatccaa aaataacgcc tatatataaa
+     3061 tatatatata tatatttcta gacgatcgct gcctcggaga cggcttattt tttttttgtt
+     3121 ttttgtgtag ctgaaaggtc cagcgtttta taaaataaaa atagatttta gggggagata
+     3181 tacaacccgc cccccacttt agtccccccc cagcccttct ctcgccagcc accccctgtt
+     3241 tatctacccc ccagcccaca catgtgtggg ctgggggttg cgtcgcgtcg ctgtcccata
+     3301 attcacgcta cggcgatggg actaaataat atgattaaat ctaaacggat tagagccagg
+     3361 ttggttaggc gcctcatttg gggtggggtt tagttatgtt cgaaccataa taatccgata
+     3421 tagttac
+//
+

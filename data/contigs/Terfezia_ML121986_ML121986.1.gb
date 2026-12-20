@@ -1,0 +1,135 @@
+LOCUS       ML121986                1352 bp    DNA     linear   CON 20-NOV-2018
+DEFINITION  Terfezia boudieri ATCC MYA-4762 unplaced genomic scaffold
+            L211scaffold_460, whole genome sequence.
+ACCESSION   ML121986 PZQW01000000
+VERSION     ML121986.1
+DBLINK      BioProject: PRJNA200599
+            BioSample: SAMN02744093
+KEYWORDS    WGS.
+SOURCE      Terfezia boudieri ATCC MYA-4762
+  ORGANISM  Terfezia boudieri ATCC MYA-4762
+            Eukaryota; Fungi; Dikarya; Ascomycota; Pezizomycotina;
+            Pezizomycetes; Pezizales; Pezizaceae; Terfezia.
+REFERENCE   1  (bases 1 to 1352)
+  AUTHORS   Murat,C., Payen,T., Noel,B., Kuo,A., Morin,E., Chen,J., Kohler,A.,
+            Krizsan,K., Balestrini,R., Da Silva,C., Montanini,B., Hainaut,M.,
+            Levati,E., Barry,K.W., Belfiori,B., Cichocki,N., Clum,A.,
+            Dockter,R.B., Fauchery,L., Guy,J., Iotti,M., Le Tacon,F.,
+            Lindquist,E.A., Lipzen,A., Malagnac,F., Mello,A., Molinier,V.,
+            Miyauchi,S., Poulain,J., Riccioni,C., Rubini,A., Sitrit,Y.,
+            Splivallo,R., Traeger,S., Wang,M., Zifcakova,L., Wipf,D.,
+            Zambonelli,A., Paolocci,F., Nowrousian,M., Ottonello,S.,
+            Baldrian,P., Spatafora,J.W., Henrissat,B., Nagy,L.G., Aury,J.M.,
+            Wincker,P., Grigoriev,I.V., Bonfante,P. and Martin,F.M.
+  TITLE     Pezizomycetes genomes reveal the molecular basis of ectomycorrhizal
+            truffle lifestyle
+  JOURNAL   Nat Ecol Evol (2018) In press
+   PUBMED   30420746
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 1352)
+  AUTHORS   Kuo,A., Murat,C., Payen,T., Noel,B., Chen,J., Kohler,A.,
+            Krizsan,K., Morin,E., Balestrini,R., Silva,C.D., Montanini,B.,
+            Hainaut,M., Levati,E., Barry,K.W., Clum,A., Dockter,R.B.,
+            Fauchery,L., Iotti,M., Tacon,F.L., Lindquist,E.A., Lipzen,A.,
+            Malagnac,F., Mello,A., Molinier,V., Belfiori,B., Riccioni,C.,
+            Rubini,A., Sitrit,Y., Splivallo,R., Traeger,S., Wang,M.,
+            Zifcakova,L., Wipf,D., Zambonelli,A., Paolocci,F., Nowrousian,M.,
+            Ottonello,S., Baldrian,P., Spatafora,J.W., Henrissat,B., Nagy,L.,
+            Aury,J.-M.J., Wincker,P., Grigoriev,I., Bonfante,P., Martin,F.M.,
+            Nordberg,H.P., Cantor,M.N. and Hua,S.X.
+  CONSRTM   DOE Joint Genome Institute
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-APR-2018) DOE Joint Genome Institute, 2800 Mitchell
+            Drive, Walnut Creek, CA 94598-1698, USA
+COMMENT     URL -- http://genome.jgi.doe.gov/Terbo2
+            JGI Project ID: 1018931
+            The DNA was provided by Yaron Sitrit (sitrit@bgu.ac.il)
+            The strain is available from Yaron Sitrit
+            Contacts: Francis Martin (francis.martin@inra.fr)
+            Assembly and annotation done by JGI.
+            The JGI and collaborators endorse the principles for the
+            distribution and use of large scale sequencing data adopted by the
+            larger genome sequencing community and urge users of this data to
+            follow them. It is our intention to publish the work of this
+            project in a timely fashion and we welcome collaborative
+            interaction on the project and analysis.
+            (http://www.genome.gov/page.cfm?pageID=10506376).
+            
+            ##Metadata-START##
+            Organism Display Name :: Terfezia boudieri ATCC MYA-4762 v1.1
+            GOLD Stamp ID         :: Gp0009600
+            ##Metadata-END##
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method       :: AllPathsLG release v. R46652
+            Assembly Name         :: Terbo2
+            Long Assembly Name    :: Terfezia boudieri ATCC MYA-4762 v1.1
+            Genome Coverage       :: 104.4x
+            Sequencing Technology :: Illumina
+            ##Genome-Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1352
+                     /organism="Terfezia boudieri ATCC MYA-4762"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="L211scaffold_460"
+                     /strain="ATCC MYA-4762"
+                     /culture_collection="ATCC:MYA-4762"
+                     /db_xref="taxon:1051890"
+                     /chromosome="Unknown"
+     gene            1..891
+                     /locus_tag="L211DRAFT_893475"
+     mRNA            1..891
+                     /locus_tag="L211DRAFT_893475"
+                     /product="hypothetical protein"
+     CDS             340..510
+                     /locus_tag="L211DRAFT_893475"
+                     /note="expressed protein"
+                     /codon_start=1
+                     /product="hypothetical protein"
+                     /protein_id="RPB17863.1"
+                     /db_xref="JGIDB:Terbo2_893475"
+                     /translation="MLIQNKEHLTMEGLSKIVAIKASMNTGLSDELKAAFPDITPVQR
+                     PNVLNCRIKDPY"
+     gene            <1063..>1317
+                     /locus_tag="L211DRAFT_799465"
+     mRNA            <1063..>1317
+                     /locus_tag="L211DRAFT_799465"
+                     /product="hypothetical protein"
+     CDS             1063..>1317
+                     /locus_tag="L211DRAFT_799465"
+                     /note="GO_component: GO:5622 - intracellular;
+                     GO_function: GO:4518 - nuclease activity;
+                     GO_process: GO:6281 - DNA repair"
+                     /codon_start=1
+                     /product="hypothetical protein"
+                     /protein_id="RPB17864.1"
+                     /db_xref="InterPro:IPR000305"
+                     /db_xref="JGIDB:Terbo2_799465"
+                     /translation="MEKLDLSKKEIRKDNQRKSGVYMWVNQKSGFRYVGSATDLLNRL
+                     STFYLNENSLKNYKKGNFRICNALLKYKYSAFNLEILEYCE"
+ORIGIN      
+        1 tagttgaaaa ggtggaaaat gacaggaagt cattttagag cgcagcattt atccccgagg
+       61 cgaggggtgt gttattaaaa gtaaggaaag aaaagttggt tcagcaaagc aggtgttttt
+      121 cattcttttc aaataacttt acatacaaaa gataaagcac tattagaaca gattcaaagt
+      181 tatttttgag gagtgggaag tattactaaa catagatctg agtcaattca ttatcgtgtt
+      241 gattcggtag aaaatttaat agtaatatta aatcctttcg ataaataccc tctaataact
+      301 caaaaatgag cagattacca acttttccag caagcactta tgttaatcca aaataaagaa
+      361 catttaacaa tggaagggtt aagtaaaatt gtggcaatta aagcttcaat gaatactggt
+      421 ctgtcggatg agttaaaagc tgcctttcca gatattactc cagtacagcg gcctaatgta
+      481 ttaaattgtc ggattaagga tccttattga ttagcaggtt ttgtgtctgg agaaggatgt
+      541 ttttacataa aaatttctaa atcctctagt tgtaaacaag gatttaatgt acaattaata
+      601 tttcaattaa ctcaacataa taaggatgag ttattattga gaagtttaat tgagtttttt
+      661 aattcaggta atgtttttaa aacggagata ggttatgtat ttcaagtaac aaaattttca
+      721 taattagatg aaaagattgt accgttcttt aaagactatc ctattttagg agccaaatct
+      781 agaaggggcg atttttatga gtgactccaa gctcttgatt taatgaaaaa taaagctcat
+      841 ctagcaaaag aagggctaga gcaaattcaa ttaattaaag ctggtatgaa cacttccttc
+      901 ggcgagaaag taaaatgaat ctaccactat ggtaatattt taccatgttt aagatgtact
+      961 ctaatgggtt tcgaaagaaa ttatcaagtc aaaatccctt ctaaccaaat taagcaaaga
+     1021 cgactttatt tttctggcaa tgtcccggct aaagtatact ctatggaaaa attagatttg
+     1081 tctaagaaag agataaggaa ggataatcag aggaaatctg gagtttatat gtgggttaac
+     1141 cagaaatctg gcttccgtta tgtaggaagt gctactgatc ttttaaatag attatctact
+     1201 ttttatttaa atgaaaatag tttaaaaaat tataaaaaag gtaattttcg tatttgtaat
+     1261 gctctgttaa aatataaata ttctgctttt aacttagaaa ttctggagta ttgcgagcct
+     1321 tctaaccagc gaagcagccc cctcctcttt cc
+//
+

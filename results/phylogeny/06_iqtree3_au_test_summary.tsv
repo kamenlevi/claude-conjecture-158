@@ -1,0 +1,3 @@
+role	n_fungal	n_moen	logL_unconstrained	logL_monophyly	deltaL	p_AU
+Capsid	5	3	-5144.962887	-5161.176031	16.213	0.0668
+ATPase	5	2	-8093.985986	-8093.985993	6.5862e-06	1.0

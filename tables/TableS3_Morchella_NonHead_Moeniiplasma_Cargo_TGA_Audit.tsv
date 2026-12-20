@@ -1,0 +1,17 @@
+species	sseqid	s1	s2	strand	moen_query	product	pident	bitscore	evalue	orf_aa_code4	n_TGA_Trp	n_TGG_Trp	max_frag_aa_code1	shattered_by_nuclear_code
+Morchella_galilaea	QB326773.1	562715	563494	-	mread185_000150	Sporulation initiation inhibitor protein Soj	53.6	267.0	1.49e-82	300	3	1	206	YES
+Morchella_galilaea	QB326773.1	569654	570823	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	35.7	189.0	8.67e-52	0	0	0	0	NO
+Morchella_galilaea	QB326773.1	313182	313943	+	DHMRE_RS00420	lecithin retinol acyltransferase family protein	37.8	169.0	2.93e-45	633	4	4	291	YES
+Morchella_galilaea	QB326773.1	505373	505873	+	DHMRE_RS01815	hypothetical protein	50.9	164.0	5.51e-45	208	5	2	101	YES
+Morchella_crassipes	MN542893.2	27374	27874	+	DHMRE_RS01815	hypothetical protein	50.9	163.0	9.74e-45	269	5	2	110	YES
+Morchella_crassipes	MN542893.2	396118	396693	+	DHMRE_RS00420	lecithin retinol acyltransferase family protein	42.6	144.0	1.35e-48	208	5	1	59	YES
+Morchella_galilaea	QB326773.1	316112	316411	+	mread185_000255	hypothetical protein	65.0	126.0	3.95e-35	116	2	0	88	NO
+Morchella_crassipes	MN542893.2	28971	29117	+	mread185_000256	hypothetical protein	77.6	86.7	3.78e-25	73	1	0	38	YES
+Morchella_galilaea	QB326773.1	506975	507121	+	mread185_000256	hypothetical protein	77.6	84.0	6.53e-24	72	1	0	37	YES
+Morchella_crassipes	MN542893.2	30008	30160	+	mread185_000256	hypothetical protein	74.5	80.5	1.47e-18	71	1	2	54	NO
+Morchella_galilaea	QB326773.1	508015	508167	+	mread185_000256	hypothetical protein	72.5	78.2	9.65e-18	72	1	2	54	NO
+Morchella_crassipes	MN542893.2	86864	87037	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	44.8	53.1	1.83e-16	131	3	0	71	YES
+Morchella_galilaea	QB326773.1	574498	574671	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	44.8	52.8	2.74e-16	132	2	0	97	YES
+Morchella_crassipes	MN542893.2	88292	88453	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	48.3	48.1	3.14e-06	366	3	3	231	YES
+Morchella_galilaea	QB326773.1	506474	506584	+	mread185_000256	hypothetical protein	60.5	46.2	5.35e-13	24	1	0	18	NO
+Morchella_crassipes	MN542893.2	28479	28589	+	mread185_000256	hypothetical protein	60.5	46.2	3.75e-12	24	1	0	18	NO
