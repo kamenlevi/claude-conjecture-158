@@ -10,6 +10,6 @@ Recombinase (XerC-like)      8525    9319   NaN       0 best recombinase tblastn
 
 mt-homology intervals (blastn word 11, E<=1e-10, merged gap 200): [[1, 67], [347, 619], [952, 1145], [18260, 18364], [19704, 20850]]  total bp 1786
 Moeniiplasma tblastn-hit intervals (bs>=50, merged gap 600): [[325, 5283], [6721, 9551], [10900, 11497], [12664, 13104]]
-RNA contigs: 38  whole-contig coverage % 48.7
+RNA contigs: 45  whole-contig coverage % 49.2
 Nanopore: circle n=29, mt n=453, nuc n=214; p(circle,mt)=0.898; p(circle,nuc)=7.250e-07
 callout values: PacBio nad4 E = 1.65e-56 | motif pez obs/exp 211 3.55 | MRE 9 7.09

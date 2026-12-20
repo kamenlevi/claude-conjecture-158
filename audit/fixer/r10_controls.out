@@ -1,0 +1,43 @@
+=== A. decoy tblastn (same command, same filters) ===
+query_set                                            genome    filter  window_hits  window_total  core_hits  core_total  other_hits  other_total  all_cds_with_hit  all_cds
+     real                     Moeniiplasma sp. (CP125275.1) published           15            23          0         125          29          694                44      717
+     real                     Moeniiplasma sp. (CP125275.1)      bs50           15            23          1         125          30          694                45      717
+     real Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) published            8            28          0         106          20          669                28      697
+     real Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)      bs50            8            28          1         106          22          669                30      697
+ reversed                     Moeniiplasma sp. (CP125275.1) published            0            23          0         125           0          694                 0      717
+ reversed                     Moeniiplasma sp. (CP125275.1)      bs50            0            23          0         125           0          694                 0      717
+ reversed Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) published            0            28          0         106           0          669                 0      697
+ reversed Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)      bs50            0            28          0         106           0          669                 0      697
+ shuffled                     Moeniiplasma sp. (CP125275.1) published            0            23          0         125           0          694                 0      717
+ shuffled                     Moeniiplasma sp. (CP125275.1)      bs50            0            23          0         125           0          694                 0      717
+ shuffled Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) published            0            28          0         106           0          669                 0      697
+ shuffled Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)      bs50            0            28          0         106           0          669                 0      697
+
+=== B. length-matched expectation for core CDS ===
+   filter         scope                    reference  n_core  core_hits  core_median_aa  noncore_median_aa  expected_core_hits_length_matched  p_zero_core_hits
+published        pooled             all non-core CDS     231          0           241.0              160.0                              15.24      2.417883e-07
+published        pooled non-core CDS outside windows     231          0           241.0              160.0                              10.84      1.961886e-05
+published    CP125275.1             all non-core CDS     125          0           262.0              140.0                               9.58      6.900892e-05
+published    CP125275.1 non-core CDS outside windows     125          0           262.0              140.0                               6.52      1.477436e-03
+published NZ_LN828718.1             all non-core CDS     106          0           220.0              184.0                               5.59      3.752676e-03
+published NZ_LN828718.1 non-core CDS outside windows     106          0           220.0              184.0                               4.20      1.492454e-02
+     bs50        pooled             all non-core CDS     231          2           241.0              160.0                              15.58      1.719414e-07
+     bs50        pooled non-core CDS outside windows     231          2           241.0              160.0                              11.19      1.382249e-05
+     bs50    CP125275.1             all non-core CDS     125          1           262.0              140.0                               9.58      6.900892e-05
+     bs50    CP125275.1 non-core CDS outside windows     125          1           262.0              140.0                               6.52      1.477436e-03
+     bs50 NZ_LN828718.1             all non-core CDS     106          1           220.0              184.0                               5.85      2.870118e-03
+     bs50 NZ_LN828718.1 non-core CDS outside windows     106          1           220.0              184.0                               4.48      1.132358e-02
+
+=== C. phi29 capsid (P13849) and scaffold (P13848) through the Pfam role panel ===
+                query      pfam pfam_name    seq_evalue  seq_score
+sp|P13849|CAPSD_BPPH2 PF25622.3 Phi29_MCP 8.100000e-134      446.4
+
+=== D. Gyromitra circle: 24 six-frame code-4 ORFs >= 80 aa scanned against the 1,061-HMM panel (E <= 1e-3) ===
+                 orf       pfam pfam_name   seq_evalue  seq_score
+gyro_orf_+0_1972_733 PF00004.37       AAA 3.200000e-10       41.0
+gyro_orf_+0_1972_733 PF00004.37       AAA 3.200000e-10       41.0
+gyro_orf_+0_1972_733 PF07728.22     AAA_5 3.400000e-06       27.5
+gyro_orf_+0_1972_733 PF07724.22     AAA_2 7.900000e-06       26.4
+gyro_orf_+0_1972_733 PF13401.14    AAA_22 1.100000e-04       22.9
+gyro_orf_+0_1972_733 PF13401.14    AAA_22 1.100000e-04       22.9
+ORFs with any hit: 1 ; hits to PF25622 (Phi29_MCP): 0

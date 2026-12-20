@@ -34,7 +34,7 @@ GENOMES = [
 
 hits = pd.read_csv(RES / "02_moeniiplasma_vs_all_mtdna_hits.tsv", sep="\t")
 hits["qcov"] = hits["alen"] / hits["qlen"]
-hits = hits[~hits["sseqid"].str.startswith("Euphorbia")]   # Euphorbia = negative control, as in scripts/08
+hits = hits[~hits["sseqid"].str.startswith("Euphorbia")]   # Euphorbia is analysed separately: the conjecture page says it carries portal and major-head genes, so it is not a negative control
 
 
 def fisher(a, A, b, B):

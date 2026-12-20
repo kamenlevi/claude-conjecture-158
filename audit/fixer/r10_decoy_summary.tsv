@@ -1,0 +1,13 @@
+query_set	genome	filter	window_hits	window_total	core_hits	core_total	other_hits	other_total	all_cds_with_hit	all_cds
+real	Moeniiplasma sp. (CP125275.1)	published	15	23	0	125	29	694	44	717
+real	Moeniiplasma sp. (CP125275.1)	bs50	15	23	1	125	30	694	45	717
+real	Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	published	8	28	0	106	20	669	28	697
+real	Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	bs50	8	28	1	106	22	669	30	697
+reversed	Moeniiplasma sp. (CP125275.1)	published	0	23	0	125	0	694	0	717
+reversed	Moeniiplasma sp. (CP125275.1)	bs50	0	23	0	125	0	694	0	717
+reversed	Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	published	0	28	0	106	0	669	0	697
+reversed	Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	bs50	0	28	0	106	0	669	0	697
+shuffled	Moeniiplasma sp. (CP125275.1)	published	0	23	0	125	0	694	0	717
+shuffled	Moeniiplasma sp. (CP125275.1)	bs50	0	23	0	125	0	694	0	717
+shuffled	Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	published	0	28	0	106	0	669	0	697
+shuffled	Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	bs50	0	28	0	106	0	669	0	697

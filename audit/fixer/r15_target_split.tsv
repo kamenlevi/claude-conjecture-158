@@ -1,0 +1,13 @@
+genome	target	filter	noncore_hits	noncore_total	core_hits	core_total	fisher_p_noncore_vs_core	window_hits	window_total	hits_outside_windows	cds_hitting_only_this_class
+Moeniiplasma sp. (CP125275.1)	all targets	published	44	592	0	125	0.00029036347279543797	15	23	29	focal only 34; mitogenome only 6; both 4
+Moeniiplasma sp. (CP125275.1)	all targets	bs50	44	592	1	125	0.0034900040381593083	15	23	30	
+Moeniiplasma sp. (CP125275.1)	focal contigs	published	38	592	0	125	0.0007668836970062688	15	23	23	
+Moeniiplasma sp. (CP125275.1)	focal contigs	bs50	38	592	1	125	0.007957035688822946	15	23	24	
+Moeniiplasma sp. (CP125275.1)	28 mitogenomes	published	10	592	0	125	0.2239964967434343	3	23	7	
+Moeniiplasma sp. (CP125275.1)	28 mitogenomes	bs50	11	592	0	125	0.22710621373814482	4	23	7	
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	all targets	published	28	591	0	106	0.014115526443398446	8	28	20	focal only 21; mitogenome only 4; both 3
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	all targets	bs50	29	591	1	106	0.06919694624176988	8	28	22	
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	focal contigs	published	24	591	0	106	0.03722928987191425	8	28	16	
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	focal contigs	bs50	25	591	1	106	0.15828463848530092	8	28	18	
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	28 mitogenomes	published	7	591	0	106	0.6024716860307668	2	28	5	
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	28 mitogenomes	bs50	8	591	0	106	0.614817285843476	3	28	5	

@@ -1,0 +1,7 @@
+genome	target	n_core	core_hits	expected_core_hits_length_matched	p_zero_core_hits
+Moeniiplasma sp. (CP125275.1)	all targets	125	0	6.52	0.0014774359035239694
+Moeniiplasma sp. (CP125275.1)	focal contigs	125	0	5.14	0.005886558625543014
+Moeniiplasma sp. (CP125275.1)	28 mitogenomes	125	0	1.56	0.20952357403669122
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	all targets	106	0	4.2	0.014924541744574596
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	focal contigs	106	0	3.16	0.042571507072814554
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)	28 mitogenomes	106	0	1.18	0.30626229786069503

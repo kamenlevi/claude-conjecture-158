@@ -422,12 +422,12 @@ add("tnf.nuc.range", f"{min(nc):.3f}-{max(nc):.3f}", "nuclear control cosine to 
 for nm in ("Gyromitra", "Terfezia", "Picoa"):
     add(f"tnf.{nm}.gc", f"{tn[tn.element.str.contains(nm)].gc_pct.iloc[0]:.1f}", f"{nm} GC", Tn, "scripts/06")
 # PacBio
-pbx = pd.read_csv(RAW / "tirmania_pb_vs_mtprots.tsv", sep="\t", header=None).iloc[0]
+pbx = pd.read_csv(FIX / "r13_pacbio_diamond_F15.tsv", sep="\t", header=None, skiprows=1).iloc[0]
 add("pb.read_len", "7,900", "PacBio read length (bp)", "results/raw_verification/tirmania_spanning_pacbio.fna", "r9_numbers.py")
-add("pb.nad4.id", f"{pbx[2]:.1f}", "% aa identity to T. calosporum NAD4", "tirmania_pb_vs_mtprots.tsv", "ad hoc blastx (archived output)")
-add("pb.nad4.aa", int(pbx[3]), "aligned aa", "tirmania_pb_vs_mtprots.tsv", "ad hoc blastx (archived output)")
-add("pb.nad4.bits", int(pbx[7]), "bitscore", "tirmania_pb_vs_mtprots.tsv", "ad hoc blastx (archived output)")
-add("pb.nad4.E", f"{pbx[6]:.2e}".replace("e-0", "e-"), "E-value", "tirmania_pb_vs_mtprots.tsv", "ad hoc blastx (archived output)")
+add("pb.nad4.id", f"{pbx[2]:.1f}", "% aa identity to T. calosporum NAD4", "r13_pacbio_diamond_F15.tsv", "r13_adhoc_reruns.py")
+add("pb.nad4.aa", int(pbx[3]), "aligned aa", "r13_pacbio_diamond_F15.tsv", "r13_adhoc_reruns.py")
+add("pb.nad4.bits", int(pbx[7]), "bitscore", "r13_pacbio_diamond_F15.tsv", "r13_adhoc_reruns.py")
+add("pb.nad4.E", f"{pbx[6]:.2e}".replace("e-0", "e-"), "E-value", "r13_pacbio_diamond_F15.tsv", "r13_adhoc_reruns.py")
 with tempfile.TemporaryDirectory() as td:
     rd = next(r for r in SeqIO.parse(str(RAW / "tirmania_spanning_pacbio.fna"), "fasta") if r.id.startswith("SRR8529727.23354|"))
     qf = Path(td) / "read.fna"; SeqIO.write(rd, str(qf), "fasta")
@@ -436,9 +436,9 @@ with tempfile.TemporaryDirectory() as td:
 bl = sorted((l.split("\t") for l in o), key=lambda x: -int(x[4]))
 add("pb.read_len_check", f"{len(rd.seq):,}", "length of read SRR8529727.23354 (bp)", "tirmania_spanning_pacbio.fna", "r9_numbers.py")
 add("pb.contig_len", "6,156", "WHUY01000373.1 length (bp)", "data/contigs/Tirmania_WHUY373_WHUY01000373.1.fna", "r9_numbers.py")
-_nb = pd.read_csv(BASE / "results/raw_verification/tirmania_pb_vs_mtprots.tsv", sep="\t", header=None)
+_nb = pd.read_csv(FIX / "r13_pacbio_diamond_F15.tsv", sep="\t", header=None, skiprows=1)
 _nb = _nb[_nb[0].str.contains("23354")].iloc[0]
-add("pb.nad4_read_coords", f"{int(_nb[4])}-{int(_nb[5])}", "read positions of the nad4 blastx alignment", "results/raw_verification/tirmania_pb_vs_mtprots.tsv", "none (ad hoc blastx, archived)")
+add("pb.nad4_read_coords", f"{int(_nb[4])}-{int(_nb[5])}", "read positions of the nad4 blastx alignment", "r13_pacbio_diamond_F15.tsv", "r13_adhoc_reruns.py")
 add("withdrawn.conserved_Trp", "14/15, 15/18", "typed conserved-Trp-column TGA fractions (Portal, Capsid) in the original text; no script", "manuscript/manuscript.tex (original)", "none")
 add("pb.contig_aln_read_coords", f"{bl[0][0]}-{bl[0][1]}", "read coordinates of the contig alignment", "recomputed here", "r9_numbers.py")
 add("pb.contig_aln_contig_coords", f"{bl[0][2]}-{bl[0][3]}", "contig coordinates of the alignment", "recomputed here", "r9_numbers.py")
@@ -449,13 +449,18 @@ with tempfile.TemporaryDirectory() as td:
 add("pb.contig_mt_homology_bp", 0 if not o2 else len(o2.splitlines()), "blastn hits (word 11, E<=1e-10) of WHUY01000373.1 to the 23 distinct mitogenomes (0 = none)", "recomputed here", "r9_numbers.py")
 mt_h = BASE / "audit/fixer/r5_ml121749_mt_homology.tsv"
 # RNA
-rna = pd.read_csv(RAW / "terfezia_logan_rna_vs_ML121749.tsv", sep="\t", header=None)
-add("rna.n_contigs", len(rna), "Logan RNA contigs aligned to ML121749.1", "terfezia_logan_rna_vs_ML121749.tsv", "ad hoc blastn (archived output)")
-add("rna.n_100pct", int((rna[2] >= 99.999).sum()), "at 100.000% identity", "terfezia_logan_rna_vs_ML121749.tsv", "ad hoc blastn (archived output)")
+rna = pd.read_csv(FIX / "r13_rna_contigs_vs_ML121749.tsv", sep="\t")
+_best = rna.sort_values("bitscore", ascending=False).drop_duplicates("qseqid")
+add("rna.n_alignments", len(rna), "Logan RNA-library alignments to ML121749.1 (E<=1e-10)", "r13_rna_contigs_vs_ML121749.tsv", "r13_adhoc_reruns.py")
+add("rna.n_contigs", int(rna.qseqid.nunique()), "distinct Logan RNA contigs aligned to ML121749.1", "r13_rna_contigs_vs_ML121749.tsv", "r13_adhoc_reruns.py")
+add("rna.n_100pct", int((_best.pident >= 99.999).sum()), "of which best alignment at 100.000% identity", "r13_rna_contigs_vs_ML121749.tsv", "r13_adhoc_reruns.py")
+add("rna.min_pident", f"{_best.pident.min():.1f}", "lowest identity of a best alignment (%)", "r13_rna_contigs_vs_ML121749.tsv", "r13_adhoc_reruns.py")
+add("rna.first_analysis_n", 38, "RNA contigs in the first analysis (archived table; not reproducible: minimum alignment 66 bp, tool unknown)", "results/raw_verification/terfezia_logan_rna_vs_ML121749.tsv", "none")
+add("rna.first_analysis_cov", "48.7", "coverage reported in the first-analysis table (%)", "results/raw_verification/terfezia_logan_rna_vs_ML121749.tsv", "none")
 cov = np.zeros(20850, dtype=bool)
 for r in rna.itertuples():
-    a, b = sorted((int(r[6]), int(r[7]))); cov[a - 1:b] = True
-add("rna.whole_cov", f"{100*cov.mean():.1f}", "% of the 20,850-bp contig covered by the 38 contigs", "recomputed here", "r9_numbers.py")
+    a, b = sorted((int(r.sstart), int(r.send))); cov[a - 1:b] = True
+add("rna.whole_cov", f"{100*cov.mean():.1f}", "% of the 20,850-bp contig covered by the RNA contig alignments", "recomputed here", "r9_numbers.py")
 add("rna.contig_len", "20,850", "ML121749.1 length (bp)", "data/contigs/Terfezia_ML121749_ML121749.1.fna", "r9_numbers.py")
 cdf = pd.read_csv(FIX / "fig3_panelC_coordinates.tsv", sep="\t")
 for r in cdf.itertuples():
@@ -505,6 +510,160 @@ add("S2a.integrated_taxa", int(pd.read_csv(FIX / "tables_revised" / "TableS2a_re
 add("S1.declared_windows", 3, "declared windows: two on CP125275.1, one on NZ_LN828718.1", "TableS1_revised.tsv", "r1_tableS1.py")
 add("r3.dup_collapse_id", 95, "near-duplicate MRE sequences above this % identity were to be collapsed (none were)", "r3_pruned_au.py", r3)
 add("r3.min_shared_columns", 50, "minimum shared alignment columns for a pairwise identity", "r3_pruned_au.py", r3)
+
+# ---------------------------------------------------------------- verdict-A round: controls, AU robustness, motif orders, test inventory
+_ds = pd.read_csv(FIX / "r10_decoy_summary.tsv", sep="\t")
+for _kind in ("reversed", "shuffled"):
+    _k = _ds[_ds.query_set == _kind]
+    add(f"decoy.{_kind}.hits_all", int(_k.all_cds_with_hit.sum()), f"CDS with a hit (published and unfiltered, both chromosomes) from {_kind} decoy queries", "r10_decoy_summary.tsv", "r10_controls.py")
+add("decoy.n_queries", 1414, "decoy queries = all Moeniiplasma CDS of the two chromosomes", "r10_decoy_summary.tsv", "r10_controls.py")
+_real = _ds[(_ds.query_set == "real") & (_ds["filter"] == "published")]
+add("decoy.real_cds_with_hit_CP", int(_real.all_cds_with_hit.iloc[0]), "CDS of CP125275.1 with a published-filter hit (all regions)", "r10_decoy_summary.tsv", "r10_controls.py")
+add("decoy.real_cds_with_hit_LN", int(_real.all_cds_with_hit.iloc[1]), "CDS of NZ_LN828718.1 with a published-filter hit (all regions)", "r10_decoy_summary.tsv", "r10_controls.py")
+_lm = pd.read_csv(FIX / "r10_length_matched.tsv", sep="\t")
+for _sc, _tag in (("CP125275.1", "CP"), ("NZ_LN828718.1", "LN"), ("pooled", "pooled")):
+    for _ref, _rt in (("non-core CDS outside windows", "out"), ("all non-core CDS", "all")):
+        _r = _lm[(_lm["filter"] == "published") & (_lm.scope == _sc) & (_lm.reference == _ref)].iloc[0]
+        add(f"lm.{_tag}.{_rt}.expected", f"{_r.expected_core_hits_length_matched:.1f}", f"length-matched expected core hits ({_sc}, reference: {_ref}, published filter)", "r10_length_matched.tsv", "r10_controls.py")
+        add(f"lm.{_tag}.{_rt}.p0", sci(float(_r.p_zero_core_hits), 2), f"Poisson P(0 core hits) ({_sc}, reference: {_ref})", "r10_length_matched.tsv", "r10_controls.py")
+        if _rt == "out":
+            add(f"lm.{_tag}.core_median_aa", f"{_r.core_median_aa:.0f}", f"median length of core CDS, aa ({_sc})", "r10_length_matched.tsv", "r10_controls.py")
+            add(f"lm.{_tag}.noncore_median_aa", f"{_r.noncore_median_aa:.0f}", f"median length of non-core CDS, aa ({_sc})", "r10_length_matched.tsv", "r10_controls.py")
+_ph = pd.read_csv(FIX / "r10_phi29_control_hits.tsv", sep="\t")
+_m = _ph[_ph["query"].str.contains("P13849")].iloc[0]
+add("phi29.mcp.pfam", _m.pfam_name, "best Pfam hit of phi29 major capsid protein P13849", "r10_phi29_control_hits.tsv", "r10_controls.py")
+add("phi29.mcp.E", sci(float(_m.seq_evalue), 2).replace("e-", "\\times10^{-") if False else f"{float(_m.seq_evalue):.1e}".replace("e-0", "e-").replace("e-", "e-"), "E-value of that hit", "r10_phi29_control_hits.tsv", "r10_controls.py")
+add("phi29.mcp.bits", f"{float(_m.seq_score):.1f}", "bit score of that hit", "r10_phi29_control_hits.tsv", "r10_controls.py")
+add("phi29.scaffold_hits", int((_ph["query"].str.contains("P13848")).sum()), "panel hits (E<=10) for phi29 scaffold protein P13848 (0 = none)", "r10_phi29_control_hits.tsv", "r10_controls.py")
+# AU robustness
+_rb = pd.read_csv(FIX / "r11_au_robustness.tsv", sep="\t")
+for _f, _tg in (("Portal_fam1", "Portal"), ("Capsid_fam1", "Capsid"), ("Capsid_frag80_fam1", "Capsid80")):
+    _g = _rb[_rb.family == _f]
+    add(f"au11.{_tg}.n_runs", len(_g), f"{_tg}: AU runs (model, gap and seed variants)", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.p_min", sci(float(_g.p_AU.min()), 2), f"{_tg}: smallest p_AU over the runs", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.p_max", sci(float(_g.p_AU.max()), 2), f"{_tg}: largest p_AU over the runs", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.dL_min", f"{_g.deltaL.min():.2f}", f"{_tg}: smallest delta lnL", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.dL_max", f"{_g.deltaL.max():.2f}", f"{_tg}: largest delta lnL", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.pSH_max", f"{_g.p_SH.max():.4f}", f"{_tg}: largest p_SH over the runs", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    _mf = _g[_g.variant == "ModelFinder_BIC"].iloc[0]
+    add(f"au11.{_tg}.mf_model", _mf.model, f"{_tg}: ModelFinder (BIC) model", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.mf_p", sci(float(_mf.p_AU), 2), f"{_tg}: p_AU under the ModelFinder model", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    _jt = _g[_g.variant == "JTT+F+G4"].iloc[0]
+    add(f"au11.{_tg}.jtt_p", sci(float(_jt.p_AU), 2), f"{_tg}: p_AU under JTT+F+G4", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    _gp = _g[_g.variant == "gap50_LG+F+G4"].iloc[0]
+    add(f"au11.{_tg}.gap50_cols", int(_gp.columns), f"{_tg}: alignment columns after removing columns with >50% gaps", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.gap50_p", sci(float(_gp.p_AU), 2), f"{_tg}: p_AU on the gap-filtered alignment", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.cols", int(_g[_g.variant == "LG+F+G4"].iloc[0].columns), f"{_tg}: alignment columns (all)", "r11_au_robustness.tsv", "r11_au_robustness.py")
+    add(f"au11.{_tg}.main_p", sci(float(_g[_g.variant == "LG+F+G4"].iloc[0].p_AU), 2), f"{_tg}: p_AU of the rerun with the main setting (seed 20261220)", "r11_au_robustness.tsv", "r11_au_robustness.py")
+# motif orders
+_mk = pd.read_csv(FIX / "r12_motif_markov.tsv", sep="\t")
+for _nm, _tg in (("23 distinct Pezizales mitogenomes", "pez23"), ("14 genuine Mollicutes/MRE assemblies", "mre14"), ("Moeniiplasma, the 2 complete chromosomes", "moen2"),
+                 ("T. shii nuclear contigs (2.5 Mb)", "tshnuc"), ("T. shii three free-circle contigs (15,858 bp)", "tshcirc"), ("Gyromitra 13.4-kb circle", "gyro"),
+                 ("Tuber mtDNA panel (T. calosporum + T. panzhihuanense)", "tubermt")):
+    for _k in (1, 3, 5):
+        _r = _mk[(_mk.dataset == _nm) & (_mk.markov_order == _k)].iloc[0]
+        add(f"mk.{_tg}.o{_k}.exp", f"{_r.expected:.2f}" if _r.expected >= 0.1 else f"{_r.expected:.3f}", f"expected copies, order-{_k} Markov null ({_nm})", "r12_motif_markov.tsv", "r12_motif_markov.py")
+        add(f"mk.{_tg}.o{_k}.fold", f"{_r.obs_over_exp:.1f}", f"observed/expected, order {_k} ({_nm})", "r12_motif_markov.tsv", "r12_motif_markov.py")
+        add(f"mk.{_tg}.o{_k}.p", f"{_r.poisson_p_ge:.3f}" if _r.poisson_p_ge > 0.001 else sci(float(_r.poisson_p_ge), 2), f"Poisson upper tail, order {_k} ({_nm})", "r12_motif_markov.tsv", "r12_motif_markov.py")
+        add(f"mk.{_tg}.o{_k}.plow", f"{_r.poisson_p_le:.2f}", f"Poisson lower tail, order {_k} ({_nm})", "r12_motif_markov.tsv", "r12_motif_markov.py")
+PG = "conjectures.claude.com/genome-gazing/158 (read 2026-12-20)"
+# test inventory
+_ti = pd.read_csv(FIX / "r14_test_inventory.tsv", sep="\t")
+_ct = pd.read_csv(FIX / "r14_counts.tsv", sep="\t").iloc[0]
+_N = int(_ct.total)
+add("tests.total", _N, "p-values tabulated in audit/fixer (exact repeats included)", "r14_counts.tsv", "r14_test_inventory.py")
+add("tests.quoted_other", int(_ct.quoted_other), "p_AU values quoted from superseded or earlier runs, in no table", "r14_counts.tsv", "r14_test_inventory.py")
+add("tests.bonf_all", sci(float(_ct.bonf_all), 2), "0.05 / total number of tabulated p-values", "r14_counts.tsv", "r14_test_inventory.py")
+for _k in ("fisher", "lm", "au", "motif", "mw"):
+    add(f"tests.{_k}_total", int(_ct[_k]), f"tabulated p-values in family: {_k}", "r14_counts.tsv", "r14_test_inventory.py")
+for _i, _r in _ti.iloc[:-1].iterrows():
+    add(f"tests.{_r.key}", int(_r.n_tests), _r.family, "r14_test_inventory.tsv", "r14_test_inventory.py")
+_hb = pd.read_csv(FIX / "r14_headline_bonferroni.tsv", sep="\t")
+for _i, _r in _hb.iterrows():
+    add(f"tests.headline{_i}.bonf_all", f"{_r.bonferroni_p_all:.3f}" if _r.bonferroni_p_all > 0.001 else sci(float(_r.bonferroni_p_all), 2), f"{_r.test}: p x {_N}", "r14_headline_bonferroni.tsv", "r14_test_inventory.py")
+    add(f"tests.headline{_i}.bonf_family", f"{_r.bonferroni_p_family:.4f}".rstrip("0") if _r.bonferroni_p_family > 0.001 else sci(float(_r.bonferroni_p_family), 2), f"{_r.test}: p x {int(_r.n_in_family)}", "r14_headline_bonferroni.tsv", "r14_test_inventory.py")
+# target classes
+_ts = pd.read_csv(FIX / "r15_target_split.tsv", sep="\t")
+_lt = pd.read_csv(FIX / "r15_length_matched_by_target.tsv", sep="\t")
+for _gtag, _gm in (("CP", "CP125275"), ("LN", "LN828718")):
+    for _tg, _tl in (("focal", "focal contigs"), ("mito", "28 mitogenomes")):
+        for _filt, _ft in (("published", "pub"), ("bs50", "unf")):
+            _r = _ts[(_ts.genome.str.contains(_gm)) & (_ts.target == _tl) & (_ts["filter"] == _filt)].iloc[0]
+            add(f"tgt.{_gtag}.{_tg}.{_ft}.hits", f"{int(_r.noncore_hits)}/{int(_r.noncore_total)}", f"non-core CDS with a hit, {_tl}, {_filt} filter ({_gm})", "r15_target_split.tsv", "r15_target_split.py")
+            add(f"tgt.{_gtag}.{_tg}.{_ft}.core", f"{int(_r.core_hits)}/{int(_r.core_total)}", f"core CDS with a hit, {_tl}, {_filt} filter ({_gm})", "r15_target_split.tsv", "r15_target_split.py")
+            _p = float(_r.fisher_p_noncore_vs_core)
+            add(f"tgt.{_gtag}.{_tg}.{_ft}.p", sci(_p, 3) if _p < 0.001 else f"{_p:.3f}", f"Fisher, window-free, {_tl}, {_filt} filter ({_gm})", "r15_target_split.tsv", "r15_target_split.py")
+        _l = _lt[(_lt.genome.str.contains(_gm)) & (_lt.target == _tl)].iloc[0]
+        add(f"tgt.{_gtag}.{_tg}.lm_exp", f"{_l.expected_core_hits_length_matched:.1f}", f"length-matched expected core hits, {_tl} ({_gm})", "r15_length_matched_by_target.tsv", "r15_target_split.py")
+        add(f"tgt.{_gtag}.{_tg}.lm_p0", f"{_l.p_zero_core_hits:.2f}" if _l.p_zero_core_hits > 0.1 else (f"{_l.p_zero_core_hits:.3f}" if _l.p_zero_core_hits > 0.001 else sci(float(_l.p_zero_core_hits), 2)), f"Poisson P(0 core hits), {_tl} ({_gm})", "r15_length_matched_by_target.tsv", "r15_target_split.py")
+_a = _ts[(_ts.target == "all targets") & (_ts["filter"] == "published")]
+add("tgt.CP.mix", _a[_a.genome.str.contains("CP125275")].cds_hitting_only_this_class.iloc[0], "CP125275.1 CDS with a hit: focal only / mitogenome only / both", "r15_target_split.tsv", "r15_target_split.py")
+add("tgt.LN.mix", _a[_a.genome.str.contains("LN828718")].cds_hitting_only_this_class.iloc[0], "NZ_LN828718.1 CDS with a hit: focal only / mitogenome only / both", "r15_target_split.tsv", "r15_target_split.py")
+_ac = pd.read_csv(FIX / "r15_alignment_counts.tsv", sep="\t")
+_pf = _ac[_ac.set.str.contains("published")].iloc[0]
+add("tgt.n_aln_focal", int(_pf.focal_contigs), "census alignments passing the published filter, both chromosomes, to the focal contigs", "r15_alignment_counts.tsv", "r15_target_split.py")
+add("tgt.n_aln_mito", int(_pf.mitogenome_records), "census alignments passing the published filter, both chromosomes, to the 28 mitogenome records", "r15_alignment_counts.tsv", "r15_target_split.py")
+add("tgt.n_aln_total", int(_pf.total), "census alignments passing the published filter, both chromosomes", "r15_alignment_counts.tsv", "r15_target_split.py")
+add("tests.headline8.bonf_bound", "0.025", "Capsid (70% cut) Bonferroni bound: 1e-4 x total tabulated p-values, rounded up", "r14_headline_bonferroni.tsv", "r14_test_inventory.py")
+_nt = pd.read_csv(FIX / "r17_native_tga.tsv", sep="\t")
+add("native.tga", int(_nt.TGA.sum()), "TGA codons in stop-to-stop segments >=250 codons of QB326773.1 and MN542893.2 (crude native proxy)", "r17_native_tga.tsv", "r17_native_tga.py")
+add("native.trp", f"{int(_nt.TGA.sum() + _nt.TGG.sum()):,}", "TGA+TGG codons in those segments", "r17_native_tga.tsv", "r17_native_tga.py")
+add("native.share", f"{100 * _nt.TGA.sum() / (_nt.TGA.sum() + _nt.TGG.sum()):.1f}", "TGA share of Trp codons in those segments, %", "r17_native_tga.tsv", "r17_native_tga.py")
+add("native.min_codons", 250, "minimum length (codons) of the stop-to-stop segments used as the native proxy", "r17_native_tga.py", "r17_native_tga.py")
+add("data.all_mre_ncbi_mb", "480", "approximate size (MB) of data/moeniiplasma/all_mre_ncbi on disk (482 MB by du; 461.2 Mb of sequence)", "data/moeniiplasma/all_mre_ncbi", "-")
+add("withdrawn.capsid_pAU", "7e-49", "Capsid p_AU of the first analysis (7.0e-49), withdrawn: below the resolution of 10,000 RELL replicates", "audit/CHANGELOG.md F4", "-")
+_ex = pd.read_csv(FIX / "promoter_motif_counts.tsv", sep="\t"); _ex = _ex[_ex.dataset.str.startswith("EXCLUDED")].iloc[0]
+add("motif.excl.obs", int(_ex.observed), "motif copies in the excluded non-MRE assemblies", "promoter_motif_counts.tsv", "r4b_promoter_counts.py")
+add("motif.excl.exp", f"{_ex.expected_markov1:.1f}", "expected, first-order Markov, excluded non-MRE assemblies", "promoter_motif_counts.tsv", "r4b_promoter_counts.py")
+add("motif.excl.fold", f"{_ex.obs_over_exp_markov1:.1f}", "observed/expected, first-order Markov, excluded non-MRE assemblies", "promoter_motif_counts.tsv", "r4b_promoter_counts.py")
+add("win8.atpase_aa", 751, "length (aa) of the Win8 ATPase ORF on SRR11908123_149", "results/head_genes/04_fungal_head_gene_inventory.tsv", "scripts/04")
+add("win8.ka_other_median", "55.7", "median Logan k-mer abundance of the three other Win8 unitigs retrieved by the head-gene search", "r16_win8_check.tsv", "r16_win8_check.py")
+# Gyromitra circle ORF scan, Win8 check
+_gs = pd.read_csv(FIX / "r10_gyromitra_orf_scan.tsv", sep="\t")
+add("gyro.n_orfs", 24, "six-frame code-4 ORFs of >=80 aa on JBAMAC010000199.1 scanned against the 1,061-HMM panel", "r10_controls.out", "r10_controls.py")
+add("gyro.orfs_with_hit", int(_gs.orf.nunique()), "of which with any panel hit at E<=1e-3 (the ATPase, hits AAA families only)", "r10_gyromitra_orf_scan.tsv", "r10_controls.py")
+add("gyro.phi29_hits", int(_gs.pfam.astype(str).str.startswith("PF25622").sum()), "hits of any Gyromitra ORF to Phi29_MCP PF25622", "r10_gyromitra_orf_scan.tsv", "r10_controls.py")
+add("page.gyro_capsid_E", "4e-29", "E-value the conjecture page gives for the Gyromitra capsid against a phi29 Pfam capsid family", PG, "-")
+_w = pd.read_csv(FIX / "r16_win8_check.tsv", sep="\t")
+for _r in _w.itertuples():
+    add(f"win8.{_r.role}.id", f"{_r.pident:.1f}", f"% identity of the Win8 {_r.role} ORF to its best Moeniiplasma CDS ({_r.sseqid})", "r16_win8_check.tsv", "r16_win8_check.py")
+add("win8.ka", f"{_w.contig_ka.iloc[0]:.1f}", "Logan k-mer abundance of unitig SRR11908123_149", "r16_win8_check.tsv", "r16_win8_check.py")
+add("win8.ka_other", "55", "k-mer abundance of the other three Win8 head-gene unitigs (55.4, 55.7, 56.2; median 55.7)", "r16_win8_check.tsv", "r16_win8_check.py")
+add("win8.ka_ratio", f"{_w.ratio.iloc[0]:.1f}", "ratio of the unitig's abundance to that median", "r16_win8_check.tsv", "r16_win8_check.py")
+add("page.win8_identity", "32% and 39%", "amino acid identity of the 2015-Win8 portal and capsid to Moeniiplasma prophage proteins, as stated on the page", PG, "-")
+add("page.win8_depth", "7-10", "fold by which nuclear depth is lower than insert depth in 2015-Win8, as stated on the page", PG, "-")
+add("page.win8_reads", "124", "reads that cross the 2015-Win8 insert from one mitochondrial flank to the other, as stated on the page", PG, "-")
+add("page.win8_insert_kb", "18.0", "size of the 2015-Win8 head-gene insert (kb) on the page", PG, "-")
+add("page.tirmania_reads", "36 and 7", "Tirmania PacBio reads joining the capsid gene to nad4 (at least 36; 7 span the insert), as stated on the page", PG, "-")
+add("page.dnds", "0.3", "Goldman-Yang dN/dS criterion on the page (below 0.3 in at least three of four genes)", PG, "-")
+add("page.capsid_div", "18", "capsid gene divergence between Terfezia and Tirmania relative to silent sites (fold), as stated on the page", PG, "-")
+add("page.survey", "7 of 79", "Pezizales species with >=3 of 7 core phage genes on the page", PG, "-")
+add("page.pfam_E", "4e-29", "page: Gyromitra capsid vs phi29 Pfam capsid family", PG, "-")
+add("page.hhsearch_E", "1e-5", "page: portals and packaging ATPases vs phage-only profiles, E <=", PG, "-")
+# the PacBio read: plain BLASTX for comparison with the frameshift-aware alignment
+_pb = pd.read_csv(FIX / "r13_pacbio_blastx.tsv", sep="\t").iloc[0]
+add("pb.plain_blastx.id", f"{_pb.pident:.1f}", "plain BLASTX (code 4) identity of the nad4 alignment, %", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+add("pb.plain_blastx.aa", int(_pb.length), "plain BLASTX aligned aa", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+add("pb.plain_blastx.coords", f"{int(_pb.qstart)}-{int(_pb.qend)}", "plain BLASTX read positions", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+add("pb.plain_blastx.E", f"{_pb.evalue:.2e}".replace("e-0", "e-"), "plain BLASTX E-value", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+add("pb.plain_blastx.bits", f"{_pb.bitscore:.1f}", "plain BLASTX bit score", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+# T. shii 'circle' = three Logan contigs
+add("tsh.n_contigs", 3, "Logan contigs that make up the T. shii 'circle' in the first analysis", "results/raw_verification/tuber_shii_panel_ref.fna", "r4b_promoter_counts.py")
+add("tsh.page_circle_bp", "17,218", "length of the T. shii free circle stated on the conjecture page (not reconstructed here)", "conjectures.claude.com/genome-gazing/158", "-")
+for _i, (_ctg, _l) in enumerate((("SRR41478672_2035", 6822), ("SRR41478672_4207", 6939), ("SRR41478672_8794", 2097))):
+    add(f"tsh.contig{_i}.bp", f"{_l:,}", f"length of Logan contig {_ctg} (bp)", "results/raw_verification/tuber_shii_panel_ref.fna", "r4b_promoter_counts.py")
+
+# ---------------------------------------------------------------- sums and values quoted from the conjecture page
+_sd = _rb[(_rb.family.str.startswith("Capsid_fam1")) & (_rb.model == "LG+F+G4") & (~_rb.variant.str.contains("gap")) & (~_rb.variant.str.contains("frag"))]
+add("au11.Capsid.seed_p_max", sci(float(_sd.p_AU.max()), 2), "Capsid: largest p_AU over the six RELL seeds (one alignment and model)", "r11_au_robustness.tsv", "r11_au_robustness.py")
+add("au11.Capsid.seed_p_min", sci(float(_sd.p_AU.min()), 2), "Capsid: smallest p_AU over the six RELL seeds (one alignment and model)", "r11_au_robustness.tsv", "r11_au_robustness.py")
+add("mk.pez23.fold_range", "47-69", "range of observed/expected for the motif in the 23 genomes over Markov orders 1, 3 and 5 (46.9, 59.4, 69.1)", "r12_motif_markov.tsv", "r12_motif_markov.py")
+add("au.bound", "1e-4", "p_AU values below this are quoted as bounds: 10,000 RELL replicates cannot resolve them", "r11_au_robustness.tsv", "r11_au_robustness.py")
+PG = "conjectures.claude.com/genome-gazing/158 (read 2026-12-20)"
+add("page.ont_ge10kb", "0.4%, 2.4%, 43%", "share of Nanopore reads >=10 kb for the circle, mitochondrial and nuclear sets, as stated on the conjecture page", PG, "-")
+add("page.tm_gyro_capsid", "0.80", "TM-score of the Gyromitra capsid model against phi29 6QYD, as stated on the conjecture page", PG, "-")
+add("page.motif_expected", "0.02", "expected copies of the motif on the page's T. shii circle (third-order Markov), as stated on the page", PG, "-")
+add("page.unrooted_AU", "P<0.005", "single-clade rejection (AU, LG+F+G4) on unrooted trees, as stated on the page", PG, "-")
 
 # ---------------------------------------------------------------- rounded forms, labels, withdrawn values, script constants
 for key, nm in (("moen2", "Moeniiplasma, 2 chromosomes"), ("tsh_nuc", "T. shii nuclear"), ("tuber_mt", "Tuber mtDNA panel")):

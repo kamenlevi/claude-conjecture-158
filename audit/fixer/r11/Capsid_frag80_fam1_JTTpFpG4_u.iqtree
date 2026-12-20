@@ -1,0 +1,124 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Input file name: /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r3/Capsid_frag80_fam1.linsi.aln.faa
+Type of analysis: tree reconstruction
+Random seed number: 20261220
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 8 sequences with 425 amino-acid sites
+Number of constant sites: 153 (= 36% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 153 (= 36% of all sites)
+Number of parsimony informative sites: 160
+Number of distinct site patterns: 335
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0348
+  pi(R) = 0.0420
+  pi(N) = 0.0721
+  pi(D) = 0.0544
+  pi(C) = 0.0141
+  pi(Q) = 0.0388
+  pi(E) = 0.1403
+  pi(G) = 0.0370
+  pi(H) = 0.0199
+  pi(I) = 0.0768
+  pi(L) = 0.0768
+  pi(K) = 0.1247
+  pi(M) = 0.0083
+  pi(F) = 0.0373
+  pi(P) = 0.0341
+  pi(S) = 0.0529
+  pi(T) = 0.0500
+  pi(W) = 0.0170
+  pi(Y) = 0.0355
+  pi(V) = 0.0330
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.1374
+
+ Category  Relative_rate  Proportion
+  1         0.1635         0.2500
+  2         0.5145         0.2500
+  3         1.0195         0.2500
+  4         2.3025         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -4469.4752 (s.e. 133.2911)
+Unconstrained log-likelihood (without tree): -2399.2867
+Number of free parameters (#branches + #model parameters): 33
+Akaike information criterion (AIC) score: 9004.9503
+Corrected Akaike information criterion (AICc) score: 9010.6894
+Bayesian information criterion (BIC) score: 9138.6693
+
+Total tree length (sum of branch lengths): 3.3821
+Sum of internal branch lengths: 1.1214 (33.1575% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'FUNGAL_Gyromitra_circle' is drawn at root
+
++--------------FUNGAL_Gyromitra_circle
+|
+|                                     +-------------------FUNGAL_Terfezia_boudieri
+|                     +---------------|
+|                     |               +-----FUNGAL_Picoa_sp
+|   +-----------------|
+|   |                 |      +--MRE_NUCC_CP125275_1_162092
+|   |                 +------|
+|   |                        +----------------MRE_NUCC_CP125274_1_326008
++---|
+|   +-------FUNGAL_Tuber_shii_circle
+|
+|   +---------MRE_GCA_001017685_1_22865
++---|
+    +-----------------------MRE_GCA_001017685_1_4590
+
+Tree in newick format:
+
+(FUNGAL_Gyromitra_circle:0.3234835645,(((FUNGAL_Terfezia_boudieri:0.4311450012,FUNGAL_Picoa_sp:0.1288464498):0.3561659153,(MRE_NUCC_CP125275_1_162092:0.0800227162,MRE_NUCC_CP125274_1_326008:0.3692896003):0.1698861917):0.3907898783,FUNGAL_Tuber_shii_circle:0.1750893666):0.1034074634,(MRE_GCA_001017685_1_22865:0.2275177853,MRE_GCA_001017685_1_4590:0.5252987328):0.1011751496);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r11/Capsid_frag80_fam1_JTTpFpG4_u.treefile -m "JTT+F+G4{1.1374}" --length 425
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r3/Capsid_frag80_fam1.linsi.aln.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r3/Capsid_frag80_fam1.linsi.aln.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 20 19:29:08 2026
+Total CPU time used: 8.64742 seconds (0h:0m:8s)
+Total wall-clock time used: 8.72377 seconds (0h:0m:8s)
+

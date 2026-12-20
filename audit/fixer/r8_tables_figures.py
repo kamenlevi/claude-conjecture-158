@@ -148,7 +148,7 @@ axA = fig.add_subplot(gs[0, 0])
 genomes = [f"Moeniiplasma\nCP125275.1\n({int(s1.total_cds[0])} CDS)", f"Ca. Moeniiplasma\nNZ_LN828718.1\n({int(s1.total_cds[1])} CDS)"]
 x = np.arange(2); w = 0.25
 pp, re_, co = s1.prophage_pct.values, s1.all_nonprophage_pct.values, s1.core_housekeeping_pct.values
-axA.bar(x - w, pp, w, label="Declared mobile-element windows", color="#D95F02", edgecolor="black", lw=0.7)
+axA.bar(x - w, pp, w, label="Declared head-gene-block windows", color="#D95F02", edgecolor="black", lw=0.7)
 axA.bar(x, re_, w, label="All CDS outside the windows", color="#7570B3", edgecolor="black", lw=0.7)
 axA.bar(x + w, co, w, label="Core housekeeping CDS\n(coverage-filtered hits)", color="#1B9E77", edgecolor="black", lw=0.7)
 for i, r in enumerate(s1.itertuples()):
@@ -160,7 +160,7 @@ for i, r in enumerate(s1.itertuples()):
     axA.plot([x[i] - w, x[i] - w, x[i] + w, x[i] + w], [y_top - 2, y_top, y_top, y_top - 2], color="black", lw=0.9)
     axA.text(x[i], y_top + 1.2, f"Fisher p = {r.fisher_p_vs_core:.1e}\n[unfiltered {r.fisher_p_vs_core_unfiltered:.1e}]", ha="center", va="bottom", fontsize=6.8, fontweight="bold")
 axA.set_xticks(x); axA.set_xticklabels(genomes)
-axA.set_ylabel("% of Moeniiplasma CDS with a hit in\nPezizales mitochondrial DNA"); axA.set_ylim(0, 135)
+axA.set_ylabel("% of Moeniiplasma CDS with a hit on focal contigs\nor in 28 Pezizales mitogenome records"); axA.set_ylim(0, 135)
 axA.set_yticks([0, 20, 40, 60, 80])
 axA.legend(loc="upper right", frameon=True, facecolor="white", framealpha=0.92, fontsize=6.6, title="[ ] = same test without the coverage filter", title_fontsize=6.3)
 axA.set_title("A. Hits inside declared windows vs\ncore housekeeping CDS", loc="left", pad=8)
@@ -177,12 +177,12 @@ axB.text(cargo_pct / 2, 1, f"{ct}/{ct+cg} ({cargo_pct:.1f}% TGA)", ha="center", 
 axB.text(101.5, 0, f"{n_shat}/{n_shat_tot} Portal/Capsid/\nATPase ORFs truncated\nto <75% under Code 1", va="center", ha="left", fontsize=6.8, color="#880E4F", fontweight="bold")
 axB.text(101.5, 1, f"{int((c_ok.shattered_by_nuclear_code=='YES').sum())}/{len(c_ok)} truncated\nto <75% under Code 1", va="center", ha="left", fontsize=6.8, color="#880E4F", fontweight="bold")
 axB.set_yticks([0, 1]); axB.set_yticklabels(cats, fontsize=7.4)
-axB.set_xlabel("Tryptophan codons (%) in ORFs inside Pezizales mtDNA / free circles"); axB.set_xlim(0, 135); axB.set_ylim(-0.6, 1.8)
+axB.set_xlabel("Tryptophan codons (%) in Morchella cargo ORFs / head-gene ORFs of five fungi"); axB.set_xlim(0, 135); axB.set_ylim(-0.6, 1.8)
 axB.legend(loc="upper center", ncol=1, frameon=True, facecolor="white", fontsize=7.0)
-axB.set_title("B. TGA is the dominant Trp codon (Code 4)", loc="left", pad=8)
+axB.set_title("B. TGA and TGG among Trp codons (code 4)", loc="left", pad=8)
 
 axC = fig.add_subplot(gs[1, :])
-sp_order = [("Gyromitra_circle", "Gyromitra sp. (13.3 kb free circle)"), ("Tuber_shii_circle", "Tuber shii (15.9 kb free circle, 3 contigs)"),
+sp_order = [("Gyromitra_circle", "Gyromitra sp. (13,367-bp contig)"), ("Tuber_shii_circle", "Tuber shii (3 Logan contigs, 15.9 kb)"),
             ("Terfezia_boudieri", "Terfezia boudieri (contig ML121749.1)"), ("Picoa_sp", "Picoa sp. (contig JBISWP010000003.1)"),
             ("Tirmania_nivea", "Tirmania nivea (contig WHUY01000373.1)"), ("Pseudorhizina_sp", "Pseudorhizina sp. (contig JBAMAG010000634.1)"),
             ("Morchella_Win8", "Morchella 2015-Win8 (contig SRR11908123_149): EXCLUDED")]
@@ -203,14 +203,14 @@ for i in range(len(sp_order)):
     for j in range(len(roles)):
         axC.text(j, i, lab[i][j], ha="center", va="center", fontsize=7.2, color={0: "#546E7A", 1: "#6D4C41", 2: "#0D3B16", 3: "#37474F"}[grid[i, j]], fontweight="bold" if grid[i, j] == 2 else "normal")
 axC.axhline(1.5, color="#1565C0", lw=2.0, ls="--"); axC.axhline(5.5, color="#546E7A", lw=1.6, ls=":")
-axC.text(3.52, 0.5, "free\ncircles", color="#1565C0", fontweight="bold", fontsize=8.0, va="center", ha="left")
-axC.text(3.52, 3.5, "contigs with\nmt flanks", color="#BF360C", fontweight="bold", fontsize=8.0, va="center", ha="left")
+axC.text(3.52, 0.5, "no mt\njunction\nfound", color="#1565C0", fontweight="bold", fontsize=8.0, va="center", ha="left")
+axC.text(3.52, 3.5, "named\ncontigs", color="#BF360C", fontweight="bold", fontsize=8.0, va="center", ha="left")
 axC.text(3.52, 6.0, "excluded\n(see text)", color="#37474F", fontweight="bold", fontsize=8.0, va="center", ha="left")
 axC.set_xticks(range(4)); axC.set_xticklabels(["Portal\n(putative)", "Scaffold\n(putative)", "Major capsid\n(putative)", "AAA+ ATPase\n(putative packaging)"])
 axC.set_yticks(range(len(sp_order))); axC.set_yticklabels([l for _, l in sp_order])
 axC.set_xticks(np.arange(-0.5, 4, 1), minor=True); axC.set_yticks(np.arange(-0.5, len(sp_order), 1), minor=True)
 axC.grid(which="minor", color="white", linestyle="-", linewidth=1.8); axC.tick_params(which="minor", bottom=False, left=False)
-axC.set_title("C. Head-gene ORFs by length criterion (labels assigned from Conjecture #158; no Pfam support, see text)", loc="left", pad=8)
+axC.set_title("C. Head-gene ORFs by length criterion (roles from Conjecture #158 and the first analysis; not confirmed by our Pfam scan, see text)", loc="left", pad=8)
 fig.subplots_adjust(left=0.24, right=0.88, top=0.94, bottom=0.07)
 for ext in ("png", "pdf"): fig.savefig(FIG / f"fig1_enrichment_and_head_gene_inventory.{ext}", dpi=300, bbox_inches="tight")
 plt.close(fig)
@@ -272,7 +272,8 @@ for role, fm, nn in ordr:
     r = au_pr[au_pr.family == fm].iloc[0]; labs.append(f"{role}\n{nn}"); vals.append(r.deltaL); pvs.append(r.p_AU)
 yy = np.arange(len(labs))[::-1] + 1
 axB.barh(yy, vals, height=0.5, color=["#1E88E5", "#D81B60", "#F48FB1"], edgecolor="black", lw=0.7)
-for y_, v_, p_ in zip(yy, vals, pvs): axB.text(v_ * 1.06, y_, f"$\\Delta$lnL={v_:.1f}\np$_{{AU}}$={p_:.1e}", va="center", fontsize=6.8, fontweight="bold")
+pfmt = lambda p_: "<1e-4 (bound)" if p_ < 1e-4 else f"{p_:.1e}"
+for y_, v_, p_ in zip(yy, vals, pvs): axB.text(v_ * 1.06, y_, f"$\\Delta$lnL={v_:.1f}\np$_{{AU}}$={pfmt(p_)}", va="center", fontsize=6.8, fontweight="bold")
 axB.barh([0], [0.0001], color="white"); axB.text(2.0, 0, "ATPase: not testable\n(4 paralogous families;\nno family has 2 fungal\nlineages + 2 MRE)", va="center", fontsize=6.8, color="#E65100", fontweight="bold")
 sup = {"Portal": shipped_au[shipped_au.role == "Portal"].deltaL.iloc[0], "Capsid": shipped_au[shipped_au.role == "Capsid"].deltaL.iloc[0], "ATPase": shipped_au[shipped_au.role == "ATPase"].deltaL.iloc[0]}
 axB.set_yticks(list(yy) + [0]); axB.set_yticklabels(labs + ["ATPase"]); axB.set_xscale("log"); axB.set_xlim(1, 900); axB.set_ylim(-0.6, 3.6)
@@ -283,10 +284,10 @@ trees = [("Portal", "C", "Portal_fam1", "Portal (5F+4M, pruned)"), ("Capsid", "D
 for idx, (role, letter, fm, ttl) in enumerate(trees):
     r = au_pr[au_pr.family == fm].iloc[0]
     draw_tree(fig.add_subplot(gs[1, idx]), FIX / "r3" / f"{fm}_unconstrained.treefile", f"{letter}. {ttl}",
-              f"Fungal monophyly rejected:\n$\\Delta$lnL = {r.deltaL:.1f}, p$_{{AU}}$ = {r.p_AU:.1e}")
+              f"Fungal monophyly rejected:\n$\\Delta$lnL = {r.deltaL:.1f}, p$_{{AU}}$ = {pfmt(r.p_AU)}")
 draw_tree(fig.add_subplot(gs[1, 2]), PHY / "ATPase_mre_unconstrained.treefile", "E. ATPase (unpruned panel, as shipped)",
           "Panel spans 4 AAA+ families at a 40%-identity\nsingle-linkage cut (Table S4b); not an\northolog tree, so no AU claim")
-fig.legend(handles=[mpatches.Patch(color="#D81B60", label="Fungal mitochondrial / free-circle sequences"), mpatches.Patch(color="#1565C0", label="Moeniiplasma / MRE endobacterial sequences")],
+fig.legend(handles=[mpatches.Patch(color="#D81B60", label="Fungal head-gene sequences"), mpatches.Patch(color="#1565C0", label="Moeniiplasma / MRE endobacterial sequences")],
            loc="lower center", ncol=2, frameon=True, facecolor="white", bbox_to_anchor=(0.5, 0.005))
 fig.subplots_adjust(left=0.07, right=0.98, top=0.94, bottom=0.08)
 for ext in ("png", "pdf"): fig.savefig(FIG / f"fig2_saturation_and_pruned_phylogenies.{ext}", dpi=300, bbox_inches="tight")

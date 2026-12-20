@@ -68,7 +68,7 @@ rows = []
 for role in ["ATPase", "Capsid", "Scaffold", "Portal"]:
     a, b, n, st = fwd(terf.loc[role, "oid"])
     assert n == int(terf.loc[role, "len_aa"]), (role, n)
-    lab = f"{role}\n{n} aa" + (f"\n{int(terf.loc[role,'n_tga'])} TGA" if role == "ATPase" else "")
+    lab = f"{role}\n{n} aa" + (f", {int(terf.loc[role,'n_tga'])} TGA" if role == "ATPase" else "")
     rows.append(dict(feature=role, start_bp=a, end_bp=b, aa=n, strand=st, source="Code-4 ORF store, oid=" + terf.loc[role, "oid"],
                      label=lab, color=colors[role]))
 # recombinase (XerC/XerD-like) = best-scoring recombinase hit on this contig
@@ -117,8 +117,7 @@ for a, b in mt_iv: cov_mt[a - 1:b] = True
 # ----------------------------------------------------------------------------------------------------------
 # 3. RNA-contig coverage (as in scripts/08), plus per-region coverage fractions for the caption
 # ----------------------------------------------------------------------------------------------------------
-df_rna = pd.read_csv(RAW / "terfezia_logan_rna_vs_ML121749.tsv", sep="\t",
-                     names=["qseqid", "sseqid", "pident", "alen", "qlen", "sstart", "send", "ev", "bs"])
+df_rna = pd.read_csv(FIX / "r13_rna_contigs_vs_ML121749.tsv", sep="\t")      # r13_adhoc_reruns.py (megablast, E<=1e-10); replaces the archived 38-row table
 cov = np.zeros(L)
 for _, r in df_rna.iterrows():
     a, b = sorted((int(r.sstart), int(r.send))); cov[max(0, a - 1):min(L, b)] += 1
@@ -153,11 +152,11 @@ parts["cmedians"].set_color("black"); parts["cmedians"].set_linewidth(1.8)
 for i, (arr, col) in enumerate([(circ_lens, vcols[0]), (mt_lens, vcols[1]), (nuc_lens, vcols[2])]):
     axA.text(i, np.log10(np.median(arr)) + 0.08, f"median {np.median(arr):.0f} bp", ha="center", va="bottom", fontsize=7.4, fontweight="bold", color=col)
 axA.plot([0, 0, 1, 1], [4.18, 4.24, 4.24, 4.18], color="black", lw=0.9)
-axA.text(0.5, 4.26, f"circle vs mtDNA: p = {p_cm:.2f}\n(not significant; n small)", ha="center", va="bottom", fontsize=7.2, color="#1565C0", fontweight="bold")
+axA.text(0.5, 4.26, f"T. shii contigs vs mtDNA: p = {p_cm:.2f}\n(not significant; n small)", ha="center", va="bottom", fontsize=7.2, color="#1565C0", fontweight="bold")
 axA.plot([0, 0, 2, 2], [4.62, 4.68, 4.68, 4.62], color="black", lw=0.9)
-axA.text(1.0, 4.70, f"circle vs nuclear: MWU p = {p_cn:.1e}", ha="center", va="bottom", fontsize=7.4, color="#AD1457", fontweight="bold")
+axA.text(1.0, 4.70, f"T. shii contigs vs nuclear: MWU p = {p_cn:.1e}", ha="center", va="bottom", fontsize=7.4, color="#AD1457", fontweight="bold")
 axA.set_xticks([0, 1, 2])
-axA.set_xticklabels([f"Free circle\n(n={len(circ_lens)})", f"Host mtDNA\n(n={len(mt_lens)})", f"Nuclear 2.5 Mb\n(n={len(nuc_lens)})"])
+axA.set_xticklabels([f"T. shii 3 contigs\n(n={len(circ_lens)})", f"Host mtDNA\n(n={len(mt_lens)})", f"Nuclear 2.5 Mb\n(n={len(nuc_lens)})"])
 axA.set_yticks([2.5, 3.0, 3.5, 4.0, 4.5]); axA.set_yticklabels(["316 bp", "1 kb", "3.2 kb", "10 kb", "31.6 kb"])
 axA.set_ylim(2.15, 5.15); axA.set_ylabel("Nanopore read length (log10 scale)")
 axA.set_title("A. Tuber shii Nanopore read lengths (SRR41478670)", loc="left", pad=8)
@@ -166,9 +165,9 @@ axA.set_title("A. Tuber shii Nanopore read lengths (SRR41478670)", loc="left", p
 axB = fig.add_subplot(gs[0, 1])
 df_tet = pd.read_csv(RES / "phylogeny/06_clean_tetranucleotide_similarity.tsv", sep="\t")
 cols_show = ["Host_mt_Tuber_calosporum", "Host_mt_Tuber_panzhihuan", "Moen_CP125275_prophage", "Moen_CP125275_chrom", "Moen_LN828718_chrom"]
-col_lbls = ["Tuber cal.\nmtDNA", "Tuber pan.\nmtDNA", "Moen. CP125\nprophage", "Moen. CP125\nchrom.", "Moen. LN828\nchrom."]
-row_lbls = [f"Gyromitra circle ({df_tet.iloc[0]['gc_pct']:.1f}% GC)", f"Tuber shii circle ({df_tet.iloc[1]['gc_pct']:.1f}% GC)",
-            f"Terfezia phage ({df_tet.iloc[2]['gc_pct']:.1f}% GC)", f"Picoa phage ({df_tet.iloc[3]['gc_pct']:.1f}% GC)",
+col_lbls = ["Tuber cal.\nmtDNA", "Tuber pan.\nmtDNA", "Moen. CP125\n154-166 kb", "Moen. CP125\nchrom.", "Moen. LN828\nchrom."]
+row_lbls = [f"Gyromitra contig ({df_tet.iloc[0]['gc_pct']:.1f}% GC)", f"Tuber shii 3 contigs ({df_tet.iloc[1]['gc_pct']:.1f}% GC)",
+            f"Terfezia head-gene contig ({df_tet.iloc[2]['gc_pct']:.1f}% GC)", f"Picoa head-gene contig ({df_tet.iloc[3]['gc_pct']:.1f}% GC)",
             f"Tuber nuclear ctrl ({df_tet.iloc[4]['gc_pct']:.1f}% GC)"]
 mat = df_tet[cols_show].values
 im = axB.imshow(mat, cmap="YlGnBu", vmin=0.78, vmax=0.985, aspect="auto")
@@ -184,7 +183,7 @@ axB.set_title("B. 256-mer composition similarity", loc="left", pad=8)
 axC = fig.add_subplot(gs[1, :])
 xs = np.arange(L) / 1000.0
 axC.fill_between(xs, 0, cov, color="#26A69A", alpha=0.45, step="mid",
-                 label=f"Logan RNA-library contigs at 100% identity (SRR4051876; n = {len(df_rna)}); {whole}% of the contig covered, depth ~1")
+                 label=f"RNA-library contigs (SRR4051876; n = {df_rna.qseqid.nunique()}); {whole}% covered, depth ~1")
 axC.plot(xs, cov, color="#00695C", lw=1.0)
 for r, rw in zip(rows, boxes.itertuples()):
     g0, g1 = rw.start_bp / 1000, rw.end_bp / 1000
@@ -206,15 +205,15 @@ axC.legend(loc="upper left", frameon=True, facecolor="white", fontsize=7.2)
 mot = pd.read_csv(FIX / "promoter_motif_counts.tsv", sep="\t").set_index("dataset")
 pez = mot.loc["23 distinct Pezizales mitogenomes (duplicates removed)"]
 mre = mot.loc["All genuine Mollicutes/MRE assemblies (R4 filtered set, 14 files)"]
-pbt = pd.read_csv(RAW / "tirmania_pb_vs_mtprots.tsv", sep="\t", header=None)
-pbt = pbt[pbt[0].astype(str).str.contains("23354")]
-nad4_E = float(pbt.iloc[:, 6].min())   # col 6 = E-value of the single tblastx/blastx row for this read
+pbt = pd.read_csv(FIX / "r13_pacbio_diamond_F15.tsv", sep="\t")                # r13_adhoc_reruns.py (DIAMOND blastx -F 15, code 4)
+pbt = pbt[pbt.qseqid.astype(str).str.contains("23354")]
+nad4_E = float(pbt.evalue.min())
 read_len = int(str(pbt.iloc[0, 0]).split("len=")[1])
-callout = ("Independent raw-data observations:\n"
-           f"• Tirmania PacBio read SRR8529727.23354 ({read_len/1000:.1f} kb): nad4 hit (E = {nad4_E:.2e}) and a\n  segment of the phage-block contig WHUY01000373.1 on one read\n"
-           f"• mt-promoter 12-mer TTCTATAAGTAA: {int(pez.observed)} copies in 23 Pezizales mitogenomes\n"
-           f"  ({pez.expected_markov1:.1f} expected by composition, {pez.obs_over_exp_markov1:.0f}x); {int(mre.observed)} in {mre.length_bp/1e6:.1f} Mb of MRE genomes\n"
-           f"  ({mre.expected_markov1:.1f} expected); 1 copy on each free circle")
+callout = ("Raw-data observations:\n"
+           f"• Tirmania PacBio read SRR8529727.23354 ({read_len/1000:.1f} kb): nad4 hit (E = {nad4_E:.2e}) and a\n  segment of the head-gene contig WHUY01000373.1 on one read\n"
+           f"• 12-mer TTCTATAAGTAA (chosen post hoc): {int(pez.observed)} copies in 23 Pezizales mitogenomes\n"
+           f"  ({pez.expected_markov1:.1f} expected, order-1 null, {pez.obs_over_exp_markov1:.0f}x); {int(mre.observed)} in {mre.length_bp/1e6:.1f} Mb of MRE genomes\n"
+           f"  ({mre.expected_markov1:.1f} expected); 1 copy on the Gyromitra contig and on the T. shii contigs")
 axC.text(0.99, 0.97, callout, transform=axC.transAxes, va="top", ha="right", fontsize=6.9,
          bbox=dict(boxstyle="round,pad=0.4", facecolor="#E8F5E9", edgecolor="#2E7D32", lw=0.9))
 axC.set_title("C. Head-gene ORFs, homology and RNA-library contig coverage on ML121749.1 (coverage is not ORF-specific)", loc="left", pad=8)

@@ -1,0 +1,13 @@
+filter	scope	reference	n_core	core_hits	core_median_aa	noncore_median_aa	expected_core_hits_length_matched	p_zero_core_hits
+published	pooled	all non-core CDS	231	0	241.0	160.0	15.24	2.4178833938280723e-07
+published	pooled	non-core CDS outside windows	231	0	241.0	160.0	10.84	1.9618864337859136e-05
+published	CP125275.1	all non-core CDS	125	0	262.0	140.0	9.58	6.900891681612757e-05
+published	CP125275.1	non-core CDS outside windows	125	0	262.0	140.0	6.52	0.0014774359035239694
+published	NZ_LN828718.1	all non-core CDS	106	0	220.0	184.0	5.59	0.0037526760341748673
+published	NZ_LN828718.1	non-core CDS outside windows	106	0	220.0	184.0	4.2	0.014924541744574596
+bs50	pooled	all non-core CDS	231	2	241.0	160.0	15.58	1.7194138294291287e-07
+bs50	pooled	non-core CDS outside windows	231	2	241.0	160.0	11.19	1.3822490570584081e-05
+bs50	CP125275.1	all non-core CDS	125	1	262.0	140.0	9.58	6.900891681612757e-05
+bs50	CP125275.1	non-core CDS outside windows	125	1	262.0	140.0	6.52	0.0014774359035239694
+bs50	NZ_LN828718.1	all non-core CDS	106	1	220.0	184.0	5.85	0.002870118311866484
+bs50	NZ_LN828718.1	non-core CDS outside windows	106	1	220.0	184.0	4.48	0.011323583111120148

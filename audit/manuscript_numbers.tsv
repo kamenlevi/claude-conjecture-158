@@ -454,22 +454,26 @@ tnf.Gyromitra.gc	31.7	Gyromitra GC	results/phylogeny/06_clean_tetranucleotide_si
 tnf.Terfezia.gc	31.4	Terfezia GC	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
 tnf.Picoa.gc	33.3	Picoa GC	results/phylogeny/06_clean_tetranucleotide_similarity.tsv	scripts/06
 pb.read_len	7,900	PacBio read length (bp)	results/raw_verification/tirmania_spanning_pacbio.fna	r9_numbers.py
-pb.nad4.id	50.3	% aa identity to T. calosporum NAD4	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
-pb.nad4.aa	326	aligned aa	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
-pb.nad4.bits	196	bitscore	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
-pb.nad4.E	1.65e-56	E-value	tirmania_pb_vs_mtprots.tsv	ad hoc blastx (archived output)
+pb.nad4.id	50.3	% aa identity to T. calosporum NAD4	r13_pacbio_diamond_F15.tsv	r13_adhoc_reruns.py
+pb.nad4.aa	326	aligned aa	r13_pacbio_diamond_F15.tsv	r13_adhoc_reruns.py
+pb.nad4.bits	196	bitscore	r13_pacbio_diamond_F15.tsv	r13_adhoc_reruns.py
+pb.nad4.E	1.65e-56	E-value	r13_pacbio_diamond_F15.tsv	r13_adhoc_reruns.py
 pb.read_len_check	7,900	length of read SRR8529727.23354 (bp)	tirmania_spanning_pacbio.fna	r9_numbers.py
 pb.contig_len	6,156	WHUY01000373.1 length (bp)	data/contigs/Tirmania_WHUY373_WHUY01000373.1.fna	r9_numbers.py
-pb.nad4_read_coords	663-1630	read positions of the nad4 blastx alignment	results/raw_verification/tirmania_pb_vs_mtprots.tsv	none (ad hoc blastx, archived)
+pb.nad4_read_coords	663-1630	read positions of the nad4 blastx alignment	r13_pacbio_diamond_F15.tsv	r13_adhoc_reruns.py
 withdrawn.conserved_Trp	14/15, 15/18	typed conserved-Trp-column TGA fractions (Portal, Capsid) in the original text; no script	manuscript/manuscript.tex (original)	none
 pb.contig_aln_read_coords	6278-7879	read coordinates of the contig alignment	recomputed here	r9_numbers.py
 pb.contig_aln_contig_coords	1-1549	contig coordinates of the alignment	recomputed here	r9_numbers.py
 pb.contig_aln_bp	1650	best blastn alignment of the read to WHUY01000373.1 (bp)	recomputed here	r9_numbers.py
 pb.contig_aln_id	88.4	% identity of that alignment	recomputed here	r9_numbers.py
 pb.contig_mt_homology_bp	0	blastn hits (word 11, E<=1e-10) of WHUY01000373.1 to the 23 distinct mitogenomes (0 = none)	recomputed here	r9_numbers.py
-rna.n_contigs	38	Logan RNA contigs aligned to ML121749.1	terfezia_logan_rna_vs_ML121749.tsv	ad hoc blastn (archived output)
-rna.n_100pct	38	at 100.000% identity	terfezia_logan_rna_vs_ML121749.tsv	ad hoc blastn (archived output)
-rna.whole_cov	48.7	% of the 20,850-bp contig covered by the 38 contigs	recomputed here	r9_numbers.py
+rna.n_alignments	45	Logan RNA-library alignments to ML121749.1 (E<=1e-10)	r13_rna_contigs_vs_ML121749.tsv	r13_adhoc_reruns.py
+rna.n_contigs	43	distinct Logan RNA contigs aligned to ML121749.1	r13_rna_contigs_vs_ML121749.tsv	r13_adhoc_reruns.py
+rna.n_100pct	41	of which best alignment at 100.000% identity	r13_rna_contigs_vs_ML121749.tsv	r13_adhoc_reruns.py
+rna.min_pident	91.2	lowest identity of a best alignment (%)	r13_rna_contigs_vs_ML121749.tsv	r13_adhoc_reruns.py
+rna.first_analysis_n	38	RNA contigs in the first analysis (archived table; not reproducible: minimum alignment 66 bp, tool unknown)	results/raw_verification/terfezia_logan_rna_vs_ML121749.tsv	none
+rna.first_analysis_cov	48.7	coverage reported in the first-analysis table (%)	results/raw_verification/terfezia_logan_rna_vs_ML121749.tsv	none
+rna.whole_cov	49.2	% of the 20,850-bp contig covered by the RNA contig alignments	recomputed here	r9_numbers.py
 rna.contig_len	20,850	ML121749.1 length (bp)	data/contigs/Terfezia_ML121749_ML121749.1.fna	r9_numbers.py
 rna.cov.ATPase	38.7	% of feature covered	fig3_panelC_coordinates.tsv	r5_fig3.py
 fig3.ATPase.start_bp	1875	start bp	fig3_panelC_coordinates.tsv	r5_fig3.py
@@ -532,6 +536,283 @@ S2a.integrated_taxa	4	integrated-mtDNA taxa in Table S2a (Terfezia, Picoa, Tirma
 S1.declared_windows	3	declared windows: two on CP125275.1, one on NZ_LN828718.1	TableS1_revised.tsv	r1_tableS1.py
 r3.dup_collapse_id	95	near-duplicate MRE sequences above this % identity were to be collapsed (none were)	r3_pruned_au.py	r3_pruned_au.py
 r3.min_shared_columns	50	minimum shared alignment columns for a pairwise identity	r3_pruned_au.py	r3_pruned_au.py
+decoy.reversed.hits_all	0	CDS with a hit (published and unfiltered, both chromosomes) from reversed decoy queries	r10_decoy_summary.tsv	r10_controls.py
+decoy.shuffled.hits_all	0	CDS with a hit (published and unfiltered, both chromosomes) from shuffled decoy queries	r10_decoy_summary.tsv	r10_controls.py
+decoy.n_queries	1414	decoy queries = all Moeniiplasma CDS of the two chromosomes	r10_decoy_summary.tsv	r10_controls.py
+decoy.real_cds_with_hit_CP	44	CDS of CP125275.1 with a published-filter hit (all regions)	r10_decoy_summary.tsv	r10_controls.py
+decoy.real_cds_with_hit_LN	28	CDS of NZ_LN828718.1 with a published-filter hit (all regions)	r10_decoy_summary.tsv	r10_controls.py
+lm.CP.out.expected	6.5	length-matched expected core hits (CP125275.1, reference: non-core CDS outside windows, published filter)	r10_length_matched.tsv	r10_controls.py
+lm.CP.out.p0	1.5e-3	Poisson P(0 core hits) (CP125275.1, reference: non-core CDS outside windows)	r10_length_matched.tsv	r10_controls.py
+lm.CP.core_median_aa	262	median length of core CDS, aa (CP125275.1)	r10_length_matched.tsv	r10_controls.py
+lm.CP.noncore_median_aa	140	median length of non-core CDS, aa (CP125275.1)	r10_length_matched.tsv	r10_controls.py
+lm.CP.all.expected	9.6	length-matched expected core hits (CP125275.1, reference: all non-core CDS, published filter)	r10_length_matched.tsv	r10_controls.py
+lm.CP.all.p0	6.9e-5	Poisson P(0 core hits) (CP125275.1, reference: all non-core CDS)	r10_length_matched.tsv	r10_controls.py
+lm.LN.out.expected	4.2	length-matched expected core hits (NZ_LN828718.1, reference: non-core CDS outside windows, published filter)	r10_length_matched.tsv	r10_controls.py
+lm.LN.out.p0	1.5e-2	Poisson P(0 core hits) (NZ_LN828718.1, reference: non-core CDS outside windows)	r10_length_matched.tsv	r10_controls.py
+lm.LN.core_median_aa	220	median length of core CDS, aa (NZ_LN828718.1)	r10_length_matched.tsv	r10_controls.py
+lm.LN.noncore_median_aa	184	median length of non-core CDS, aa (NZ_LN828718.1)	r10_length_matched.tsv	r10_controls.py
+lm.LN.all.expected	5.6	length-matched expected core hits (NZ_LN828718.1, reference: all non-core CDS, published filter)	r10_length_matched.tsv	r10_controls.py
+lm.LN.all.p0	3.8e-3	Poisson P(0 core hits) (NZ_LN828718.1, reference: all non-core CDS)	r10_length_matched.tsv	r10_controls.py
+lm.pooled.out.expected	10.8	length-matched expected core hits (pooled, reference: non-core CDS outside windows, published filter)	r10_length_matched.tsv	r10_controls.py
+lm.pooled.out.p0	2.0e-5	Poisson P(0 core hits) (pooled, reference: non-core CDS outside windows)	r10_length_matched.tsv	r10_controls.py
+lm.pooled.core_median_aa	241	median length of core CDS, aa (pooled)	r10_length_matched.tsv	r10_controls.py
+lm.pooled.noncore_median_aa	160	median length of non-core CDS, aa (pooled)	r10_length_matched.tsv	r10_controls.py
+lm.pooled.all.expected	15.2	length-matched expected core hits (pooled, reference: all non-core CDS, published filter)	r10_length_matched.tsv	r10_controls.py
+lm.pooled.all.p0	2.4e-7	Poisson P(0 core hits) (pooled, reference: all non-core CDS)	r10_length_matched.tsv	r10_controls.py
+phi29.mcp.pfam	Phi29_MCP	best Pfam hit of phi29 major capsid protein P13849	r10_phi29_control_hits.tsv	r10_controls.py
+phi29.mcp.E	8.1e-134	E-value of that hit	r10_phi29_control_hits.tsv	r10_controls.py
+phi29.mcp.bits	446.4	bit score of that hit	r10_phi29_control_hits.tsv	r10_controls.py
+phi29.scaffold_hits	0	panel hits (E<=10) for phi29 scaffold protein P13848 (0 = none)	r10_phi29_control_hits.tsv	r10_controls.py
+au11.Portal.n_runs	9	Portal: AU runs (model, gap and seed variants)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.p_min	3.3e-4	Portal: smallest p_AU over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.p_max	2.3e-3	Portal: largest p_AU over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.dL_min	48.45	Portal: smallest delta lnL	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.dL_max	54.57	Portal: largest delta lnL	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.pSH_max	0.0032	Portal: largest p_SH over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.mf_model	Q.YEAST+G4	Portal: ModelFinder (BIC) model	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.mf_p	7.4e-4	Portal: p_AU under the ModelFinder model	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.jtt_p	3.3e-4	Portal: p_AU under JTT+F+G4	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.gap50_cols	306	Portal: alignment columns after removing columns with >50% gaps	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.gap50_p	1.1e-3	Portal: p_AU on the gap-filtered alignment	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.cols	320	Portal: alignment columns (all)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Portal.main_p	8.8e-4	Portal: p_AU of the rerun with the main setting (seed 20261220)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.n_runs	9	Capsid: AU runs (model, gap and seed variants)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.p_min	2.4e-121	Capsid: smallest p_AU over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.p_max	2.2e-5	Capsid: largest p_AU over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.dL_min	121.57	Capsid: smallest delta lnL	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.dL_max	126.53	Capsid: largest delta lnL	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.pSH_max	0.0000	Capsid: largest p_SH over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.mf_model	VT+F+I+G4	Capsid: ModelFinder (BIC) model	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.mf_p	2.4e-121	Capsid: p_AU under the ModelFinder model	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.jtt_p	1.8e-11	Capsid: p_AU under JTT+F+G4	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.gap50_cols	342	Capsid: alignment columns after removing columns with >50% gaps	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.gap50_p	2.3e-58	Capsid: p_AU on the gap-filtered alignment	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.cols	425	Capsid: alignment columns (all)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.main_p	6.4e-49	Capsid: p_AU of the rerun with the main setting (seed 20261220)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.n_runs	9	Capsid80: AU runs (model, gap and seed variants)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.p_min	1.4e-7	Capsid80: smallest p_AU over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.p_max	2.6e-4	Capsid80: largest p_AU over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.dL_min	63.26	Capsid80: smallest delta lnL	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.dL_max	66.41	Capsid80: largest delta lnL	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.pSH_max	0.0004	Capsid80: largest p_SH over the runs	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.mf_model	VT+F+G4	Capsid80: ModelFinder (BIC) model	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.mf_p	2.6e-4	Capsid80: p_AU under the ModelFinder model	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.jtt_p	1.1e-5	Capsid80: p_AU under JTT+F+G4	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.gap50_cols	345	Capsid80: alignment columns after removing columns with >50% gaps	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.gap50_p	1.6e-5	Capsid80: p_AU on the gap-filtered alignment	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.cols	425	Capsid80: alignment columns (all)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid80.main_p	1.3e-4	Capsid80: p_AU of the rerun with the main setting (seed 20261220)	r11_au_robustness.tsv	r11_au_robustness.py
+mk.pez23.o1.exp	3.55	expected copies, order-1 Markov null (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o1.fold	59.4	observed/expected, order 1 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o1.p	2.2e-286	Poisson upper tail, order 1 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o1.plow	1.00	Poisson lower tail, order 1 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o3.exp	3.06	expected copies, order-3 Markov null (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o3.fold	69.1	observed/expected, order 3 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o3.p	4.8e-300	Poisson upper tail, order 3 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o3.plow	1.00	Poisson lower tail, order 3 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o5.exp	4.50	expected copies, order-5 Markov null (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o5.fold	46.9	observed/expected, order 5 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o5.p	3.6e-265	Poisson upper tail, order 5 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.pez23.o5.plow	1.00	Poisson lower tail, order 5 (23 distinct Pezizales mitogenomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o1.exp	7.09	expected copies, order-1 Markov null (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o1.fold	1.3	observed/expected, order 1 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o1.p	0.282	Poisson upper tail, order 1 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o1.plow	0.82	Poisson lower tail, order 1 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o3.exp	4.86	expected copies, order-3 Markov null (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o3.fold	1.9	observed/expected, order 3 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o3.p	0.059	Poisson upper tail, order 3 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o3.plow	0.97	Poisson lower tail, order 3 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o5.exp	4.68	expected copies, order-5 Markov null (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o5.fold	1.9	observed/expected, order 5 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o5.p	0.049	Poisson upper tail, order 5 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.mre14.o5.plow	0.98	Poisson lower tail, order 5 (14 genuine Mollicutes/MRE assemblies)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o1.exp	0.75	expected copies, order-1 Markov null (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o1.fold	0.0	observed/expected, order 1 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o1.p	1.000	Poisson upper tail, order 1 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o1.plow	0.47	Poisson lower tail, order 1 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o3.exp	0.53	expected copies, order-3 Markov null (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o3.fold	0.0	observed/expected, order 3 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o3.p	1.000	Poisson upper tail, order 3 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o3.plow	0.59	Poisson lower tail, order 3 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o5.exp	0.53	expected copies, order-5 Markov null (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o5.fold	0.0	observed/expected, order 5 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o5.p	1.000	Poisson upper tail, order 5 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.moen2.o5.plow	0.59	Poisson lower tail, order 5 (Moeniiplasma, the 2 complete chromosomes)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o1.exp	0.34	expected copies, order-1 Markov null (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o1.fold	0.0	observed/expected, order 1 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o1.p	1.000	Poisson upper tail, order 1 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o1.plow	0.71	Poisson lower tail, order 1 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o3.exp	0.28	expected copies, order-3 Markov null (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o3.fold	0.0	observed/expected, order 3 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o3.p	1.000	Poisson upper tail, order 3 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o3.plow	0.75	Poisson lower tail, order 3 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o5.exp	0.25	expected copies, order-5 Markov null (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o5.fold	0.0	observed/expected, order 5 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o5.p	1.000	Poisson upper tail, order 5 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshnuc.o5.plow	0.78	Poisson lower tail, order 5 (T. shii nuclear contigs (2.5 Mb))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o1.exp	0.019	expected copies, order-1 Markov null (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o1.fold	53.2	observed/expected, order 1 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o1.p	0.019	Poisson upper tail, order 1 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o1.plow	1.00	Poisson lower tail, order 1 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o3.exp	0.009	expected copies, order-3 Markov null (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o3.fold	109.3	observed/expected, order 3 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o3.p	0.009	Poisson upper tail, order 3 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o3.plow	1.00	Poisson lower tail, order 3 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o5.exp	0.015	expected copies, order-5 Markov null (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o5.fold	68.4	observed/expected, order 5 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o5.p	0.015	Poisson upper tail, order 5 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tshcirc.o5.plow	1.00	Poisson lower tail, order 5 (T. shii three free-circle contigs (15,858 bp))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o1.exp	0.018	expected copies, order-1 Markov null (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o1.fold	55.2	observed/expected, order 1 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o1.p	0.018	Poisson upper tail, order 1 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o1.plow	1.00	Poisson lower tail, order 1 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o3.exp	0.012	expected copies, order-3 Markov null (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o3.fold	84.6	observed/expected, order 3 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o3.p	0.012	Poisson upper tail, order 3 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o3.plow	1.00	Poisson lower tail, order 3 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o5.exp	0.032	expected copies, order-5 Markov null (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o5.fold	30.8	observed/expected, order 5 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o5.p	0.032	Poisson upper tail, order 5 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.gyro.o5.plow	1.00	Poisson lower tail, order 5 (Gyromitra 13.4-kb circle)	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o1.exp	0.78	expected copies, order-1 Markov null (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o1.fold	30.6	observed/expected, order 1 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o1.p	2.2e-27	Poisson upper tail, order 1 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o1.plow	1.00	Poisson lower tail, order 1 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o3.exp	0.64	expected copies, order-3 Markov null (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o3.fold	37.7	observed/expected, order 3 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o3.p	1.7e-29	Poisson upper tail, order 3 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o3.plow	1.00	Poisson lower tail, order 3 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o5.exp	0.67	expected copies, order-5 Markov null (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o5.fold	35.7	observed/expected, order 5 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o5.p	6.3e-29	Poisson upper tail, order 5 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+mk.tubermt.o5.plow	1.00	Poisson lower tail, order 5 (Tuber mtDNA panel (T. calosporum + T. panzhihuanense))	r12_motif_markov.tsv	r12_motif_markov.py
+tests.total	244	p-values tabulated in audit/fixer (exact repeats included)	r14_counts.tsv	r14_test_inventory.py
+tests.quoted_other	6	p_AU values quoted from superseded or earlier runs, in no table	r14_counts.tsv	r14_test_inventory.py
+tests.bonf_all	2.0e-4	0.05 / total number of tabulated p-values	r14_counts.tsv	r14_test_inventory.py
+tests.fisher_total	69	tabulated p-values in family: fisher	r14_counts.tsv	r14_test_inventory.py
+tests.lm_total	18	tabulated p-values in family: lm	r14_counts.tsv	r14_test_inventory.py
+tests.au_total	90	tabulated p-values in family: au	r14_counts.tsv	r14_test_inventory.py
+tests.motif_total	64	tabulated p-values in family: motif	r14_counts.tsv	r14_test_inventory.py
+tests.mw_total	3	tabulated p-values in family: mw	r14_counts.tsv	r14_test_inventory.py
+tests.fisher_main	8	Fisher, census main table (2 chromosomes x 2 comparisons x 2 filters)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.fisher_wf	4	Fisher, census window-free (non-core vs core; 2 chromosomes x 2 filters)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.fisher_filter	20	Fisher, census filter sensitivity (5 filters x 2 chromosomes x 2 comparisons)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.fisher_window	24	Fisher, census window perturbation (12 window variants x 2 comparisons)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.fisher_tga	1	Fisher, TGA fraction of cargo ORFs vs head-gene ORFs	r14_test_inventory.tsv	r14_test_inventory.py
+tests.fisher_target	12	Fisher, window-free census by target class (2 chromosomes x 3 classes x 2 filters)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.lm	18	Length-matched Poisson null for core CDS (r10: 3 scopes x 2 references x 2 filters; r15: 2 chromosomes x 3 target classes)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.au_main	9	AU/KH/SH on pruned panels (3 testable families x 3 tests)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.au_rob	81	AU/KH/SH robustness reruns (27 runs x 3 tests)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.motif1	22	Poisson tails, motif counts, first-order null (11 datasets x 2 tails)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.motif135	42	Poisson tails, motif counts, orders 1/3/5 (7 datasets x 3 orders x 2 tails)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.mw	3	Mann-Whitney, Nanopore read lengths (circle vs mt, circle vs nuclear, mt vs nuclear)	r14_test_inventory.tsv	r14_test_inventory.py
+tests.headline0.bonf_all	9.1e-13	Census, windows vs core, CP125275.1 (descriptive: windows drawn around the hits): p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline0.bonf_family	3.0e-14	Census, windows vs core, CP125275.1 (descriptive: windows drawn around the hits): p x 8	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline1.bonf_all	3.6e-4	Census, windows vs core, NZ_LN828718.1 (descriptive): p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline1.bonf_family	1.2e-5	Census, windows vs core, NZ_LN828718.1 (descriptive): p x 8	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline2.bonf_all	0.071	Census, window-free, CP125275.1: p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline2.bonf_family	5.8e-4	Census, window-free, CP125275.1: p x 2	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline3.bonf_all	1.000	Census, window-free, NZ_LN828718.1: p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline3.bonf_family	0.0282	Census, window-free, NZ_LN828718.1: p x 2	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline4.bonf_all	1.000	Census, window-free, 28 mitogenomes only, CP125275.1: p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline4.bonf_family	0.448	Census, window-free, 28 mitogenomes only, CP125275.1: p x 2	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline5.bonf_all	1.000	Census, window-free, 28 mitogenomes only, NZ_LN828718.1: p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline5.bonf_family	1.	Census, window-free, 28 mitogenomes only, NZ_LN828718.1: p x 2	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline6.bonf_all	1.000	TGA cargo vs head ORFs: p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline6.bonf_family	0.011	TGA cargo vs head ORFs: p x 1	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline7.bonf_all	0.215	AU Portal (pruned): p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline7.bonf_family	0.0026	AU Portal (pruned): p x 3	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline8.bonf_all	0.024	AU Capsid (pruned, 70% cut), p_AU < 1e-4 taken as 1e-4: p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline8.bonf_family	3.0e-4	AU Capsid (pruned, 70% cut), p_AU < 1e-4 taken as 1e-4: p x 3	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline9.bonf_all	0.032	AU Capsid (pruned, 80% cut): p x 244	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tests.headline9.bonf_family	3.9e-4	AU Capsid (pruned, 80% cut): p x 3	r14_headline_bonferroni.tsv	r14_test_inventory.py
+tgt.CP.focal.pub.hits	38/592	non-core CDS with a hit, focal contigs, published filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.focal.pub.core	0/125	core CDS with a hit, focal contigs, published filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.focal.pub.p	7.67e-4	Fisher, window-free, focal contigs, published filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.focal.unf.hits	38/592	non-core CDS with a hit, focal contigs, bs50 filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.focal.unf.core	1/125	core CDS with a hit, focal contigs, bs50 filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.focal.unf.p	0.008	Fisher, window-free, focal contigs, bs50 filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.focal.lm_exp	5.1	length-matched expected core hits, focal contigs (CP125275)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.CP.focal.lm_p0	0.006	Poisson P(0 core hits), focal contigs (CP125275)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.CP.mito.pub.hits	10/592	non-core CDS with a hit, 28 mitogenomes, published filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.mito.pub.core	0/125	core CDS with a hit, 28 mitogenomes, published filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.mito.pub.p	0.224	Fisher, window-free, 28 mitogenomes, published filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.mito.unf.hits	11/592	non-core CDS with a hit, 28 mitogenomes, bs50 filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.mito.unf.core	0/125	core CDS with a hit, 28 mitogenomes, bs50 filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.mito.unf.p	0.227	Fisher, window-free, 28 mitogenomes, bs50 filter (CP125275)	r15_target_split.tsv	r15_target_split.py
+tgt.CP.mito.lm_exp	1.6	length-matched expected core hits, 28 mitogenomes (CP125275)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.CP.mito.lm_p0	0.21	Poisson P(0 core hits), 28 mitogenomes (CP125275)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.LN.focal.pub.hits	24/591	non-core CDS with a hit, focal contigs, published filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.focal.pub.core	0/106	core CDS with a hit, focal contigs, published filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.focal.pub.p	0.037	Fisher, window-free, focal contigs, published filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.focal.unf.hits	25/591	non-core CDS with a hit, focal contigs, bs50 filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.focal.unf.core	1/106	core CDS with a hit, focal contigs, bs50 filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.focal.unf.p	0.158	Fisher, window-free, focal contigs, bs50 filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.focal.lm_exp	3.2	length-matched expected core hits, focal contigs (LN828718)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.LN.focal.lm_p0	0.043	Poisson P(0 core hits), focal contigs (LN828718)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.LN.mito.pub.hits	7/591	non-core CDS with a hit, 28 mitogenomes, published filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.mito.pub.core	0/106	core CDS with a hit, 28 mitogenomes, published filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.mito.pub.p	0.602	Fisher, window-free, 28 mitogenomes, published filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.mito.unf.hits	8/591	non-core CDS with a hit, 28 mitogenomes, bs50 filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.mito.unf.core	0/106	core CDS with a hit, 28 mitogenomes, bs50 filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.mito.unf.p	0.615	Fisher, window-free, 28 mitogenomes, bs50 filter (LN828718)	r15_target_split.tsv	r15_target_split.py
+tgt.LN.mito.lm_exp	1.2	length-matched expected core hits, 28 mitogenomes (LN828718)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.LN.mito.lm_p0	0.31	Poisson P(0 core hits), 28 mitogenomes (LN828718)	r15_length_matched_by_target.tsv	r15_target_split.py
+tgt.CP.mix	focal only 34; mitogenome only 6; both 4	CP125275.1 CDS with a hit: focal only / mitogenome only / both	r15_target_split.tsv	r15_target_split.py
+tgt.LN.mix	focal only 21; mitogenome only 4; both 3	NZ_LN828718.1 CDS with a hit: focal only / mitogenome only / both	r15_target_split.tsv	r15_target_split.py
+tgt.n_aln_focal	205	census alignments passing the published filter, both chromosomes, to the focal contigs	r15_alignment_counts.tsv	r15_target_split.py
+tgt.n_aln_mito	33	census alignments passing the published filter, both chromosomes, to the 28 mitogenome records	r15_alignment_counts.tsv	r15_target_split.py
+tgt.n_aln_total	238	census alignments passing the published filter, both chromosomes	r15_alignment_counts.tsv	r15_target_split.py
+tests.headline8.bonf_bound	0.025	Capsid (70% cut) Bonferroni bound: 1e-4 x total tabulated p-values, rounded up	r14_headline_bonferroni.tsv	r14_test_inventory.py
+native.tga	692	TGA codons in stop-to-stop segments >=250 codons of QB326773.1 and MN542893.2 (crude native proxy)	r17_native_tga.tsv	r17_native_tga.py
+native.trp	1,573	TGA+TGG codons in those segments	r17_native_tga.tsv	r17_native_tga.py
+native.share	44.0	TGA share of Trp codons in those segments, %	r17_native_tga.tsv	r17_native_tga.py
+native.min_codons	250	minimum length (codons) of the stop-to-stop segments used as the native proxy	r17_native_tga.py	r17_native_tga.py
+data.all_mre_ncbi_mb	480	approximate size (MB) of data/moeniiplasma/all_mre_ncbi on disk (482 MB by du; 461.2 Mb of sequence)	data/moeniiplasma/all_mre_ncbi	-
+withdrawn.capsid_pAU	7e-49	Capsid p_AU of the first analysis (7.0e-49), withdrawn: below the resolution of 10,000 RELL replicates	audit/CHANGELOG.md F4	-
+motif.excl.obs	182	motif copies in the excluded non-MRE assemblies	promoter_motif_counts.tsv	r4b_promoter_counts.py
+motif.excl.exp	70.5	expected, first-order Markov, excluded non-MRE assemblies	promoter_motif_counts.tsv	r4b_promoter_counts.py
+motif.excl.fold	2.6	observed/expected, first-order Markov, excluded non-MRE assemblies	promoter_motif_counts.tsv	r4b_promoter_counts.py
+win8.atpase_aa	751	length (aa) of the Win8 ATPase ORF on SRR11908123_149	results/head_genes/04_fungal_head_gene_inventory.tsv	scripts/04
+win8.ka_other_median	55.7	median Logan k-mer abundance of the three other Win8 unitigs retrieved by the head-gene search	r16_win8_check.tsv	r16_win8_check.py
+gyro.n_orfs	24	six-frame code-4 ORFs of >=80 aa on JBAMAC010000199.1 scanned against the 1,061-HMM panel	r10_controls.out	r10_controls.py
+gyro.orfs_with_hit	1	of which with any panel hit at E<=1e-3 (the ATPase, hits AAA families only)	r10_gyromitra_orf_scan.tsv	r10_controls.py
+gyro.phi29_hits	0	hits of any Gyromitra ORF to Phi29_MCP PF25622	r10_gyromitra_orf_scan.tsv	r10_controls.py
+page.gyro_capsid_E	4e-29	E-value the conjecture page gives for the Gyromitra capsid against a phi29 Pfam capsid family	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+win8.ATPase.id	31.9	% identity of the Win8 ATPase ORF to its best Moeniiplasma CDS (DHMRE_RS03130)	r16_win8_check.tsv	r16_win8_check.py
+win8.Capsid.id	37.6	% identity of the Win8 Capsid ORF to its best Moeniiplasma CDS (DHMRE_RS03060)	r16_win8_check.tsv	r16_win8_check.py
+win8.Portal.id	31.3	% identity of the Win8 Portal ORF to its best Moeniiplasma CDS (DHMRE_RS03095)	r16_win8_check.tsv	r16_win8_check.py
+win8.ka	405.7	Logan k-mer abundance of unitig SRR11908123_149	r16_win8_check.tsv	r16_win8_check.py
+win8.ka_other	55	k-mer abundance of the other three Win8 head-gene unitigs (55.4, 55.7, 56.2; median 55.7)	r16_win8_check.tsv	r16_win8_check.py
+win8.ka_ratio	7.3	ratio of the unitig's abundance to that median	r16_win8_check.tsv	r16_win8_check.py
+page.win8_identity	32% and 39%	amino acid identity of the 2015-Win8 portal and capsid to Moeniiplasma prophage proteins, as stated on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.win8_depth	7-10	fold by which nuclear depth is lower than insert depth in 2015-Win8, as stated on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.win8_reads	124	reads that cross the 2015-Win8 insert from one mitochondrial flank to the other, as stated on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.win8_insert_kb	18.0	size of the 2015-Win8 head-gene insert (kb) on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.tirmania_reads	36 and 7	Tirmania PacBio reads joining the capsid gene to nad4 (at least 36; 7 span the insert), as stated on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.dnds	0.3	Goldman-Yang dN/dS criterion on the page (below 0.3 in at least three of four genes)	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.capsid_div	18	capsid gene divergence between Terfezia and Tirmania relative to silent sites (fold), as stated on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.survey	7 of 79	Pezizales species with >=3 of 7 core phage genes on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.pfam_E	4e-29	page: Gyromitra capsid vs phi29 Pfam capsid family	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.hhsearch_E	1e-5	page: portals and packaging ATPases vs phage-only profiles, E <=	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+pb.plain_blastx.id	28.8	plain BLASTX (code 4) identity of the nad4 alignment, %	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb.plain_blastx.aa	312	plain BLASTX aligned aa	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb.plain_blastx.coords	663-1586	plain BLASTX read positions	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb.plain_blastx.E	6.08e-17	plain BLASTX E-value	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb.plain_blastx.bits	76.3	plain BLASTX bit score	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+tsh.n_contigs	3	Logan contigs that make up the T. shii 'circle' in the first analysis	results/raw_verification/tuber_shii_panel_ref.fna	r4b_promoter_counts.py
+tsh.page_circle_bp	17,218	length of the T. shii free circle stated on the conjecture page (not reconstructed here)	conjectures.claude.com/genome-gazing/158	-
+tsh.contig0.bp	6,822	length of Logan contig SRR41478672_2035 (bp)	results/raw_verification/tuber_shii_panel_ref.fna	r4b_promoter_counts.py
+tsh.contig1.bp	6,939	length of Logan contig SRR41478672_4207 (bp)	results/raw_verification/tuber_shii_panel_ref.fna	r4b_promoter_counts.py
+tsh.contig2.bp	2,097	length of Logan contig SRR41478672_8794 (bp)	results/raw_verification/tuber_shii_panel_ref.fna	r4b_promoter_counts.py
+au11.Capsid.seed_p_max	2.2e-5	Capsid: largest p_AU over the six RELL seeds (one alignment and model)	r11_au_robustness.tsv	r11_au_robustness.py
+au11.Capsid.seed_p_min	1.0e-57	Capsid: smallest p_AU over the six RELL seeds (one alignment and model)	r11_au_robustness.tsv	r11_au_robustness.py
+mk.pez23.fold_range	47-69	range of observed/expected for the motif in the 23 genomes over Markov orders 1, 3 and 5 (46.9, 59.4, 69.1)	r12_motif_markov.tsv	r12_motif_markov.py
+au.bound	1e-4	p_AU values below this are quoted as bounds: 10,000 RELL replicates cannot resolve them	r11_au_robustness.tsv	r11_au_robustness.py
+page.ont_ge10kb	0.4%, 2.4%, 43%	share of Nanopore reads >=10 kb for the circle, mitochondrial and nuclear sets, as stated on the conjecture page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.tm_gyro_capsid	0.80	TM-score of the Gyromitra capsid model against phi29 6QYD, as stated on the conjecture page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.motif_expected	0.02	expected copies of the motif on the page's T. shii circle (third-order Markov), as stated on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
+page.unrooted_AU	P<0.005	single-clade rejection (AU, LG+F+G4) on unrooted trees, as stated on the page	conjectures.claude.com/genome-gazing/158 (read 2026-12-20)	-
 prom.moen2.exp_2dp	0.75	expected copies, 2 decimals (Moeniiplasma, 2 chromosomes)	promoter_motif_counts.tsv	r4b_promoter_counts.py
 prom.tsh_nuc.exp_2dp	0.34	expected copies, 2 decimals (T. shii nuclear)	promoter_motif_counts.tsv	r4b_promoter_counts.py
 prom.tuber_mt.exp_2dp	0.78	expected copies, 2 decimals (Tuber mtDNA panel)	promoter_motif_counts.tsv	r4b_promoter_counts.py

@@ -65,3 +65,11 @@ audit/fixer/manuscript/pg-*.png
 
 # Release helpers and drafts (local; release_prep.py copies the final files to the root)
 audit/fixer/scaffold/
+
+# IQ-TREE scratch of the verdict-A robustness runs (r11); the .iqtree reports and .treefile files are kept
+audit/fixer/r11/*.ckp.gz
+audit/fixer/r11/*.mldist
+audit/fixer/r11/*.bionj
+audit/fixer/r11/*.parstree
+audit/fixer/r11/*.splits.nex
+audit/fixer/r11/*.log

@@ -1,0 +1,33 @@
+                                           genome         target    filter  noncore_hits  noncore_total  core_hits  core_total  fisher_p_noncore_vs_core  window_hits  hits_outside_windows              cds_hitting_only_this_class
+                    Moeniiplasma sp. (CP125275.1)    all targets published            44            592          0         125                   0.00029           15                    29 focal only 34; mitogenome only 6; both 4
+                    Moeniiplasma sp. (CP125275.1)    all targets      bs50            44            592          1         125                   0.00349           15                    30                                     None
+                    Moeniiplasma sp. (CP125275.1)  focal contigs published            38            592          0         125                  0.000767           15                    23                                     None
+                    Moeniiplasma sp. (CP125275.1)  focal contigs      bs50            38            592          1         125                   0.00796           15                    24                                     None
+                    Moeniiplasma sp. (CP125275.1) 28 mitogenomes published            10            592          0         125                     0.224            3                     7                                     None
+                    Moeniiplasma sp. (CP125275.1) 28 mitogenomes      bs50            11            592          0         125                     0.227            4                     7                                     None
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)    all targets published            28            591          0         106                    0.0141            8                    20 focal only 21; mitogenome only 4; both 3
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)    all targets      bs50            29            591          1         106                    0.0692            8                    22                                     None
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)  focal contigs published            24            591          0         106                    0.0372            8                    16                                     None
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)  focal contigs      bs50            25            591          1         106                     0.158            8                    18                                     None
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) 28 mitogenomes published             7            591          0         106                     0.602            2                     5                                     None
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) 28 mitogenomes      bs50             8            591          0         106                     0.615            3                     5                                     None
+
+alignments per target class (all published-filter-eligible rows):
+cls
+focal contigs     257
+28 mitogenomes     58
+
+length-matched expectation of core hits by target class (published filter, reference: non-core CDS outside windows):
+                                           genome         target  n_core  core_hits  expected_core_hits_length_matched  p_zero_core_hits
+                    Moeniiplasma sp. (CP125275.1)    all targets     125          0                               6.52           0.00148
+                    Moeniiplasma sp. (CP125275.1)  focal contigs     125          0                               5.14           0.00589
+                    Moeniiplasma sp. (CP125275.1) 28 mitogenomes     125          0                               1.56              0.21
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)    all targets     106          0                                4.2            0.0149
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1)  focal contigs     106          0                               3.16            0.0426
+Ca. Moeniiplasma glomeromycotorum (NZ_LN828718.1) 28 mitogenomes     106          0                               1.18             0.306
+
+alignments by target class (Euphorbia excluded):
+                                                                                                     set  focal_contigs  mitogenome_records  total
+                                                  all tblastn alignments in the results file (E <= 1e-5)            257                  58    315
+                                                                                alignments at >= 50 bits            217                  42    259
+alignments passing the published filter (>= 50 bits, E <= 1e-6, and query coverage >= 25% or >= 80 bits)            205                  33    238

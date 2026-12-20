@@ -197,3 +197,17 @@ Checked against `results/phylogeny/*_mre_au.iqtree` and `*_nm_au.iqtree` (`p0_nu
 2. A manifest of the MRE panel (accession, organism, role) and a rewrite of the "26 genomes" wording.
 3. A `manuscript_numbers.tsv` mapping every number in the final text to its file and column (the pattern used in #235), verified by a subagent.
 4. A path fix and the vendored `fastq_sanitize.py`, so scripts run from a clean checkout.
+
+## 5. Status after the fixer rounds (2026-12-20)
+
+Items 1-4 above are done: `r9_numbers.py` writes `audit/manuscript_numbers.tsv` (every number in the paper, README, feedback and CHANGELOG, checked by `r9b_check_text_numbers.py`); `r4_filter_mre.py` writes the MRE manifest; the path fix and vendored `fastq_sanitize.py` are applied by `scaffold/release_prep.py` (dry run by default; `--apply` waits for the author's go-ahead).
+
+Results that had no script in the first analysis now have one: the motif counts (`r4b`, `r12`), the PacBio read alignment and the RNA-contig alignment (`r13`), the pruned AU tests (`r3`, `r11`), the Pfam role scan with controls (`r6`, `r10`), the length and decoy controls (`r10`) and the test inventory (`r14`). Still without a reproducible script: the first-analysis RNA table of 38 contigs (superseded by `r13`), the earlier unscripted Portal AU run (p = 1.8e-3, quoted once as a seed-like repeat), and the NCBI nr search output (empty).
+
+### 5b. Verdict-A round (second adversarial check)
+
+New scripts: `r15_target_split.py` (focal contigs vs 28 mitogenome records, length-matched expectation by class, alignment counts), `r16_win8_check.py` (blastp of the three Win8 ORFs against all 1,414 *Moeniiplasma* CDS; Logan k-mer abundance of the contig against three other Win8 unitigs), `r17_native_tga.py` (TGA share in stop-to-stop segments of at least 250 codons of the two *Morchella* mitogenomes). `r10_controls.py` gained part D (24 six-frame ORFs of the *Gyromitra* contig against the 1,061-HMM panel). `r14_test_inventory.py` was rewritten (244 p-values, 39 exact repeats, bounds for p_AU below 1e-4). `r9_numbers.py` carries the new rows, including the values read from the conjecture page (ids starting `page.`; source = the page, script `-`).
+
+Status of what the page reports and this work did not test (each is listed in the paper's Limitation 2): the structure-based and profile-based role evidence, the Goldman–Yang branch-model dN/dS, the 18-fold capsid divergence, the 7-of-79-species survey, the yellow-morel ATPase remnant (18 of 19), the 124 Win8 and at-least-36 Tirmania read counts (one Tirmania read was recovered), the RNA read-start enrichment, the 17,218-bp *T. shii* circle, the *Euphorbia* head genes (no window CDS hits OY755230.1 here).
+
+`r9b_check_text_numbers.py` checks only that every numeric token in a text appears somewhere in the manifest; a token that matches an unrelated number passes. The semantic check was done by a second reader (a read-only subagent, twice).

@@ -1,0 +1,11 @@
+test	p	is_upper_bound	n_in_family	bonferroni_p_family	bonferroni_p_all	passes_005_family	passes_005_all
+Census, windows vs core, CP125275.1 (descriptive: windows drawn around the hits)	3.73e-15	False	8	2.984e-14	9.101200000000002e-13	True	True
+Census, windows vs core, NZ_LN828718.1 (descriptive)	1.49e-06	False	8	1.192e-05	0.00036355999999999997	True	True
+Census, window-free, CP125275.1	0.00029	False	2	0.00058	0.07076	True	False
+Census, window-free, NZ_LN828718.1	0.0141	False	2	0.0282	1.0	True	False
+Census, window-free, 28 mitogenomes only, CP125275.1	0.2239964967434343	False	2	0.4479929934868686	1.0	False	False
+Census, window-free, 28 mitogenomes only, NZ_LN828718.1	0.6024716860307668	False	2	1.0	1.0	False	False
+TGA cargo vs head ORFs	0.011	False	1	0.011	1.0	True	False
+AU Portal (pruned)	0.00088	False	3	0.00264	0.21472	True	False
+AU Capsid (pruned, 70% cut), p_AU < 1e-4 taken as 1e-4	0.0001	True	3	0.00030000000000000003	0.0244	True	True
+AU Capsid (pruned, 80% cut)	0.00013	False	3	0.00038999999999999994	0.03172	True	True

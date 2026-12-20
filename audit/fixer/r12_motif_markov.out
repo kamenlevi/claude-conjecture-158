@@ -1,0 +1,22 @@
+                                              dataset  length_bp  gc_pct  observed  markov_order  expected  obs_over_exp  poisson_p_ge  poisson_p_le
+             Moeniiplasma, the 2 complete chromosomes    1264091   31.85         0             1    0.7496             0             1        0.4726
+             Moeniiplasma, the 2 complete chromosomes    1264091   31.85         0             3    0.5335             0             1        0.5865
+             Moeniiplasma, the 2 complete chromosomes    1264091   31.85         0             5    0.5282             0             1        0.5897
+                 14 genuine Mollicutes/MRE assemblies   11141440   31.98         9             1     7.088          1.27        0.2824        0.8215
+                 14 genuine Mollicutes/MRE assemblies   11141440   31.98         9             3     4.856         1.853       0.05912        0.9731
+                 14 genuine Mollicutes/MRE assemblies   11141440   31.98         9             5     4.682         1.922       0.04929        0.9783
+                     T. shii nuclear contigs (2.5 Mb)    2504971   47.52         0             1     0.342             0             1        0.7104
+                     T. shii nuclear contigs (2.5 Mb)    2504971   47.52         0             3     0.283             0             1        0.7535
+                     T. shii nuclear contigs (2.5 Mb)    2504971   47.52         0             5    0.2486             0             1        0.7799
+                    23 distinct Pezizales mitogenomes    6029565   38.59       211             1     3.555         59.36    2.176e-286             1
+                    23 distinct Pezizales mitogenomes    6029565   38.59       211             3     3.055         69.06    4.798e-300             1
+                    23 distinct Pezizales mitogenomes    6029565   38.59       211             5     4.501         46.87    3.641e-265             1
+Tuber mtDNA panel (T. calosporum + T. panzhihuanense)     589578   30.11        24             1    0.7836         30.63     2.186e-27             1
+Tuber mtDNA panel (T. calosporum + T. panzhihuanense)     589578   30.11        24             3    0.6368         37.69     1.728e-29             1
+Tuber mtDNA panel (T. calosporum + T. panzhihuanense)     589578   30.11        24             5    0.6729         35.67     6.282e-29             1
+                             Gyromitra 13.4-kb circle      13367    31.7         1             1    0.0181         55.25       0.01794        0.9998
+                             Gyromitra 13.4-kb circle      13367    31.7         1             3   0.01181         84.64       0.01174        0.9999
+                             Gyromitra 13.4-kb circle      13367    31.7         1             5   0.03243         30.83       0.03191        0.9995
+        T. shii three free-circle contigs (15,858 bp)      15858   31.56         1             1   0.01878         53.25       0.01861        0.9998
+        T. shii three free-circle contigs (15,858 bp)      15858   31.56         1             3  0.009152         109.3       0.00911             1
+        T. shii three free-circle contigs (15,858 bp)      15858   31.56         1             5   0.01461         68.44        0.0145        0.9999

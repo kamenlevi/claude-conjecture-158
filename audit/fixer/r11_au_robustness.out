@@ -1,0 +1,28 @@
+            family            variant      model     seed  columns  logL_unconstrained  logL_monophyly  deltaL   p_KH   p_SH      p_AU
+       Portal_fam1            LG+F+G4    LG+F+G4 20261220      320               -3390           -3440   49.56 0.0031 0.0031   0.00088
+       Portal_fam1 LG+F+G4, AU seed 1    LG+F+G4        1      320               -3390           -3440   49.56 0.0029 0.0029    0.0023
+       Portal_fam1 LG+F+G4, AU seed 2    LG+F+G4        2      320               -3390           -3440   49.56 0.0016 0.0016   0.00103
+       Portal_fam1 LG+F+G4, AU seed 3    LG+F+G4        3      320               -3390           -3440   49.56 0.0024 0.0024     0.001
+       Portal_fam1 LG+F+G4, AU seed 4    LG+F+G4        4      320               -3390           -3440   49.56 0.0028 0.0028   0.00136
+       Portal_fam1 LG+F+G4, AU seed 5    LG+F+G4        5      320               -3390           -3440   49.56 0.0032 0.0032   0.00112
+       Portal_fam1    ModelFinder_BIC Q.YEAST+G4 20261220      320               -3412           -3464   51.64 0.0031 0.0031  0.000744
+       Portal_fam1           JTT+F+G4   JTT+F+G4 20261220      320               -3407           -3462   54.57 0.0024 0.0024  0.000334
+       Portal_fam1      gap50_LG+F+G4    LG+F+G4 20261220      306               -3338           -3386   48.45 0.0029 0.0029   0.00109
+       Capsid_fam1            LG+F+G4    LG+F+G4 20261220      425               -4851           -4976   124.4      0      0  6.36e-49
+       Capsid_fam1 LG+F+G4, AU seed 1    LG+F+G4        1      425               -4851           -4976   124.4      0      0  4.23e-16
+       Capsid_fam1 LG+F+G4, AU seed 2    LG+F+G4        2      425               -4851           -4976   124.4      0      0  9.95e-58
+       Capsid_fam1 LG+F+G4, AU seed 3    LG+F+G4        3      425               -4851           -4976   124.4      0      0   9.5e-40
+       Capsid_fam1 LG+F+G4, AU seed 4    LG+F+G4        4      425               -4851           -4976   124.4      0      0  5.29e-06
+       Capsid_fam1 LG+F+G4, AU seed 5    LG+F+G4        5      425               -4851           -4976   124.4      0      0  2.16e-05
+       Capsid_fam1    ModelFinder_BIC  VT+F+I+G4 20261220      425               -4824           -4945   121.6      0      0 2.36e-121
+       Capsid_fam1           JTT+F+G4   JTT+F+G4 20261220      425               -4874           -5001   126.5      0      0  1.76e-11
+       Capsid_fam1      gap50_LG+F+G4    LG+F+G4 20261220      342               -4559           -4684   125.1      0      0  2.25e-58
+Capsid_frag80_fam1            LG+F+G4    LG+F+G4 20261220      425               -4449           -4514   64.66 0.0002 0.0002  0.000128
+Capsid_frag80_fam1 LG+F+G4, AU seed 1    LG+F+G4        1      425               -4449           -4514   64.66 0.0001 0.0001  1.79e-05
+Capsid_frag80_fam1 LG+F+G4, AU seed 2    LG+F+G4        2      425               -4449           -4514   64.66 0.0002 0.0002   1.3e-05
+Capsid_frag80_fam1 LG+F+G4, AU seed 3    LG+F+G4        3      425               -4449           -4514   64.66 0.0003 0.0003  9.09e-07
+Capsid_frag80_fam1 LG+F+G4, AU seed 4    LG+F+G4        4      425               -4449           -4514   64.66 0.0004 0.0004  1.38e-07
+Capsid_frag80_fam1 LG+F+G4, AU seed 5    LG+F+G4        5      425               -4449           -4514   64.66 0.0002 0.0002  7.06e-06
+Capsid_frag80_fam1    ModelFinder_BIC    VT+F+G4 20261220      425               -4427           -4490   63.26 0.0002 0.0002  0.000264
+Capsid_frag80_fam1           JTT+F+G4   JTT+F+G4 20261220      425               -4469           -4536   66.41 0.0002 0.0002  1.07e-05
+Capsid_frag80_fam1      gap50_LG+F+G4    LG+F+G4 20261220      345               -4205           -4270    64.9 0.0004 0.0004   1.6e-05

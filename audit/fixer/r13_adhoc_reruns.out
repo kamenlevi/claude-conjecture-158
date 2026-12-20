@@ -1,0 +1,14 @@
+=== (1) PacBio read vs 18 T. calosporum mt proteins ===
+plain BLASTX (genetic code 4):
+                         qseqid                                 sseqid  pident  length  qstart  qend       evalue  bitscore
+SRR8529727.23354|pos=5|len=7900 lcl|NC_053885.1_prot_YP_010033062.1_18  28.846     312     663  1586 6.080000e-17      76.3
+SRR8529727.2715|pos=11|len=9036 lcl|NC_053885.1_prot_YP_010033062.1_18  39.450     109     171   482 5.730000e-08      47.4
+DIAMOND blastx -F 15 (frameshift-aware), genetic code 4:
+                         qseqid                                 sseqid  pident  length  qstart  qend       evalue  bitscore
+SRR8529727.23354|pos=5|len=7900 lcl|NC_053885.1_prot_YP_010033062.1_18    50.3     326     663  1630 1.650000e-56       196
+first-analysis archived row: id 50.3, aln 326 aa, read 663-1630, E 1.65e-56, bits 196
+
+=== (2) Terfezia Logan RNA contigs vs ML121749.1 ===
+alignments 45; distinct RNA contigs aligned 43; contigs with best hit at 100.000% identity 41
+identity range of best hits 91.228-100.000; reference length 20850; covered 10253 bp = 49.2%
+archived first-analysis table: 38 rows, 38 contigs, 38 rows at 100%

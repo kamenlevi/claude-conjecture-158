@@ -1,4 +1,4 @@
-566 numbers written to audit/manuscript_numbers.tsv
+847 numbers written to audit/manuscript_numbers.tsv
 Euph.length                                    886,364
 Euph.hits_ge50                                 16
 Euph.hits_in_island                            0
@@ -255,9 +255,13 @@ pb.contig_aln_contig_coords                    1-1549
 pb.contig_aln_bp                               1650
 pb.contig_aln_id                               88.4
 pb.contig_mt_homology_bp                       0
-rna.n_contigs                                  38
-rna.n_100pct                                   38
-rna.whole_cov                                  48.7
+rna.n_alignments                               45
+rna.n_contigs                                  43
+rna.n_100pct                                   41
+rna.min_pident                                 91.2
+rna.first_analysis_n                           38
+rna.first_analysis_cov                         48.7
+rna.whole_cov                                  49.2
 rna.contig_len                                 20,850
 rna.cov.ATPase                                 38.7
 fig3.ATPase.start_bp                           1875
@@ -313,6 +317,11 @@ tnf.Gyromitra.gc2                              31.70
 tnf.Tuber_shii_16kb.gc2                        31.56
 tnf.Terfezia.gc2                               31.45
 tnf.Picoa.gc2                                  33.31
+pb.plain_blastx.id                             28.8
+pb.plain_blastx.aa                             312
+pb.plain_blastx.coords                         663-1586
+pb.plain_blastx.E                              6.08e-17
+pb.plain_blastx.bits                           76.3
 prom.moen2.exp_2dp                             0.75
 prom.tsh_nuc.exp_2dp                           0.34
 prom.tuber_mt.exp_2dp                          0.78

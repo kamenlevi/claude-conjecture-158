@@ -1,0 +1,7 @@
+  role        sseqid  pident  length        evalue  bitscore
+ATPase DHMRE_RS03130  31.930     855 2.920000e-106     343.0
+Capsid DHMRE_RS03060  37.582     306  5.190000e-65     202.0
+Portal DHMRE_RS03095  31.288     326  3.570000e-57     183.0
+
+unitig SRR11908123_149: k-mer abundance 405.745; other Win8 head-gene unitigs [55.365, 55.711, 56.226]; ratio to their median 7.3
+contig length (bp): 14436

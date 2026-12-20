@@ -1,0 +1,4 @@
+ accession      species  segments_ge250_codons  TGA  TGG  TGA_share
+QB326773.1  M. galilaea                    113  359  428      0.456
+MN542893.2 M. crassipes                    109  333  453      0.424
+pooled TGA share: 692/1573 = 0.440

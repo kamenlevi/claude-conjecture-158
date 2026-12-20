@@ -1,0 +1,14 @@
+key	family	n_tests	smallest_p	note
+fisher_main	Fisher, census main table (2 chromosomes x 2 comparisons x 2 filters)	8	3.730336807857732e-15	TableS1_revised.tsv
+fisher_wf	Fisher, census window-free (non-core vs core; 2 chromosomes x 2 filters)	4	0.00029	r15_target_split.tsv rows 'all targets'
+fisher_filter	Fisher, census filter sensitivity (5 filters x 2 chromosomes x 2 comparisons)	20	3.730336807857732e-15	TableS1_filter_sensitivity.tsv
+fisher_window	Fisher, census window perturbation (12 window variants x 2 comparisons)	24	3.730336807857732e-15	TableS1_window_sensitivity.tsv
+fisher_tga	Fisher, TGA fraction of cargo ORFs vs head-gene ORFs	1	0.011	r2_cargo_orfs.py
+fisher_target	Fisher, window-free census by target class (2 chromosomes x 3 classes x 2 filters)	12	0.00029036347279543797	r15_target_split.tsv
+lm	Length-matched Poisson null for core CDS (r10: 3 scopes x 2 references x 2 filters; r15: 2 chromosomes x 3 target classes)	18	1.7194138294291287e-07	r10_length_matched.tsv, r15_length_matched_by_target.tsv
+au_main	AU/KH/SH on pruned panels (3 testable families x 3 tests)	9	6.99e-49	TableS4_revised.tsv (superseded unpruned tests not counted)
+au_rob	AU/KH/SH robustness reruns (27 runs x 3 tests)	81	2.36e-121	r11_au_robustness.tsv
+motif1	Poisson tails, motif counts, first-order null (11 datasets x 2 tails)	22	0.0	promoter_motif_counts.tsv
+motif135	Poisson tails, motif counts, orders 1/3/5 (7 datasets x 3 orders x 2 tails)	42	4.797981939760373e-300	r12_motif_markov.tsv
+mw	Mann-Whitney, Nanopore read lengths (circle vs mt, circle vs nuclear, mt vs nuclear)	3	1.45e-31	r5_fig3.py, r9_numbers.py
+total	TOTAL tabulated p-values	244	0.0	many entries repeat one hypothesis under another filter, window, model or seed, and some repeat another entry exactly (the number of distinct values was not counted); 6 further p_AU values quoted from superseded or earlier runs are not in any table

@@ -1,0 +1,4 @@
+set	focal_contigs	mitogenome_records	total
+all tblastn alignments in the results file (E <= 1e-5)	257	58	315
+alignments at >= 50 bits	217	42	259
+alignments passing the published filter (>= 50 bits, E <= 1e-6, and query coverage >= 25% or >= 80 bits)	205	33	238
