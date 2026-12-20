@@ -1,0 +1,19 @@
+variant	role	family	n_fungal	n_mre	testable	median_pairwise_id	min_pairwise_id	members	note
+main	Portal	Portal_fam1	5	4	True	64.9	48.2	FUNGAL_Gyromitra_circle;FUNGAL_Picoa_sp;FUNGAL_Terfezia_boudieri;FUNGAL_Tirmania_nivea;FUNGAL_Tuber_shii_circle;MRE_GCA_001017685_1_11431;MRE_GCA_001017685_1_2188;MRE_NUCC_CP125274_1_324239;MRE_NUCC_CP125275_1_164055	
+main	Capsid	Capsid_fam1	5	4	True	50.9	41.9	FUNGAL_Gyromitra_circle;FUNGAL_Picoa_sp;FUNGAL_Terfezia_boudieri;FUNGAL_Tirmania_nivea;FUNGAL_Tuber_shii_circle;MRE_GCA_001017685_1_22865;MRE_GCA_001017685_1_4590;MRE_NUCC_CP125274_1_326008;MRE_NUCC_CP125275_1_162092	
+main	Capsid	Capsid_fam2	0	2	False	76.6	76.6	MRE_GCA_021409645_1_21544;MRE_NUCC_LN828718_1_269361	
+main	Capsid	Capsid_fam3	0	1	False			MRE_GCA_021409645_1_5707	
+main	Capsid	Capsid_fam4	0	1	False			MRE_GCA_001017685_1_6182	
+main	ATPase	ATPase_fam1	1	3	False	56.8	49.1	FUNGAL_Gyromitra_circle;MRE_GCA_021409665_1_8891;MRE_NUCC_CP125274_1_327444;MRE_NUCC_LN828718_1_275332	
+main	ATPase	ATPase_fam2	2	1	False	57.5	56.8	FUNGAL_Picoa_sp;FUNGAL_Terfezia_boudieri;MRE_GCA_001017685_1_6897	
+main	ATPase	ATPase_fam3	1	1	False	56.2	56.2	FUNGAL_Tuber_shii_circle;MRE_GCA_001017685_1_19615	
+main	ATPase	ATPase_fam4	0	1	False			MRE_GCA_001017685_1_33978	
+frag80	Portal	Portal_frag80_fam1	5	4	True	64.9	48.2	FUNGAL_Gyromitra_circle;FUNGAL_Picoa_sp;FUNGAL_Terfezia_boudieri;FUNGAL_Tirmania_nivea;FUNGAL_Tuber_shii_circle;MRE_GCA_001017685_1_11431;MRE_GCA_001017685_1_2188;MRE_NUCC_CP125274_1_324239;MRE_NUCC_CP125275_1_164055	identical to Portal_fam1; not rerun
+frag80	Capsid	Capsid_frag80_fam1	4	4	True	53.2	45.5	FUNGAL_Gyromitra_circle;FUNGAL_Picoa_sp;FUNGAL_Terfezia_boudieri;FUNGAL_Tuber_shii_circle;MRE_GCA_001017685_1_22865;MRE_GCA_001017685_1_4590;MRE_NUCC_CP125274_1_326008;MRE_NUCC_CP125275_1_162092	
+frag80	Capsid	Capsid_frag80_fam2	0	2	False	76.6	76.6	MRE_GCA_021409645_1_21544;MRE_NUCC_LN828718_1_269361	
+frag80	Capsid	Capsid_frag80_fam3	0	1	False			MRE_GCA_021409645_1_5707	
+frag80	Capsid	Capsid_frag80_fam4	0	1	False			MRE_GCA_001017685_1_6182	
+frag80	ATPase	ATPase_frag80_fam1	1	3	False	56.8	49.1	FUNGAL_Gyromitra_circle;MRE_GCA_021409665_1_8891;MRE_NUCC_CP125274_1_327444;MRE_NUCC_LN828718_1_275332	
+frag80	ATPase	ATPase_frag80_fam2	1	1	False	57.5	57.5	FUNGAL_Terfezia_boudieri;MRE_GCA_001017685_1_6897	
+frag80	ATPase	ATPase_frag80_fam3	1	1	False	56.2	56.2	FUNGAL_Tuber_shii_circle;MRE_GCA_001017685_1_19615	
+frag80	ATPase	ATPase_frag80_fam4	0	1	False			MRE_GCA_001017685_1_33978	

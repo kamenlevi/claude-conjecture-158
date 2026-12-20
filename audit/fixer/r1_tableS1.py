@@ -2,7 +2,7 @@
 """R1 (fixer): Table S1 with both the published (coverage-filtered) and the unfiltered hit definitions,
 plus filter-sensitivity, window-perturbation and hit-locus listings.
 
-Supersedes tables/TableS1_*.tsv (which is left untouched).  Based on audit/a01_recompute_tableS1.py and
+Supersedes tables/first_analysis/TableS1_*.tsv (moved there, unchanged, by the release step).  Based on audit/a01_recompute_tableS1.py and
 audit/a02_window_sensitivity.py, with project-relative paths.
 
 Run (from anywhere):  nice -n 10 python3 -I audit/fixer/r1_tableS1.py

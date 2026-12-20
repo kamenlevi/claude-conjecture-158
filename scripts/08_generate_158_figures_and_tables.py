@@ -17,10 +17,10 @@ from scipy import stats
 from Bio import SeqIO, Phylo
 from io import StringIO
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 RES = os.path.join(BASE, "results")
-FIG_DIR = os.path.join(BASE, "figures")
-TBL_DIR = os.path.join(BASE, "tables")
+FIG_DIR = os.path.join(BASE, "figures", "first_analysis")   # first-analysis outputs; the revised ones are in figures/ (see audit/fixer/r5_fig3.py, r8_tables_figures.py)
+TBL_DIR = os.path.join(BASE, "tables", "first_analysis")
 os.makedirs(FIG_DIR, exist_ok=True)
 os.makedirs(TBL_DIR, exist_ok=True)
 

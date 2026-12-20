@@ -23,7 +23,7 @@ from scipy import stats
 from Bio import SeqIO
 from Bio.Seq import Seq
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 CONTIG_DIR = os.path.join(BASE, "data", "contigs")
 MOEN_DIR = os.path.join(BASE, "data", "moeniiplasma")
 MT_DIR = os.path.join(BASE, "data", "pezizales_mtdna")

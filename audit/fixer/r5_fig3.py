@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """R5 (fixer): regenerate Figure 3 with every drawn coordinate and every number derived from a data file.
 
-Supersedes figures/fig3_raw_sequencing_tetranucleotide_and_rna_proof.{png,pdf} (left untouched).
+Supersedes figures/first_analysis/fig3_raw_sequencing_tetranucleotide_and_rna_proof.{png,pdf} (moved there, unchanged, by the release step).
 Fixes relative to scripts/08:
   * Fig 3C gene boxes were typed in (Scaffold -580 bp, ATPase +165 bp off).  Now: the four head ORFs come from the
     same Code-4 ORF enumeration as scripts/04 (ORF ids from results/head_genes/04_fungal_head_gene_inventory.tsv);

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """R3 (fixer): orthology-pruned fungal-monophyly (AU) tests for Portal, Capsid and ATPase.
 
-Supersedes tables/TableS4_*.tsv and manuscript Table 2 as the evidence for 'more than one transfer'.
+Supersedes tables/first_analysis/TableS4_*.tsv and the first-analysis manuscript Table 2 as the evidence for 'more than one transfer'.
 Pruning of results/phylogeny/{role}_mre_full.faa, applied in this order:
   1. drop Morchella Win8 (non-orthologous 20-26 % identity sequences on a non-mitochondrial contig; review sec. 3)
   2. drop fragments: ungapped length < 70 % of the panel median

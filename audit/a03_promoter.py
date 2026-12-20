@@ -4,7 +4,7 @@ import os, glob, math, random
 from Bio import SeqIO
 from Bio.Seq import Seq
 from scipy import stats
-BASE="/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE=__import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 M="TTCTATAAGTAA"; MRC=str(Seq(M).reverse_complement())
 
 def load(paths):

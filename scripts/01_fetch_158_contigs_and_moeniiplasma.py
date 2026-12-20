@@ -15,7 +15,7 @@ import zipfile
 import requests
 import pandas as pd
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 CONTIG_DIR = os.path.join(BASE, "data", "contigs")
 MOEN_DIR = os.path.join(BASE, "data", "moeniiplasma")
 MT_DIR = os.path.join(BASE, "data", "pezizales_mtdna")
@@ -25,7 +25,7 @@ for d in (CONTIG_DIR, MOEN_DIR, MT_DIR, PDB_DIR, RES_DIR):
     os.makedirs(d, exist_ok=True)
 
 S = requests.Session()
-S.headers.update({"User-Agent": "Conjecture158Audit/1.0 (kamenlevi@gmail.com)"})
+S.headers.update({"User-Agent": "Conjecture158Audit/1.0"})
 
 NAMED_NUCCORE = [
     ("Picoa_ctg003",       "JBISWP010000003.1", "Picoa sp."),

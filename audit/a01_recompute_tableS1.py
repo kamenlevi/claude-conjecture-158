@@ -5,7 +5,7 @@ import pandas as pd
 from scipy import stats
 from Bio import SeqIO
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = __import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 RES = os.path.join(BASE, "results"); MOEN = os.path.join(BASE, "data", "moeniiplasma")
 
 core_cell_re = re.compile(

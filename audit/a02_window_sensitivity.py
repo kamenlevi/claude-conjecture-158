@@ -4,7 +4,7 @@ import os, re
 import pandas as pd
 from scipy import stats
 from Bio import SeqIO
-BASE="/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE=__import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 RES=os.path.join(BASE,"results"); MOEN=os.path.join(BASE,"data","moeniiplasma")
 core_cell_re = re.compile(r"ribosom|tRNA|ligase|synthetase|DNA polymerase|RNA polymerase|gyrase|topoisomerase|chaperon|GroEL|DnaK|DnaJ|GrpE|FtsZ|SecA|SecY|SecE|Ffh|RecA|UvrA|UvrB|UvrC|MutS|MutL|ATP synthase|glyceraldehyde|enolase|pyruvate|phosphoglycerate|triosephosphate|aldolase|elongation factor|translation initiation|sigma factor|thioredoxin|ribosomal", re.I)
 df=pd.read_csv(os.path.join(RES,"02_moeniiplasma_vs_all_mtdna_hits.tsv"),sep="\t")

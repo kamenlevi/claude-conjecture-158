@@ -1,6 +1,6 @@
 IQ-TREE 3.1.4 built Sep 10 2026
 
-Input file name: /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r3/Capsid_fam1.linsi.aln.faa
+Input file name: <project>/audit/fixer/r3/Capsid_fam1.linsi.aln.faa
 Type of analysis: tree reconstruction
 Random seed number: 20261220
 
@@ -107,15 +107,15 @@ ALISIM COMMAND
 --------------
 To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
 
---alisim simulated_MSA -t /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r11/Capsid_fam1_ModelFinder_BIC_u.treefile -m "VT+F+I{0.106025}+G4{2.78582}" --length 425
+--alisim simulated_MSA -t <project>/audit/fixer/r11/Capsid_fam1_ModelFinder_BIC_u.treefile -m "VT+F+I{0.106025}+G4{2.78582}" --length 425
 
 To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
 
-iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r3/Capsid_fam1.linsi.aln.faa --alisim mimicked_MSA
+iqtree -s <project>/audit/fixer/r3/Capsid_fam1.linsi.aln.faa --alisim mimicked_MSA
 
 To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
 
-iqtree -s /Users/kamen/.gemini/antigravity/scratch/conjecture-158/audit/fixer/r3/Capsid_fam1.linsi.aln.faa --alisim mimicked_MSA --num-alignments 100
+iqtree -s <project>/audit/fixer/r3/Capsid_fam1.linsi.aln.faa --alisim mimicked_MSA --num-alignments 100
 
 For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
 

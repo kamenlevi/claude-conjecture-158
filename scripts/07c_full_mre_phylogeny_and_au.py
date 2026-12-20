@@ -19,7 +19,7 @@ import pandas as pd
 from Bio import SeqIO
 from Bio.Seq import Seq
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 MOEN_DIR = os.path.join(BASE, "data", "moeniiplasma")
 MRE_ALL_DIR = os.path.join(MOEN_DIR, "all_mre_ncbi")
 HG_DIR = os.path.join(BASE, "results", "head_genes")

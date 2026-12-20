@@ -1,0 +1,15 @@
+species	role	len_aa	n_TGA_codons	longest_code1_fragment_aa	shattered_by_nuclear_code
+Gyromitra_circle	Portal	306	4	106	True
+Terfezia_boudieri	Portal	308	4	106	True
+Picoa_sp	Portal	308	5	91	True
+Tirmania_nivea	Portal	314	3	133	True
+Tuber_shii_circle	Portal	303	4	106	True
+Gyromitra_circle	Capsid	375	5	210	True
+Terfezia_boudieri	Capsid	334	5	166	True
+Picoa_sp	Capsid	344	4	170	True
+Tirmania_nivea	Capsid	242	3	124	True
+Tuber_shii_circle	Capsid	330	3	171	True
+Gyromitra_circle	ATPase	727	15	147	True
+Terfezia_boudieri	ATPase	651	9	122	True
+Picoa_sp	ATPase	467	6	122	True
+Tuber_shii_circle	ATPase	701	9	185	True

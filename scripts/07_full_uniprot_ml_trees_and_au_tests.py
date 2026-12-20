@@ -11,6 +11,7 @@ Step 7 for Conjecture #158:
    from SRR41478672 so we have exact two-sided Mann-Whitney U statistics for Circle vs mtDNA vs Nuclear!
 """
 import os
+import sys
 import re
 import subprocess
 import time
@@ -20,7 +21,7 @@ import pandas as pd
 from scipy import stats
 from Bio import SeqIO
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 HG_DIR = os.path.join(BASE, "results", "head_genes")
 PHY_DIR = os.path.join(BASE, "results", "phylogeny")
 RAW_DIR = os.path.join(BASE, "results", "raw_verification")
@@ -262,8 +263,8 @@ def verify_tuber_shii_nuclear_nanopore():
         subprocess.run(f"curl -sL --retry 3 --range 0-99999999 -o '{gz_tmp}' 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR414/070/SRR41478670/SRR41478670_1.fastq.gz'", shell=True)
         subprocess.run(
             f"(gzip -dc '{gz_tmp}' 2>/dev/null || true) | "
-            f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/.venv/bin/python3 "
-            f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/scripts/fastq_sanitize.py '{RAW_DIR}/ts_nuc_n.txt' | "
+            f"'{sys.executable}' "
+            f"'{BASE}/scripts/fastq_sanitize.py' '{RAW_DIR}/ts_nuc_n.txt' | "
             f"minimap2 -ax map-ont -t 10 '{nuc_ref}' - 2>/dev/null | samtools view -bS -F 2308 - > '{bam_nuc}'",
             shell=True
         )

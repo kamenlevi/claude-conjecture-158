@@ -16,6 +16,7 @@ zero ENA rate-limiting, automatic cleanup of temporary slices!):
      the exact integrated Morchella 2015-Win8 Capsid + Portal + mtDNA junction contig!
 """
 import os
+import sys
 import subprocess
 import time
 import numpy as np
@@ -23,7 +24,7 @@ import pandas as pd
 from scipy import stats
 from Bio import SeqIO
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 CONTIG_DIR = os.path.join(BASE, "data", "contigs")
 MT_DIR = os.path.join(BASE, "data", "pezizales_mtdna")
 LOGAN_DIR = os.path.join(BASE, "data", "logan")
@@ -55,8 +56,8 @@ def map_slice_to_bam(url, ref_fa, preset, prefix, max_bytes=160_000_000):
 
     cmd = (
         f"(gzip -dc '{gz_tmp}' 2>/dev/null || true) | "
-        f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/.venv/bin/python3 "
-        f"/Users/kamen/.gemini/antigravity/scratch/conjecture-235/scripts/fastq_sanitize.py '{cnt_txt}' | "
+        f"'{sys.executable}' "
+        f"'{BASE}/scripts/fastq_sanitize.py' '{cnt_txt}' | "
         f"minimap2 -ax {preset} -t 10 '{ref_fa}' - 2>/dev/null | "
         f"samtools view -bS -F 4 - | samtools sort -@ 4 -o '{bam_out}' && samtools index '{bam_out}'"
     )

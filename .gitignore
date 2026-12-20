@@ -4,6 +4,12 @@ __pycache__/
 *.pyc
 .DS_Store
 
+# first-analysis paper build files and PDF (the PDF carries the author's address); the moved first-analysis .tex stays
+manuscript/first_analysis/*.pdf
+manuscript/first_analysis/*.aux
+manuscript/first_analysis/*.log
+manuscript/first_analysis/*.out
+
 # LaTeX build files (manuscript.pdf is kept)
 manuscript/*.aux
 manuscript/*.log
@@ -58,6 +64,12 @@ audit/fixer/r3/*.bionj
 audit/fixer/r3/*.parstree
 audit/fixer/r3/*.splits.nex
 audit/fixer/r3/*.log
+audit/fixer/r11/*.ckp.gz
+audit/fixer/r11/*.mldist
+audit/fixer/r11/*.bionj
+audit/fixer/r11/*.parstree
+audit/fixer/r11/*.splits.nex
+audit/fixer/r11/*.log
 audit/fixer/manuscript/*.aux
 audit/fixer/manuscript/*.log
 audit/fixer/manuscript/*.out
@@ -65,11 +77,3 @@ audit/fixer/manuscript/pg-*.png
 
 # Release helpers and drafts (local; release_prep.py copies the final files to the root)
 audit/fixer/scaffold/
-
-# IQ-TREE scratch of the verdict-A robustness runs (r11); the .iqtree reports and .treefile files are kept
-audit/fixer/r11/*.ckp.gz
-audit/fixer/r11/*.mldist
-audit/fixer/r11/*.bionj
-audit/fixer/r11/*.parstree
-audit/fixer/r11/*.splits.nex
-audit/fixer/r11/*.log

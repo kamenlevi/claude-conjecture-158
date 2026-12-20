@@ -1,0 +1,13 @@
+{
+  "title": "An independent computational test of Claude Conjecture #158: Moeniiplasma-related genes in Pezizales mitochondrial DNA (code, tables and manuscript)",
+  "upload_type": "software",
+  "description": "Code, derived tables, trees, figures and manuscript for an independent test of Claude Conjecture #158 (https://conjectures.claude.com/genome-gazing/158), which proposes that the mitochondria of some truffles and morels acquired portal, capsid and packaging-ATPase genes from tailed bacteriophages related to those of Moeniiplasma endobacteria. Uses only public sequence data (NCBI, ENA, Logan, UniProt). Several first-pass results were withdrawn or restated after an independent audit. New here: a CDS-level census of Moeniiplasma genes against the conjecture's focal contigs and 28 Pezizales mitogenome records, with length-matched and decoy controls and a split by target class (the contrast is not significant on the 28 mitogenome records alone), and orthology-pruned AU tests for Portal and Capsid with robustness runs. The head-gene taxa, the shared promoter-like motif, a single-clade AU rejection and Tirmania reads joining the capsid block to nad4 are already on the conjecture page. A Pfam scan does not reproduce the page's sequence-profile support for the role labels, which remain the conjecture's; purifying selection cannot be estimated from saturated synonymous sites; RNA expression is not shown; the page's Goldman-Yang criterion, capsid divergence, species survey and read counts were not tested. Original analysis by Google Antigravity (Gemini); audit and revision by Anthropic Claude, under the direction of the author, who is responsible for the content.",
+  "creators": [
+    {"name": "Levi, Kamen Petrov", "affiliation": "Independent researcher", "orcid": "0009-0003-1626-5919"}
+  ],
+  "license": "mit",
+  "keywords": ["mitochondrial genome", "horizontal gene transfer", "bacteriophage", "Pezizales", "truffles", "Moeniiplasma", "genetic code 4", "Claude Conjectures"],
+  "related_identifiers": [
+    {"identifier": "https://conjectures.claude.com/genome-gazing/158", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

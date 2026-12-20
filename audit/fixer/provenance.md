@@ -63,7 +63,7 @@ This is an inventory, not a verdict. It says where every number comes from and w
 
 ### 1d. Things that stop a clean rerun
 
-* All ten scripts hard-code `BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"`. Scripts `05` and `07` also call `/Users/kamen/.gemini/antigravity/scratch/conjecture-235/.venv/bin/python3` and a **helper from another project** (`conjecture-235/scripts/fastq_sanitize.py`, 17 lines; I have a vendored copy ready in `scaffold/`).
+* All ten scripts hard-code `BASE = "<project>"`. Scripts `05` and `07` also call `<sibling project>/.venv/bin/python3` and a **helper from another project** (`conjecture-235/scripts/fastq_sanitize.py`, 17 lines; I have a vendored copy ready in `scaffold/`).
 * `07` hard-codes six EBI BLAST job IDs (lines 49-56) that expire; the results are cached as `results/phylogeny/ebi_bact_*.txt`.
 * `05`/`07` stream a **prefix** of each FASTQ with `curl --range 0-N --max-time 240`; a timeout silently truncates the slice. The 205,173 / 24,818 / 3,097 / 6,712 reads in the `*_nreads.txt` files are the only record. The circle/mtDNA Nanopore reads come from a 180 MB slice and the nuclear reads from a *different* 100 MB slice of the same run.
 * `data/pdb/` (117 MB; 6QYD, 1FOU, 7JQ6, 5HD9) is downloaded by `01` and used by nothing.

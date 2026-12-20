@@ -2,7 +2,7 @@
 """AUDIT a04: recompute the true ML121749.1 ORF coordinates used in TableS2a, compare to Fig3C boxes."""
 import os
 from Bio import SeqIO
-BASE="/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE=__import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 fa=os.path.join(BASE,"data","contigs","Terfezia_ML121749_ML121749.1.fna")
 rec=next(SeqIO.parse(fa,"fasta")); seq=rec.seq; L=len(seq)
 store={}; idx=0

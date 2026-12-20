@@ -24,7 +24,7 @@ from scipy import stats
 from Bio import SeqIO
 from Bio.Seq import Seq
 
-BASE = "/Users/kamen/.gemini/antigravity/scratch/conjecture-158"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repository root
 CONTIG_DIR = os.path.join(BASE, "data", "contigs")
 MOEN_DIR = os.path.join(BASE, "data", "moeniiplasma")
 MT_DIR = os.path.join(BASE, "data", "pezizales_mtdna")
@@ -32,7 +32,7 @@ RES_DIR = os.path.join(BASE, "results")
 TMP_DIR = os.path.join(RES_DIR, "scan_tmp")
 
 S = requests.Session()
-S.headers.update({"User-Agent": "Conjecture158Audit/1.0 (kamenlevi@gmail.com)"})
+S.headers.update({"User-Agent": "Conjecture158Audit/1.0"})
 
 
 def download_moen_proteomes():

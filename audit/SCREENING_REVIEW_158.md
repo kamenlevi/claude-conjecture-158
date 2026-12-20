@@ -2,7 +2,7 @@
 
 **Reviewer:** Claude (Opus 5), independent audit session
 **Date:** 2026-12-20
-**Subject:** `/Users/kamen/.gemini/antigravity/scratch/conjecture-158` (manuscript, figures, tables, scripts 01–08, results)
+**Subject:** `<project>` (manuscript, figures, tables, scripts 01–08, results)
 **Scope:** Verification only. No file outside `audit/` was modified. Audit scripts: `audit/a01_recompute_tableS1.py`, `a02_window_sensitivity.py`, `a03_promoter.py`, `a04_ml121749_coords.py`, scratch in `audit/tmp/`.
 
 ---

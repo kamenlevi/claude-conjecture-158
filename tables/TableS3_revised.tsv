@@ -1,0 +1,17 @@
+species	sseqid	s1	s2	strand	moen_query	product	pident	bitscore	evalue	hit_aa_len	weak_hit_bitscore_lt50	orf_complete_start_stop	orf_aa_code4	orf_nt_start	orf_nt_end	n_TGA_Trp	n_TGG_Trp	max_frag_aa_code1	first_TGA_fraction_of_orf	shattered_by_nuclear_code	shipped_orf_aa_code4	shipped_n_TGA_Trp	shipped_shattered
+Morchella_galilaea	QB326773.1	562715	563494	-	mread185_000150	Sporulation initiation inhibitor protein Soj	53.6	267.0	1.49e-82	261	False	True	300	562658.0	563560.0	3	1	206	0.687	YES	300	3	YES
+Morchella_galilaea	QB326773.1	569654	570823	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	35.7	189.0	8.67e-52	409	False	False	0			0	0	0		NA_no_ORF	0	0	NO
+Morchella_galilaea	QB326773.1	313182	313943	+	DHMRE_RS00420	lecithin retinol acyltransferase family protein	37.8	169.0	2.93e-45	307	False	True	633	312381.0	314282.0	4	4	291	0.063	YES	633	4	YES
+Morchella_galilaea	QB326773.1	505373	505873	+	DHMRE_RS01815	hypothetical protein	50.9	164.0	5.51e-45	175	False	True	208	505373.0	505999.0	5	2	101	0.034	YES	208	5	YES
+Morchella_crassipes	MN542893.2	27374	27874	+	DHMRE_RS01815	hypothetical protein	50.9	163.0	9.74e-45	175	False	True	269	27374.0	28183.0	5	2	110	0.026	YES	269	5	YES
+Morchella_crassipes	MN542893.2	396118	396693	+	DHMRE_RS00420	lecithin retinol acyltransferase family protein	42.6	144.0	1.35e-48	197	False	True	208	396127.0	396753.0	5	1	59	0.019	YES	208	5	YES
+Morchella_galilaea	QB326773.1	316112	316411	+	mread185_000255	hypothetical protein	65.0	126.0	3.95e-35	100	False	True	116	316073.0	316423.0	2	0	88	0.759	NO	116	2	NO
+Morchella_crassipes	MN542893.2	28971	29117	+	mread185_000256	hypothetical protein	77.6	86.7	3.78e-25	49	False	True	73	28905.0	29126.0	1	0	38	0.466	YES	73	1	YES
+Morchella_galilaea	QB326773.1	506975	507121	+	mread185_000256	hypothetical protein	77.6	84.0	6.53e-24	49	False	True	72	506909.0	507127.0	1	0	37	0.472	YES	72	1	YES
+Morchella_crassipes	MN542893.2	30008	30160	+	mread185_000256	hypothetical protein	74.5	80.5	1.47e-18	51	False	True	71	29966.0	30181.0	1	2	54	0.225	NO	71	1	NO
+Morchella_galilaea	QB326773.1	508015	508167	+	mread185_000256	hypothetical protein	72.5	78.2	9.65e-18	51	False	True	72	507970.0	508188.0	1	2	54	0.236	NO	72	1	NO
+Morchella_crassipes	MN542893.2	86864	87037	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	44.8	53.1	1.83e-16	58	False	True	131	86678.0	87073.0	3	0	71	0.046	YES	131	3	YES
+Morchella_galilaea	QB326773.1	574498	574671	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	44.8	52.8	2.74e-16	58	False	True	132	574309.0	574707.0	2	0	97	0.045	YES	132	2	YES
+Morchella_crassipes	MN542893.2	88292	88453	-	DHMRE_RS00420	lecithin retinol acyltransferase family protein	48.3	48.1	3.14e-06	60	True	True	366	87989.0	89089.0	3	3	231	0.016	YES	366	3	YES
+Morchella_galilaea	QB326773.1	506474	506584	+	mread185_000256	hypothetical protein	60.5	46.2	5.35e-13	38	True	False	0			0	0	0		NA_no_ORF	24	1	NO
+Morchella_crassipes	MN542893.2	28479	28589	+	mread185_000256	hypothetical protein	60.5	46.2	3.75e-12	38	True	False	0			0	0	0		NA_no_ORF	24	1	NO
