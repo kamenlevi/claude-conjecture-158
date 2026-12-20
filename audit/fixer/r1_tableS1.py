@@ -145,7 +145,9 @@ loci = pd.DataFrame(loci_rows)
 loci.to_csv(OUT / "TableS1_hit_loci.tsv", sep="\t", index=False)
 
 # ---- reproduce the shipped Table S1 as a regression check --------------------------------------------
-orig = pd.read_csv(BASE / "tables" / "TableS1_Moeniiplasma_Prophage_vs_Housekeeping_Enrichment.tsv", sep="\t")
+_orig_name = "TableS1_Moeniiplasma_Prophage_vs_Housekeeping_Enrichment.tsv"      # first-analysis table; moved to tables/first_analysis/ by scaffold/release_prep.py
+_orig_path = BASE / "tables" / _orig_name
+orig = pd.read_csv(_orig_path if _orig_path.exists() else BASE / "tables" / "first_analysis" / _orig_name, sep="\t")
 ok = True
 for col in orig.columns:
     if col == "genome":
