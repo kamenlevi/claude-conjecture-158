@@ -3,7 +3,7 @@
 **Author:** Kamen Petrov Levi (independent researcher) · ORCID [0009-0003-1626-5919](https://orcid.org/0009-0003-1626-5919)
 **Conjecture:** [Claude Conjectures #158](https://conjectures.claude.com/genome-gazing/158), *"The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages"*
 **Paper:** [`manuscript/manuscript.pdf`](manuscript/manuscript.pdf) (source: `manuscript/manuscript.tex`)
-**Preprint:** <<Zenodo preprint DOI, added after the preprint record is minted>>
+**Preprint:** Levi KP (2026). Zenodo. [doi:10.5281/zenodo.25461915](https://doi.org/10.5281/zenodo.25461915)
 **Archive:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461481.svg)](https://doi.org/10.5281/zenodo.25461481)
 
 ## What this is
@@ -97,4 +97,4 @@ The original analysis was done with Google Antigravity (Gemini). Anthropic Claud
 
 ## License and citation
 
-Code: MIT. Manuscript text, figures and derived tables: CC BY 4.0 (see `LICENSE`). Cite this repository as Levi KP (2026), Zenodo, doi:[10.5281/zenodo.25461481](https://doi.org/10.5281/zenodo.25461481) (the concept DOI, which always resolves to the newest version; see also `CITATION.cff`).
+Code: MIT. Manuscript text, figures and derived tables: CC BY 4.0 (see `LICENSE`). Cite the preprint, Levi KP (2026), Zenodo, doi:[10.5281/zenodo.25461915](https://doi.org/10.5281/zenodo.25461915), or this repository: Levi KP (2026), Zenodo, doi:[10.5281/zenodo.25461481](https://doi.org/10.5281/zenodo.25461481) (the concept DOI, which always resolves to the newest version; see also `CITATION.cff`).
