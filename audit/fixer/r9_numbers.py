@@ -444,6 +444,29 @@ add("pb.contig_aln_read_coords", f"{bl[0][0]}-{bl[0][1]}", "read coordinates of 
 add("pb.contig_aln_contig_coords", f"{bl[0][2]}-{bl[0][3]}", "contig coordinates of the alignment", "recomputed here", "r9_numbers.py")
 add("pb.contig_aln_bp", int(bl[0][4]), "best blastn alignment of the read to WHUY01000373.1 (bp)", "recomputed here", "r9_numbers.py")
 add("pb.contig_aln_id", f"{float(bl[0][5]):.1f}", "% identity of that alignment", "recomputed here", "r9_numbers.py")
+# second PacBio read (F15): both reads with a BLASTX hit to the 18 mitochondrial proteins
+_bx = pd.read_csv(FIX / "r13_pacbio_blastx.tsv", sep="\t")
+_b2 = _bx[_bx.qseqid.str.startswith("SRR8529727.2715|")].iloc[0]
+_pz = pd.read_csv(RAW / "tirmania_pb_vs_pezmt.tsv", sep="\t", header=None)
+_p2 = _pz[(_pz[0].str.startswith("SRR8529727.2715|")) & (_pz[1].str.contains("WHUY01000373"))].iloc[0]
+_len2 = int(str(_p2[0]).split("len=")[1])
+add("pb2.read_len", f"{_len2:,}", "length of read SRR8529727.2715 (bp)", "tirmania_pb_vs_pezmt.tsv", "r9_numbers.py")
+add("pb2.read_len_kb", f"{_len2/1000:.1f}", "length of read SRR8529727.2715 (kb)", "tirmania_pb_vs_pezmt.tsv", "r9_numbers.py")
+add("pb2.contig_aln_bp", f"{int(_p2[3]):,}", "alignment of read .2715 to WHUY01000373.1 (bp)", "tirmania_pb_vs_pezmt.tsv", "first-analysis blastn, read here")
+add("pb2.contig_aln_id", f"{float(_p2[2]):.1f}", "% identity of that alignment", "tirmania_pb_vs_pezmt.tsv", "first-analysis blastn, read here")
+add("pb2.contig_aln_read_coords", f"{int(_p2[4]):,}-{int(_p2[5]):,}", "read coordinates of that alignment", "tirmania_pb_vs_pezmt.tsv", "first-analysis blastn, read here")
+add("pb2.nad4_read_coords", f"{int(_b2.qstart)}-{int(_b2.qend)}", "read positions of the plain-BLASTX nad4 match on read .2715", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+add("pb2.nad4_id", f"{_b2.pident:.1f}", "% identity of that match", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+add("pb2.nad4_aa", int(_b2.length), "aligned aa of that match", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+add("pb2.nad4_E", f"{_b2.evalue:.2e}".replace("e-0", "e-"), "E-value of that match (plain BLASTX only; DIAMOND -F 15 reported none)", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+_fa = [r.id for r in SeqIO.parse(str(RAW / "tirmania_spanning_pacbio.fna"), "fasta")]
+add("pb.n_reads_file", len(_fa), "reads in the first analysis's file of reads aligned to WHUY01000373.1", "tirmania_spanning_pacbio.fna", "r9_numbers.py")
+add("pb.n_reads_nad4_hit", int(_bx.qseqid.nunique()), "of those, reads with a BLASTX hit to the 18 mitochondrial proteins (E<1e-5)", "r13_pacbio_blastx.tsv", "r13_adhoc_reruns.py")
+_oth = _pz[_pz[0].str.contains(r"SRR8529727\.412[567]\|") & _pz[1].str.contains("WHUY01000373")]
+add("pb.others_aln_kb_min", f"{_oth[3].min()/1000:.1f}", "shortest alignment to the contig of reads .4125-.4127 (kb)", "tirmania_pb_vs_pezmt.tsv", "r9_numbers.py")
+add("pb.others_aln_kb_max", f"{_oth[3].max()/1000:.1f}", "longest alignment to the contig of reads .4125-.4127 (kb)", "tirmania_pb_vs_pezmt.tsv", "r9_numbers.py")
+add("page.promoter_bact_loci", 181, "bacterial loci with head genes around which the page sought its motif (reports none)", "conjecture page, circle section", "none")
+add("page.promoter_moen_genomes", 5, "Moeniiplasma genomes in which the page sought its motif", "conjecture page, circle section", "none")
 with tempfile.TemporaryDirectory() as td:
     o2 = subprocess.run(["blastn", "-task", "blastn", "-word_size", "11", "-evalue", "1e-10", "-query", str(BASE / "data/contigs/Tirmania_WHUY373_WHUY01000373.1.fna"), "-db", str(FIX / "tmp" / "pezmt23"), "-outfmt", "6 qstart qend length"], capture_output=True, text=True, check=True).stdout.strip()
 add("pb.contig_mt_homology_bp", 0 if not o2 else len(o2.splitlines()), "blastn hits (word 11, E<=1e-10) of WHUY01000373.1 to the 23 distinct mitogenomes (0 = none)", "recomputed here", "r9_numbers.py")

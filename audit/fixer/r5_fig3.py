@@ -206,11 +206,13 @@ mot = pd.read_csv(FIX / "promoter_motif_counts.tsv", sep="\t").set_index("datase
 pez = mot.loc["23 distinct Pezizales mitogenomes (duplicates removed)"]
 mre = mot.loc["All genuine Mollicutes/MRE assemblies (R4 filtered set, 14 files)"]
 pbt = pd.read_csv(FIX / "r13_pacbio_diamond_F15.tsv", sep="\t")                # r13_adhoc_reruns.py (DIAMOND blastx -F 15, code 4)
+pb2 = pd.read_csv(FIX / "r13_pacbio_blastx.tsv", sep="\t"); pb2 = pb2[pb2.qseqid.astype(str).str.contains("2715")].iloc[0]   # second read: plain BLASTX only
 pbt = pbt[pbt.qseqid.astype(str).str.contains("23354")]
 nad4_E = float(pbt.evalue.min())
 read_len = int(str(pbt.iloc[0, 0]).split("len=")[1])
+read2_len = int(str(pb2.qseqid).split("len=")[1])
 callout = ("Raw-data observations:\n"
-           f"• Tirmania PacBio read SRR8529727.23354 ({read_len/1000:.1f} kb): nad4 hit (E = {nad4_E:.2e}) and a\n  segment of the head-gene contig WHUY01000373.1 on one read\n"
+           f"• Tirmania PacBio reads SRR8529727.23354 ({read_len/1000:.1f} kb; nad4 E = {nad4_E:.2e}) and .2715\n  ({read2_len/1000:.1f} kb; nad4 E = {float(pb2.evalue):.2e}, BLASTX only): each has a nad4 hit and a\n  segment of the head-gene contig WHUY01000373.1\n"
            f"• 12-mer TTCTATAAGTAA (chosen post hoc): {int(pez.observed)} copies in 23 Pezizales mitogenomes\n"
            f"  ({pez.expected_markov1:.1f} expected, order-1 null, {pez.obs_over_exp_markov1:.0f}x); {int(mre.observed)} in {mre.length_bp/1e6:.1f} Mb of MRE genomes\n"
            f"  ({mre.expected_markov1:.1f} expected); 1 copy on the Gyromitra contig and on the T. shii contigs")

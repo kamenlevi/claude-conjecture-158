@@ -233,7 +233,7 @@ def draw_tree(ax, tree_path, title, box):
             if c.name and "/" in str(c.name):
                 try:
                     sh, uf = [float(v) for v in str(c.name).split("/")[:2]]
-                    if uf >= 85 or sh >= 90: ax.text(x0 - 0.015 * mx, y0 + 0.14, f"{int(round(sh))}/{int(round(uf))}", fontsize=5.8, ha="right", va="bottom", color="#37474F", fontweight="bold")
+                    ax.text(x0 - 0.015 * mx, y0 + 0.14, f"{int(round(sh))}/{int(round(uf))}", fontsize=5.8, ha="right", va="bottom", color="#37474F", fontweight="bold")
                 except Exception: pass
             for k in c.clades:
                 fung = k.is_terminal() and str(k.name).startswith("FUNGAL_")

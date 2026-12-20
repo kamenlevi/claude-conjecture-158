@@ -466,6 +466,21 @@ pb.contig_aln_read_coords	6278-7879	read coordinates of the contig alignment	rec
 pb.contig_aln_contig_coords	1-1549	contig coordinates of the alignment	recomputed here	r9_numbers.py
 pb.contig_aln_bp	1650	best blastn alignment of the read to WHUY01000373.1 (bp)	recomputed here	r9_numbers.py
 pb.contig_aln_id	88.4	% identity of that alignment	recomputed here	r9_numbers.py
+pb2.read_len	9,036	length of read SRR8529727.2715 (bp)	tirmania_pb_vs_pezmt.tsv	r9_numbers.py
+pb2.read_len_kb	9.0	length of read SRR8529727.2715 (kb)	tirmania_pb_vs_pezmt.tsv	r9_numbers.py
+pb2.contig_aln_bp	3,590	alignment of read .2715 to WHUY01000373.1 (bp)	tirmania_pb_vs_pezmt.tsv	first-analysis blastn, read here
+pb2.contig_aln_id	90.6	% identity of that alignment	tirmania_pb_vs_pezmt.tsv	first-analysis blastn, read here
+pb2.contig_aln_read_coords	5,597-9,036	read coordinates of that alignment	tirmania_pb_vs_pezmt.tsv	first-analysis blastn, read here
+pb2.nad4_read_coords	171-482	read positions of the plain-BLASTX nad4 match on read .2715	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb2.nad4_id	39.5	% identity of that match	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb2.nad4_aa	109	aligned aa of that match	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb2.nad4_E	5.73e-8	E-value of that match (plain BLASTX only; DIAMOND -F 15 reported none)	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb.n_reads_file	7	reads in the first analysis's file of reads aligned to WHUY01000373.1	tirmania_spanning_pacbio.fna	r9_numbers.py
+pb.n_reads_nad4_hit	2	of those, reads with a BLASTX hit to the 18 mitochondrial proteins (E<1e-5)	r13_pacbio_blastx.tsv	r13_adhoc_reruns.py
+pb.others_aln_kb_min	5.2	shortest alignment to the contig of reads .4125-.4127 (kb)	tirmania_pb_vs_pezmt.tsv	r9_numbers.py
+pb.others_aln_kb_max	6.0	longest alignment to the contig of reads .4125-.4127 (kb)	tirmania_pb_vs_pezmt.tsv	r9_numbers.py
+page.promoter_bact_loci	181	bacterial loci with head genes around which the page sought its motif (reports none)	conjecture page, circle section	none
+page.promoter_moen_genomes	5	Moeniiplasma genomes in which the page sought its motif	conjecture page, circle section	none
 pb.contig_mt_homology_bp	0	blastn hits (word 11, E<=1e-10) of WHUY01000373.1 to the 23 distinct mitogenomes (0 = none)	recomputed here	r9_numbers.py
 rna.n_alignments	45	Logan RNA-library alignments to ML121749.1 (E<=1e-10)	r13_rna_contigs_vs_ML121749.tsv	r13_adhoc_reruns.py
 rna.n_contigs	43	distinct Logan RNA contigs aligned to ML121749.1	r13_rna_contigs_vs_ML121749.tsv	r13_adhoc_reruns.py

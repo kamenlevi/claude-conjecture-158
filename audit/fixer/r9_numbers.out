@@ -1,4 +1,4 @@
-847 numbers written to audit/manuscript_numbers.tsv
+862 numbers written to audit/manuscript_numbers.tsv
 Euph.length                                    886,364
 Euph.hits_ge50                                 16
 Euph.hits_in_island                            0
@@ -254,6 +254,10 @@ pb.contig_aln_read_coords                      6278-7879
 pb.contig_aln_contig_coords                    1-1549
 pb.contig_aln_bp                               1650
 pb.contig_aln_id                               88.4
+pb.n_reads_file                                7
+pb.n_reads_nad4_hit                            2
+pb.others_aln_kb_min                           5.2
+pb.others_aln_kb_max                           6.0
 pb.contig_mt_homology_bp                       0
 rna.n_alignments                               45
 rna.n_contigs                                  43
